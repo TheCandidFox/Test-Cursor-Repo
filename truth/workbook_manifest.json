@@ -1,0 +1,768 @@
+{
+  "source": {
+    "path": "inputs/source/Blank_Chewy_PAF.xlsm",
+    "sha256": "ab8b66d31203b582650403cff87e052f0d1776dc024369301ea98af106831dd4",
+    "bytes": 2193360,
+    "label": "PRODUCT ADDITION FORM v10.1",
+    "evidence": [
+      "E0001"
+    ]
+  },
+  "macros": {
+    "vba_project_present": true,
+    "static_extractable": true,
+    "modules_extracted_to": "logs/vba_modules/",
+    "evidence": [
+      "E0004"
+    ]
+  },
+  "sheets": [
+    {
+      "order": 1,
+      "name": "Select Sheet & Instructions",
+      "state": "visible",
+      "dimensions": "A1:AP416",
+      "max_row": 416,
+      "max_column": 42,
+      "probable_role": "orchestrator_instructions"
+    },
+    {
+      "order": 2,
+      "name": "Validation_Internal",
+      "state": "veryHidden",
+      "dimensions": "A1:O2606",
+      "max_row": 2606,
+      "max_column": 15,
+      "probable_role": "validation_rules"
+    },
+    {
+      "order": 3,
+      "name": "Segment",
+      "state": "veryHidden",
+      "dimensions": "A1:J48",
+      "max_row": 48,
+      "max_column": 10,
+      "probable_role": "support_logic"
+    },
+    {
+      "order": 4,
+      "name": "IF THENs",
+      "state": "veryHidden",
+      "dimensions": "A1:J5",
+      "max_row": 5,
+      "max_column": 10,
+      "probable_role": "support_logic"
+    },
+    {
+      "order": 5,
+      "name": "CategoryCode",
+      "state": "veryHidden",
+      "dimensions": "A1:D420",
+      "max_row": 420,
+      "max_column": 4,
+      "probable_role": "category_code_reference"
+    },
+    {
+      "order": 6,
+      "name": "CategoryCode2",
+      "state": "veryHidden",
+      "dimensions": "A1:AY330",
+      "max_row": 330,
+      "max_column": 51,
+      "probable_role": "category_code_reference"
+    },
+    {
+      "order": 7,
+      "name": "Product Type Values",
+      "state": "veryHidden",
+      "dimensions": "A1:DE171",
+      "max_row": 171,
+      "max_column": 109,
+      "probable_role": "product_type_reference"
+    },
+    {
+      "order": 8,
+      "name": "Validation Recap",
+      "state": "visible",
+      "dimensions": "A1:E1",
+      "max_row": 1,
+      "max_column": 5,
+      "probable_role": "validation_output"
+    },
+    {
+      "order": 9,
+      "name": "Dropdowns",
+      "state": "veryHidden",
+      "dimensions": "A1:JU199",
+      "max_row": 199,
+      "max_column": 281,
+      "probable_role": "dropdown_lists"
+    },
+    {
+      "order": 10,
+      "name": "Pet Bird",
+      "state": "veryHidden",
+      "dimensions": "A1:CW102",
+      "max_row": 102,
+      "max_column": 101,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 11,
+      "name": "Reptiles- Terrariums & Supplies",
+      "state": "veryHidden",
+      "dimensions": "A1:CR102",
+      "max_row": 102,
+      "max_column": 96,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 12,
+      "name": "Small Pets-Food & Wellness",
+      "state": "veryHidden",
+      "dimensions": "A1:CA102",
+      "max_row": 102,
+      "max_column": 79,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 13,
+      "name": "Small Pets- Habitats & Supplies",
+      "state": "veryHidden",
+      "dimensions": "A1:CI102",
+      "max_row": 102,
+      "max_column": 87,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 14,
+      "name": "Beds, Crates & Crate Mats",
+      "state": "veryHidden",
+      "dimensions": "A1:CY102",
+      "max_row": 102,
+      "max_column": 103,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 15,
+      "name": "Reptiles- Food & Wellness",
+      "state": "veryHidden",
+      "dimensions": "A1:BV102",
+      "max_row": 102,
+      "max_column": 74,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 16,
+      "name": "Cleaning Supplies",
+      "state": "veryHidden",
+      "dimensions": "A1:BY102",
+      "max_row": 102,
+      "max_column": 77,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 17,
+      "name": "Farm",
+      "state": "veryHidden",
+      "dimensions": "A1:CK102",
+      "max_row": 102,
+      "max_column": 89,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 18,
+      "name": "Supplements, Dental, Calming",
+      "state": "veryHidden",
+      "dimensions": "A1:CL102",
+      "max_row": 102,
+      "max_column": 90,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 19,
+      "name": "Flea & Tick",
+      "state": "veryHidden",
+      "dimensions": "A1:CL102",
+      "max_row": 102,
+      "max_column": 90,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 20,
+      "name": "Home Goods",
+      "state": "veryHidden",
+      "dimensions": "A1:DG102",
+      "max_row": 102,
+      "max_column": 111,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 21,
+      "name": "Pens, Gates, Doors, Steps",
+      "state": "veryHidden",
+      "dimensions": "A1:CR102",
+      "max_row": 102,
+      "max_column": 96,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 22,
+      "name": "Grooming",
+      "state": "veryHidden",
+      "dimensions": "A1:BW102",
+      "max_row": 102,
+      "max_column": 75,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 23,
+      "name": "Fish- Aquariums & Supplies",
+      "state": "veryHidden",
+      "dimensions": "A1:CN102",
+      "max_row": 102,
+      "max_column": 92,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 24,
+      "name": "First Aid, Recovery, Test Kits",
+      "state": "veryHidden",
+      "dimensions": "A1:CI102",
+      "max_row": 102,
+      "max_column": 87,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 25,
+      "name": "Litter & Waste Management",
+      "state": "veryHidden",
+      "dimensions": "A1:CH102",
+      "max_row": 102,
+      "max_column": 86,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 26,
+      "name": "Apparel",
+      "state": "veryHidden",
+      "dimensions": "A1:CJ102",
+      "max_row": 102,
+      "max_column": 88,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 27,
+      "name": "Wild Bird",
+      "state": "veryHidden",
+      "dimensions": "A1:CN102",
+      "max_row": 102,
+      "max_column": 92,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 28,
+      "name": "Stable Supplies & Tack",
+      "state": "veryHidden",
+      "dimensions": "A1:CN102",
+      "max_row": 102,
+      "max_column": 92,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 29,
+      "name": "Food & Treats",
+      "state": "visible",
+      "dimensions": "A1:CD102",
+      "max_row": 102,
+      "max_column": 82,
+      "probable_role": "product_entry_in_scope"
+    },
+    {
+      "order": 30,
+      "name": "Bowls & Feeders",
+      "state": "veryHidden",
+      "dimensions": "A1:CI93",
+      "max_row": 93,
+      "max_column": 87,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 31,
+      "name": "Health & Wellness (Equine)",
+      "state": "veryHidden",
+      "dimensions": "A1:CA102",
+      "max_row": 102,
+      "max_column": 79,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 32,
+      "name": "Prescription Food & Treats",
+      "state": "veryHidden",
+      "dimensions": "A1:CD102",
+      "max_row": 102,
+      "max_column": 82,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 33,
+      "name": "Leashes, Collars, Harnesses",
+      "state": "veryHidden",
+      "dimensions": "A1:CT102",
+      "max_row": 102,
+      "max_column": 98,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 34,
+      "name": "Fish- Food & Wellness",
+      "state": "veryHidden",
+      "dimensions": "A1:BX102",
+      "max_row": 102,
+      "max_column": 76,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 35,
+      "name": "Food & Treats (Equine)",
+      "state": "veryHidden",
+      "dimensions": "A1:BV102",
+      "max_row": 102,
+      "max_column": 74,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 36,
+      "name": "Chicken",
+      "state": "veryHidden",
+      "dimensions": "A1:BX102",
+      "max_row": 102,
+      "max_column": 76,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 37,
+      "name": "Grooming (Equine)",
+      "state": "veryHidden",
+      "dimensions": "A1:BT102",
+      "max_row": 102,
+      "max_column": 72,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 38,
+      "name": "Toys",
+      "state": "veryHidden",
+      "dimensions": "A1:CI102",
+      "max_row": 102,
+      "max_column": 87,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 39,
+      "name": "Books & Calendars",
+      "state": "veryHidden",
+      "dimensions": "A1:BP102",
+      "max_row": 102,
+      "max_column": 68,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 40,
+      "name": "Furniture",
+      "state": "veryHidden",
+      "dimensions": "A1:CL102",
+      "max_row": 102,
+      "max_column": 90,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    },
+    {
+      "order": 41,
+      "name": "Kennels & Carriers",
+      "state": "veryHidden",
+      "dimensions": "A1:CI101",
+      "max_row": 101,
+      "max_column": 87,
+      "probable_role": "product_entry_out_of_scope_or_support"
+    }
+  ],
+  "named_ranges": [
+    {
+      "name": "_xlpm.CaseQty",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.colCaseQty",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.colCost",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.colMAP",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.colMCaseQty",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.colMSRP",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.colPurchase",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.colSellable",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.CostV",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.CostVal",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.CQty",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.data",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.Eff",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.EffPrice",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.hdr",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.MAPv",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.MAPval",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.MCaseQty",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.MCQty",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.MSRP",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.MSRPval",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.Purchase",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.PurU",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.Sellable",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "_xlpm.SellU",
+      "attr_text": "#NAME?"
+    },
+    {
+      "name": "ApparelStyle",
+      "attr_text": "Dropdowns!$AA$2:$AA$3"
+    },
+    {
+      "name": "AquariumType",
+      "attr_text": "Dropdowns!$AU$2:$AU$5"
+    },
+    {
+      "name": "BedType",
+      "attr_text": "Dropdowns!$AK$2:$AK$8"
+    },
+    {
+      "name": "Bird",
+      "attr_text": "Dropdowns!$U$2:$U$15"
+    },
+    {
+      "name": "Birds",
+      "attr_text": "Segment!$E$2:$E$13"
+    },
+    {
+      "name": "BreedSize",
+      "attr_text": "Dropdowns!$I$2:$I$10"
+    },
+    {
+      "name": "BrushType",
+      "attr_text": "Dropdowns!$AJ$2:$AJ$12"
+    },
+    {
+      "name": "CarrierFeature",
+      "attr_text": "Dropdowns!$AM$2:$AM$15"
+    },
+    {
+      "name": "ChewStyle",
+      "attr_text": "Dropdowns!$AH$3:$AH$6"
+    },
+    {
+      "name": "Chicken___Farm",
+      "attr_text": "Segment!$J$2:$J$13"
+    },
+    {
+      "name": "ClosureType",
+      "attr_text": "Dropdowns!$AN$2:$AN$7"
+    },
+    {
+      "name": "CollarType",
+      "attr_text": "Dropdowns!$AO$2:$AO$22"
+    },
+    {
+      "name": "Consumables",
+      "attr_text": "Segment!$A$2:$A$10"
+    },
+    {
+      "name": "Consumables__Dog___Cat",
+      "attr_text": "Segment!$A$2:$A$13"
+    },
+    {
+      "name": "CountryofOrigin",
+      "attr_text": "Dropdowns!$J$2:$J$13"
+    },
+    {
+      "name": "Equine",
+      "attr_text": "Segment!$D$2:$D$13"
+    },
+    {
+      "name": "Equine_Farm",
+      "attr_text": "Segment!$D$2:$D$11"
+    },
+    {
+      "name": "Farm_and_Ranch",
+      "attr_text": "Segment!$J$2:$J$10"
+    },
+    {
+      "name": "Farm_Ranch",
+      "attr_text": "Segment!$J$2:$J$11"
+    },
+    {
+      "name": "Fish",
+      "attr_text": "Dropdowns!$V$2:$V$11"
+    },
+    {
+      "name": "Food",
+      "attr_text": "Dropdowns!$D$2:$D$9"
+    },
+    {
+      "name": "Food___Treats",
+      "attr_text": "Segment!$A$4"
+    },
+    {
+      "name": "FoodFlavor",
+      "attr_text": "Dropdowns!$P$2:$P$34"
+    },
+    {
+      "name": "FoodForm",
+      "attr_text": "Dropdowns!$L$2:$L$38"
+    },
+    {
+      "name": "FoodFormSupplement",
+      "attr_text": "Dropdowns!$M$2:$M$3"
+    },
+    {
+      "name": "FoodTexture",
+      "attr_text": "Dropdowns!$N$2:$N$13"
+    },
+    {
+      "name": "Format",
+      "attr_text": "Dropdowns!$AD$2:$AD$7"
+    },
+    {
+      "name": "FTCategory",
+      "attr_text": "Dropdowns!$C$2:$C$4"
+    },
+    {
+      "name": "Hardgoods",
+      "attr_text": "Segment!$B$2:$B$9"
+    },
+    {
+      "name": "Hardgoods___Dog___Cat",
+      "attr_text": "Segment!$B$2:$B$13"
+    },
+    {
+      "name": "Hardgoods__Dog___Cat",
+      "attr_text": "Segment!$B$2:$B$13"
+    },
+    {
+      "name": "Healthcare",
+      "attr_text": "Segment!$C$2:$C$10"
+    },
+    {
+      "name": "Healthcare__Dog___Cat",
+      "attr_text": "Segment!$C$2:$C$13"
+    },
+    {
+      "name": "IntroYear",
+      "attr_text": "Dropdowns!$AC$2:$AC$10"
+    },
+    {
+      "name": "LeashCollarFeature",
+      "attr_text": "Dropdowns!$AP$2:$AP$16"
+    },
+    {
+      "name": "Lifestage",
+      "attr_text": "Dropdowns!$G$2:$G$12"
+    },
+    {
+      "name": "LitterBeddingType",
+      "attr_text": "Dropdowns!$AS$2:$AS$21"
+    },
+    {
+      "name": "LitterFeature",
+      "attr_text": "Dropdowns!$AT$3:$AT$10"
+    },
+    {
+      "name": "Material",
+      "attr_text": "Dropdowns!$AI$2:$AI$49"
+    },
+    {
+      "name": "Other",
+      "attr_text": "Dropdowns!$L$13:$L$38"
+    },
+    {
+      "name": "PackagingType",
+      "attr_text": "Dropdowns!$S$3:$S$8"
+    },
+    {
+      "name": "Pattern",
+      "attr_text": "Dropdowns!$AB$2:$AB$22"
+    },
+    {
+      "name": "PetType",
+      "attr_text": "Dropdowns!$B$2:$B$7"
+    },
+    {
+      "name": "Pharmacy",
+      "attr_text": "Segment!$C$2:$C$11"
+    },
+    {
+      "name": "Prescription",
+      "attr_text": "Dropdowns!$F$2:$F$6"
+    },
+    {
+      "name": "Prescription_Food_Treats",
+      "attr_text": "Dropdowns!$F$2:$F$6"
+    },
+    {
+      "name": "PurchaseUOM",
+      "attr_text": "Dropdowns!$T$2:$T$4"
+    },
+    {
+      "name": "Reptile",
+      "attr_text": "[2]Sheet1!#REF!"
+    },
+    {
+      "name": "Reptiles",
+      "attr_text": "Segment!$G$2:$G$13"
+    },
+    {
+      "name": "rngCategory",
+      "attr_text": "'Select Sheet & Instructions'!$H$18"
+    },
+    {
+      "name": "rngSubCategory",
+      "attr_text": "'Select Sheet & Instructions'!$K$18"
+    },
+    {
+      "name": "Season",
+      "attr_text": "Dropdowns!$Z$2:$Z$3"
+    },
+    {
+      "name": "Segments",
+      "attr_text": "Segment!$1:$1"
+    },
+    {
+      "name": "SellableUOM",
+      "attr_text": "Dropdowns!$A$2:$A$3"
+    },
+    {
+      "name": "Small_Pet",
+      "attr_text": "Dropdowns!$X$2:$X$12"
+    },
+    {
+      "name": "Small_Pets",
+      "attr_text": "Segment!$F$2:$F$13"
+    },
+    {
+      "name": "Specialty",
+      "attr_text": "Segment!$G$2:$G$10"
+    },
+    {
+      "name": "Subject",
+      "attr_text": "Dropdowns!$AE$2:$AE$20"
+    },
+    {
+      "name": "SupplementsCategory",
+      "attr_text": "CategoryCode!$C$45:$C$50"
+    },
+    {
+      "name": "tbl_foodformvalue",
+      "attr_text": "Dropdowns!$A$45:$M$45"
+    },
+    {
+      "name": "ToyFeature",
+      "attr_text": "Dropdowns!$AG$2:$AG$5"
+    },
+    {
+      "name": "ToyType",
+      "attr_text": "Dropdowns!$AF$2:$AF$42"
+    },
+    {
+      "name": "Treats",
+      "attr_text": "Dropdowns!$E$2:$E$15"
+    },
+    {
+      "name": "TreatType",
+      "attr_text": "Dropdowns!$R$2:$R$3"
+    },
+    {
+      "name": "yesno",
+      "attr_text": "Dropdowns!$Y$2:$Y$3"
+    }
+  ],
+  "feature_loss_risks": [
+    {
+      "risk": "openpyxl drops Data Validation extensions on save",
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0005"
+      ]
+    },
+    {
+      "risk": "No desktop Excel — macros cannot be executed in this environment",
+      "classification": "OBSERVED"
+    }
+  ],
+  "generated_at": "2026-08-16T19:28:46.533468+00:00",
+  "evidence_sheet_inventory": "E0002",
+  "evidence_named_ranges": "E0003"
+}

@@ -1,0 +1,769 @@
+{
+  "evidence": [
+    {
+      "evidence_id": "E0001",
+      "kind": "workbook_file",
+      "detail": "Immutable source workbook",
+      "path": "inputs/source/Blank_Chewy_PAF.xlsm",
+      "sha256": "ab8b66d31203b582650403cff87e052f0d1776dc024369301ea98af106831dd4",
+      "bytes": 2193360
+    },
+    {
+      "evidence_id": "E0002",
+      "kind": "sheet_inventory",
+      "detail": "openpyxl workbook.sheetnames + sheet_state",
+      "sheet_count": 41
+    },
+    {
+      "evidence_id": "E0003",
+      "kind": "named_ranges",
+      "detail": "openpyxl defined_names",
+      "count": 90
+    },
+    {
+      "evidence_id": "E0004",
+      "kind": "vba",
+      "detail": "xl/vbaProject.bin present; olevba extracted 46 modules"
+    },
+    {
+      "evidence_id": "E0005",
+      "kind": "tool_warning",
+      "detail": "UserWarning: Data Validation extension is not supported and will be removed"
+    },
+    {
+      "evidence_id": "E0006",
+      "kind": "worksheet",
+      "detail": "Food & Treats sheet structure",
+      "sheet": "Food & Treats",
+      "dimensions": "A1:CD102"
+    },
+    {
+      "evidence_id": "E0007",
+      "kind": "data_validation",
+      "detail": "type=decimal formula1=0.01",
+      "sheet": "Food & Treats",
+      "sqref": "BC5:BF94 BD2:BF2",
+      "type": "decimal",
+      "formula1": "0.01"
+    },
+    {
+      "evidence_id": "E0008",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "J3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0009",
+      "kind": "data_validation",
+      "detail": "type=list formula1=TreatType",
+      "sheet": "Food & Treats",
+      "sqref": "Z3",
+      "type": "list",
+      "formula1": "TreatType"
+    },
+    {
+      "evidence_id": "E0010",
+      "kind": "data_validation",
+      "detail": "type=list formula1=SellableUOM",
+      "sheet": "Food & Treats",
+      "sqref": "E3",
+      "type": "list",
+      "formula1": "SellableUOM"
+    },
+    {
+      "evidence_id": "E0011",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BK3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0012",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BL3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0013",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BG31:BG94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0014",
+      "kind": "data_validation",
+      "detail": "type=list formula1=FoodTexture",
+      "sheet": "Food & Treats",
+      "sqref": "AK3",
+      "type": "list",
+      "formula1": "FoodTexture"
+    },
+    {
+      "evidence_id": "E0015",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AE3 AE5:AE94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0016",
+      "kind": "data_validation",
+      "detail": "type=list formula1=PackagingType",
+      "sheet": "Food & Treats",
+      "sqref": "AL3",
+      "type": "list",
+      "formula1": "PackagingType"
+    },
+    {
+      "evidence_id": "E0017",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AI3:AI4 AJ4",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0018",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AH3:AH4",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0019",
+      "kind": "data_validation",
+      "detail": "type=list formula1=BreedSize",
+      "sheet": "Food & Treats",
+      "sqref": "U3",
+      "type": "list",
+      "formula1": "BreedSize"
+    },
+    {
+      "evidence_id": "E0020",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AM3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0021",
+      "kind": "data_validation",
+      "detail": "type=decimal formula1=0.01",
+      "sheet": "Food & Treats",
+      "sqref": "BC3:BF3",
+      "type": "decimal",
+      "formula1": "0.01"
+    },
+    {
+      "evidence_id": "E0022",
+      "kind": "data_validation",
+      "detail": "type=list formula1=yesno",
+      "sheet": "Food & Treats",
+      "sqref": "AS3",
+      "type": "list",
+      "formula1": "yesno"
+    },
+    {
+      "evidence_id": "E0023",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AT3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0024",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "D3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0025",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AF3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0026",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AG3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0027",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "W3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0028",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "X3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0029",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BH3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0030",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BI31:BI94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0031",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "A3 A5:A94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0032",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "B3 B5:B94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0033",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "C3 C5:C94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0034",
+      "kind": "data_validation",
+      "detail": "type=list formula1=SellableUOM",
+      "sheet": "Food & Treats",
+      "sqref": "E3 E6:E94",
+      "type": "list",
+      "formula1": "SellableUOM"
+    },
+    {
+      "evidence_id": "E0035",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AB3 AB5:AB94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0036",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AQ3 AQ5:AQ94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0037",
+      "kind": "data_validation",
+      "detail": "type=list formula1=PurchaseUOM",
+      "sheet": "Food & Treats",
+      "sqref": "BM31:BM94",
+      "type": "list",
+      "formula1": "PurchaseUOM"
+    },
+    {
+      "evidence_id": "E0038",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BP31:BP94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0039",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BQ3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0040",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BH27:BH94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0041",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BJ31:BJ94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0042",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AU3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0043",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AV3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0044",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AW3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0045",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AX3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0046",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AY3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0047",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AZ3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0048",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BA3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0049",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "H3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0050",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AA3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0051",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BB3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0052",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AC3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0053",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BN3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0054",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BO3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0055",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AD3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0056",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BG1:BG2",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0057",
+      "kind": "data_validation",
+      "detail": "type=list formula1=Lifestage",
+      "sheet": "Food & Treats",
+      "sqref": "V3",
+      "type": "list",
+      "formula1": "Lifestage"
+    },
+    {
+      "evidence_id": "E0058",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "Y3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0059",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "G3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0060",
+      "kind": "data_validation",
+      "detail": "type=list formula1=PetType",
+      "sheet": "Food & Treats",
+      "sqref": "T3",
+      "type": "list",
+      "formula1": "PetType"
+    },
+    {
+      "evidence_id": "E0061",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "N5:O94 Q5:S94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0062",
+      "kind": "data_validation",
+      "detail": "type=list formula1=SellableUOM",
+      "sheet": "Food & Treats",
+      "sqref": "E5:E94",
+      "type": "list",
+      "formula1": "SellableUOM"
+    },
+    {
+      "evidence_id": "E0063",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AA5:AA94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0064",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AC5:AC94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0065",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "AD5:AD94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0066",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BH5:BH26",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0067",
+      "kind": "data_validation",
+      "detail": "type=list formula1=PurchaseUOM",
+      "sheet": "Food & Treats",
+      "sqref": "BM5:BM30",
+      "type": "list",
+      "formula1": "PurchaseUOM"
+    },
+    {
+      "evidence_id": "E0068",
+      "kind": "data_validation",
+      "detail": "type=list formula1=yesno",
+      "sheet": "Food & Treats",
+      "sqref": "AS5:AS94 AU5:AU94 AW5:BB94 BS5:BS94",
+      "type": "list",
+      "formula1": "yesno"
+    },
+    {
+      "evidence_id": "E0069",
+      "kind": "data_validation",
+      "detail": "type=whole formula1=0",
+      "sheet": "Food & Treats",
+      "sqref": "I5:I94 BK5:BL94",
+      "type": "whole",
+      "formula1": "0"
+    },
+    {
+      "evidence_id": "E0070",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "O3:S3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0071",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "N3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0072",
+      "kind": "data_validation",
+      "detail": "type=textLength formula1=12",
+      "sheet": "Food & Treats",
+      "sqref": "I3",
+      "type": "textLength",
+      "formula1": "12"
+    },
+    {
+      "evidence_id": "E0073",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BG3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0074",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BJ3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0075",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BI3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0076",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BP3",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0077",
+      "kind": "data_validation",
+      "detail": "type=list formula1=PurchaseUOM",
+      "sheet": "Food & Treats",
+      "sqref": "BM3",
+      "type": "list",
+      "formula1": "PurchaseUOM"
+    },
+    {
+      "evidence_id": "E0078",
+      "kind": "data_validation",
+      "detail": "type=None formula1=None",
+      "sheet": "Food & Treats",
+      "sqref": "BQ5:BQ94",
+      "type": null,
+      "formula1": null
+    },
+    {
+      "evidence_id": "E0079",
+      "kind": "category_code_list",
+      "detail": "CategoryCode2 column I (Food & Treats)",
+      "sheet": "CategoryCode2",
+      "column": "I",
+      "count": 39
+    },
+    {
+      "evidence_id": "E0080",
+      "kind": "product_type_list",
+      "detail": "Product Type Values column O (Food and Treats)",
+      "sheet": "Product Type Values",
+      "column": "O",
+      "count": 24
+    },
+    {
+      "evidence_id": "E0081",
+      "kind": "validation_table",
+      "detail": "Validation_Internal tbl_validation_int",
+      "sheet": "Validation_Internal",
+      "ref": "A1:O2606",
+      "headers": [
+        "Long Desc",
+        "Short Desc",
+        "Category Code",
+        "Column1",
+        "Required Status",
+        "Restricted Value",
+        "Capitalization",
+        "Punctualization",
+        "Character Length - Min",
+        "Character Length - Max",
+        "Field Limits - Min",
+        "Avoid Duplicates",
+        "Max Dimensions",
+        "Case Validation",
+        "UPC Check Digit"
+      ]
+    },
+    {
+      "evidence_id": "E0082",
+      "kind": "vba_procedure",
+      "detail": "logs/vba_modules/Validation.bas ValidationCheck"
+    },
+    {
+      "evidence_id": "E0083",
+      "kind": "vba",
+      "detail": "Show_Instructions.Worksheet_Change intersects rngSubCategory → Change_CategoryPage"
+    },
+    {
+      "evidence_id": "E0084",
+      "kind": "vba",
+      "detail": "General.Change_CategoryPage uses rngSubCategory value as sheet name"
+    },
+    {
+      "evidence_id": "E0085",
+      "kind": "vba",
+      "detail": "ValidationCheck loops tbl_validation_int"
+    },
+    {
+      "evidence_id": "E0086",
+      "kind": "formula",
+      "detail": "Food & Treats!AQ5 =IFERROR(VLOOKUP($G5,'Product Type Values'!$BC:$BD,2,0),\"\")"
+    },
+    {
+      "evidence_id": "E0087",
+      "kind": "formula",
+      "detail": "BZ5 =IFERROR(VLOOKUP(F5,'IF THENs'!$D:$E,2,0),\"\")"
+    },
+    {
+      "evidence_id": "E0088",
+      "kind": "vba",
+      "detail": "ValidationCheck skips UPC_Case required when Sellable_UOM=Each"
+    },
+    {
+      "evidence_id": "E0089",
+      "kind": "vba",
+      "detail": "ValidationCheck skips CaliforniaReg required when CaliforniaList=no"
+    }
+  ]
+}
