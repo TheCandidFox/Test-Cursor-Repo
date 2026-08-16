@@ -1,0 +1,428 @@
+{
+  "branch_id": "BRANCH-0029",
+  "category_code": "m-dog-freeze-dried-food",
+  "sheet": "Food & Treats",
+  "data_row": 5,
+  "source_sha256": "ab8b66d31203b582650403cff87e052f0d1776dc024369301ea98af106831dd4",
+  "source_vba_sha256": "fc2546ba7170fde15980109de7b3442a13aa4b8bf8bbd9528c7c7551676bd32d",
+  "artifact_path": "generated/samples/BRANCH-0029__food-treats__m-dog-freeze-dried-food__expected-valid.xlsm",
+  "artifact_sha256": "cda5b4c4febf6117659568ad8b4a2d5d2dc72c2d796ea13a536b04a9242744d2",
+  "artifact_vba_sha256": "fc2546ba7170fde15980109de7b3442a13aa4b8bf8bbd9528c7c7551676bd32d",
+  "vba_preserved": true,
+  "expected_label": "expected-valid-workbook",
+  "chewy_status": "not_submitted",
+  "macro_executed": false,
+  "inserted_values": {
+    "Brand": {
+      "cell": "A5",
+      "value": "Cursor Test Brand",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "ProductName": {
+      "cell": "B5",
+      "value": "Synthetic m-dog-freeze-dried-food Sample",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Size": {
+      "cell": "C5",
+      "value": "5-lb bag",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Sellable_UOM": {
+      "cell": "E5",
+      "value": "Each",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "CategoryCode": {
+      "cell": "F5",
+      "value": "m-dog-freeze-dried-food",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "ProductType": {
+      "cell": "G5",
+      "value": "freeze-dried-food",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "ManuNbr": {
+      "cell": "H5",
+      "value": "CT-1001",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "UPC_Each": {
+      "cell": "I5",
+      "value": "012345678905",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Add_ProdPage": {
+      "cell": "J5",
+      "value": "No",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Tran_Repl": {
+      "cell": "K5",
+      "value": "No",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "LongDesc": {
+      "cell": "N5",
+      "value": "Is a synthetic product description used only for workbook branch coverage testing.",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "KeyBenefit1": {
+      "cell": "O5",
+      "value": "Provides a clear first benefit statement for validation length checks.",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "KeyBenefit2": {
+      "cell": "P5",
+      "value": "Provides a clear second benefit statement for validation length checks.",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "KeyBenefit3": {
+      "cell": "Q5",
+      "value": "Provides a clear third benefit statement for validation length checks.",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "KeyBenefit4": {
+      "cell": "R5",
+      "value": "Provides a clear fourth benefit statement for validation length checks.",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "KeyBenefit5": {
+      "cell": "S5",
+      "value": "Provides a clear fifth benefit statement for validation length checks.",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "PetType": {
+      "cell": "T5",
+      "value": "dog",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "BreedSize": {
+      "cell": "U5",
+      "value": "allbreeds",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "LifeStage": {
+      "cell": "V5",
+      "value": "all-lifestages",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "MadeIn": {
+      "cell": "W5",
+      "value": "united-states",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "SourcedFrom": {
+      "cell": "X5",
+      "value": "united-states",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "FoodForm": {
+      "cell": "Y5",
+      "value": "freeze-dried-food",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Ingredients": {
+      "cell": "AA5",
+      "value": "Chicken, Rice, Water.",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "GuarAnly": {
+      "cell": "AB5",
+      "value": "|Guaranteed Analysis||\n|---|---:|\n|Crude Protein|30.0% min|\n|Crude Fat|12.0% min|",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "CaloricContent": {
+      "cell": "AC5",
+      "value": "3,500 kcal/kg, 350 kcal/cup",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "FeedingInstr": {
+      "cell": "AD5",
+      "value": "Feed according to your veterinarian's guidance and the feeding table on pack.",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "TransitionIntru": {
+      "cell": "AE5",
+      "value": "Gradually transition over seven days by mixing increasing amounts with the prior diet.",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Flavor_General": {
+      "cell": "AF5",
+      "value": "poultry",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Flavor_Specific": {
+      "cell": "AG5",
+      "value": "chicken",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "SpecialDiet": {
+      "cell": "AH5",
+      "value": "grain-free",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "HealthFeature": {
+      "cell": "AI5",
+      "value": "n-a",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Dental Features": {
+      "cell": "AJ5",
+      "value": "n-a",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Occasion": {
+      "cell": "AO5",
+      "value": "n-a",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "ShelfLife": {
+      "cell": "AP5",
+      "value": "180",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "VOHC": {
+      "cell": "AR5",
+      "value": "no",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "CaliforniaList": {
+      "cell": "AS5",
+      "value": "no",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Question1": {
+      "cell": "AU5",
+      "value": "no",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Question2": {
+      "cell": "AV5",
+      "value": "No",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Question3": {
+      "cell": "AW5",
+      "value": "no",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Question4": {
+      "cell": "AX5",
+      "value": "no",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Question5": {
+      "cell": "AY5",
+      "value": "no",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Question6": {
+      "cell": "AZ5",
+      "value": "no",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Question7": {
+      "cell": "BA5",
+      "value": "no",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Question8": {
+      "cell": "BB5",
+      "value": "no",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "PkgLength": {
+      "cell": "BC5",
+      "value": 10,
+      "provenance": "synthetic-branch-coverage"
+    },
+    "PkgWidth": {
+      "cell": "BD5",
+      "value": 6,
+      "provenance": "synthetic-branch-coverage"
+    },
+    "PkgHeight": {
+      "cell": "BE5",
+      "value": 4,
+      "provenance": "synthetic-branch-coverage"
+    },
+    "PkgWeight": {
+      "cell": "BF5",
+      "value": 2.5,
+      "provenance": "synthetic-branch-coverage"
+    },
+    "CaseQty": {
+      "cell": "BG5",
+      "value": 12,
+      "provenance": "synthetic-branch-coverage"
+    },
+    "MasterCaseQty": {
+      "cell": "BH5",
+      "value": 24,
+      "provenance": "synthetic-branch-coverage"
+    },
+    "LayerQty": {
+      "cell": "BI5",
+      "value": 4,
+      "provenance": "synthetic-branch-coverage"
+    },
+    "PalletQty": {
+      "cell": "BJ5",
+      "value": 40,
+      "provenance": "synthetic-branch-coverage"
+    },
+    "MOQ": {
+      "cell": "BK5",
+      "value": 24,
+      "provenance": "synthetic-branch-coverage"
+    },
+    "OrderMultiple": {
+      "cell": "BL5",
+      "value": 12,
+      "provenance": "synthetic-branch-coverage"
+    },
+    "PurchaseUOM": {
+      "cell": "BM5",
+      "value": "Case",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "MSRP": {
+      "cell": "BN5",
+      "value": 29.99,
+      "provenance": "synthetic-branch-coverage"
+    },
+    "MAP": {
+      "cell": "BO5",
+      "value": 24.99,
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Cost": {
+      "cell": "BP5",
+      "value": 12.5,
+      "provenance": "synthetic-branch-coverage"
+    },
+    "ReadyToShip": {
+      "cell": "BS5",
+      "value": "yes",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "FirstShipDate": {
+      "cell": "BT5",
+      "value": "2026-09-01",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "ShortDesc": {
+      "cell": "BV5",
+      "value": "Synthetic freeze-dried-food for dog",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "OTB": {
+      "cell": "BW5",
+      "value": "no",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "Dropship": {
+      "cell": "BX5",
+      "value": "no",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "FoodTexture": {
+      "cell": "AK5",
+      "value": "pate",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "PackagingType": {
+      "cell": "AL5",
+      "value": "bag",
+      "provenance": "synthetic-branch-coverage"
+    },
+    "__formula_col_43": {
+      "cell": "AQ5",
+      "value": "=IFERROR(VLOOKUP($G5,'Product Type Values'!$BC:$BD,2,0),\"\")",
+      "provenance": "copied-from-source-row5-formula"
+    },
+    "__formula_col_70": {
+      "cell": "BR5",
+      "value": "=IF(BM5=\"Each\",((BG5*BK5)/BG5),IF(BM5=\"Case\",(BG5*BK5),IF(BM5=\"Master Case\",(BH5*BK5),\"\")))",
+      "provenance": "copied-from-source-row5-formula"
+    },
+    "__formula_col_78": {
+      "cell": "BZ5",
+      "value": "=IFERROR(VLOOKUP(F5,'IF THENs'!$D:$E,2,0),\"\")",
+      "provenance": "copied-from-source-row5-formula"
+    },
+    "__formula_col_79": {
+      "cell": "CA5",
+      "value": "=IFERROR(VLOOKUP(F5,'IF THENs'!$F:$G,2,0),\"\")",
+      "provenance": "copied-from-source-row5-formula"
+    },
+    "__formula_col_80": {
+      "cell": "CB5",
+      "value": "=IFERROR(VLOOKUP(AV5,'IF THENs'!A:B,2,0),\"\")",
+      "provenance": "copied-from-source-row5-formula"
+    }
+  },
+  "required_keys_targeted": [
+    "Add_ProdPage",
+    "Brand",
+    "BreedSize",
+    "CaliforniaList",
+    "CaloricContent",
+    "CaseQty",
+    "CategoryCode",
+    "Cost",
+    "FirstShipDate",
+    "Flavor_General",
+    "Flavor_Specific",
+    "FoodTexture",
+    "FoodForm",
+    "GuarAnly",
+    "HealthFeature",
+    "Ingredients",
+    "KeyBenefit1",
+    "KeyBenefit2",
+    "KeyBenefit3",
+    "KeyBenefit4",
+    "KeyBenefit5",
+    "LifeStage",
+    "LongDesc",
+    "MAP",
+    "MOQ",
+    "MSRP",
+    "MadeIn",
+    "ManuNbr",
+    "OrderMultiple",
+    "PackagingType",
+    "PetType",
+    "PkgHeight",
+    "PkgLength",
+    "PkgWeight",
+    "PkgWidth",
+    "ProductName",
+    "ProductType",
+    "PurchaseUOM",
+    "Question1",
+    "Question2",
+    "Question3",
+    "Question4",
+    "Question5",
+    "Question6",
+    "Question7",
+    "Question8",
+    "ReadyToShip",
+    "Sellable_UOM",
+    "ShelfLife",
+    "SourcedFrom",
+    "SpecialDiet",
+    "Tran_Repl",
+    "UPC_Each"
+  ],
+  "notes": [
+    "Example rows 5-8 cleared; single synthetic product written on row 5.",
+    "ValidationCheck not executed (no desktop Excel).",
+    "ProductType/FoodForm pairing is DERIVED from CategoryCode tokens — may need correction after Chewy feedback.",
+    "openpyxl may drop data-validation extensions; VBA project hash compared post-save."
+  ]
+}

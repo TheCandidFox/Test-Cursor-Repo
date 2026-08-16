@@ -1,0 +1,317 @@
+{
+  "samples": [
+    {
+      "branch_id": "BRANCH-0001",
+      "category_code": "m-cat-catnip-pet-grass",
+      "artifact": "BRANCH-0001__food-treats__m-cat-catnip-pet-grass__expected-valid.xlsm",
+      "manifest": "BRANCH-0001__manifest.json",
+      "artifact_sha256": "a3846d7a53352b2af7e7fe19ef0b50e3f69b99ef07a92a591d507efdcab27188",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0002",
+      "category_code": "m-cat-crunchy-treats",
+      "artifact": "BRANCH-0002__food-treats__m-cat-crunchy-treats__expected-valid.xlsm",
+      "manifest": "BRANCH-0002__manifest.json",
+      "artifact_sha256": "03f4763f2955f23501e1a6e0c54279b9e8aa086e685332fc13294bab65238ce7",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0003",
+      "category_code": "m-cat-dehydrated-food",
+      "artifact": "BRANCH-0003__food-treats__m-cat-dehydrated-food__expected-valid.xlsm",
+      "manifest": "BRANCH-0003__manifest.json",
+      "artifact_sha256": "415645e682007db3935dd9a683b92890e9edfb7fb97b255e659033586f519c13",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0004",
+      "category_code": "m-cat-dehydrated-treats",
+      "artifact": "BRANCH-0004__food-treats__m-cat-dehydrated-treats__expected-valid.xlsm",
+      "manifest": "BRANCH-0004__manifest.json",
+      "artifact_sha256": "d0a51b665e23293829f3912d3ab007c03a4a52280d892aba406266e31e1a482f",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0005",
+      "category_code": "m-cat-dental-treats",
+      "artifact": "BRANCH-0005__food-treats__m-cat-dental-treats__expected-valid.xlsm",
+      "manifest": "BRANCH-0005__manifest.json",
+      "artifact_sha256": "b5881c2d75d454f2a2372d863a7be2fa289fc8512f743f86856fffbe7083d942",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0006",
+      "category_code": "m-cat-dry-food",
+      "artifact": "BRANCH-0006__food-treats__m-cat-dry-food__expected-valid.xlsm",
+      "manifest": "BRANCH-0006__manifest.json",
+      "artifact_sha256": "fb7849a0df940a5af5d7b33d0fe631871bdc9c2640fad0a2e1fd945cda1e0e74",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0007",
+      "category_code": "m-cat-food-toppings-dry",
+      "artifact": "BRANCH-0007__food-treats__m-cat-food-toppings-dry__expected-valid.xlsm",
+      "manifest": "BRANCH-0007__manifest.json",
+      "artifact_sha256": "e27b3a629be6abf18898f3e39d86555476f4a620a1cccc2cca2fd8c0967b8ab3",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0008",
+      "category_code": "m-cat-food-toppings-fd-dh",
+      "artifact": "BRANCH-0008__food-treats__m-cat-food-toppings-fd-dh__expected-valid.xlsm",
+      "manifest": "BRANCH-0008__manifest.json",
+      "artifact_sha256": "32e6bf6956ead68b71dc5d1495c5de9eb984a7bafac51a3a75898c5c3248f91a",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0009",
+      "category_code": "m-cat-food-toppings-wet",
+      "artifact": "BRANCH-0009__food-treats__m-cat-food-toppings-wet__expected-valid.xlsm",
+      "manifest": "BRANCH-0009__manifest.json",
+      "artifact_sha256": "17d9aee1dbdb551ec29c2ce0c0e24a2e3a665a518f6557c74a3e28c5837d0b52",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0010",
+      "category_code": "m-cat-freeze-dried-food",
+      "artifact": "BRANCH-0010__food-treats__m-cat-freeze-dried-food__expected-valid.xlsm",
+      "manifest": "BRANCH-0010__manifest.json",
+      "artifact_sha256": "ef365578157ea9a827c8ba74122a22f39e56a9485037e62c2478d761ce6cf16b",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0011",
+      "category_code": "m-cat-freeze-dried-treats",
+      "artifact": "BRANCH-0011__food-treats__m-cat-freeze-dried-treats__expected-valid.xlsm",
+      "manifest": "BRANCH-0011__manifest.json",
+      "artifact_sha256": "a76b228262810016c536e639273dc5c4d2bfdd523d8e0e95ad0e233b515da22b",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0012",
+      "category_code": "m-fresh-cat-fresh",
+      "artifact": "BRANCH-0012__food-treats__m-fresh-cat-fresh__expected-valid.xlsm",
+      "manifest": "BRANCH-0012__manifest.json",
+      "artifact_sha256": "83696a74ddc3031db84f4687aede1196c53e5ec77a871d840a6fdf534726bd0f",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0013",
+      "category_code": "m-fresh-cat-frozen",
+      "artifact": "BRANCH-0013__food-treats__m-fresh-cat-frozen__expected-valid.xlsm",
+      "manifest": "BRANCH-0013__manifest.json",
+      "artifact_sha256": "02d09cf0fa5e3a2ba58ca8484f24c7af3c8632125b7a6886d565c99eb9d9afa4",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0014",
+      "category_code": "m-cat-jerky-treats",
+      "artifact": "BRANCH-0014__food-treats__m-cat-jerky-treats__expected-valid.xlsm",
+      "manifest": "BRANCH-0014__manifest.json",
+      "artifact_sha256": "acb7119b45b653e35faf36b0a43b7ee0ef7748710003eb6f0e3eccf85835d6e8",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0015",
+      "category_code": "m-cat-lickable-treats",
+      "artifact": "BRANCH-0015__food-treats__m-cat-lickable-treats__expected-valid.xlsm",
+      "manifest": "BRANCH-0015__manifest.json",
+      "artifact_sha256": "dc9f94ba6fa0834141a98683348cbcb56c0a419b3fc3892ace9cdb26d52eae1f",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0016",
+      "category_code": "m-cat-soft-chewy-treats",
+      "artifact": "BRANCH-0016__food-treats__m-cat-soft-chewy-treats__expected-valid.xlsm",
+      "manifest": "BRANCH-0016__manifest.json",
+      "artifact_sha256": "adf895d25b234cadb93709db391f42812161a89fe9d1e8f72184ed886053c741",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0017",
+      "category_code": "m-cat-wet-food",
+      "artifact": "BRANCH-0017__food-treats__m-cat-wet-food__expected-valid.xlsm",
+      "manifest": "BRANCH-0017__manifest.json",
+      "artifact_sha256": "96e9485c75044f57d63d68e796f81f39b8439eca52708184e8926d0575c2bc42",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0018",
+      "category_code": "m-dog-antlers",
+      "artifact": "BRANCH-0018__food-treats__m-dog-antlers__expected-valid.xlsm",
+      "manifest": "BRANCH-0018__manifest.json",
+      "artifact_sha256": "2c3739fe1fa5b2b67034458e77ac372633a704c4ee1956c2f1e805f480bb1aea",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0019",
+      "category_code": "m-dog-biscuits-crunchy-treats",
+      "artifact": "BRANCH-0019__food-treats__m-dog-biscuits-crunchy-treats__expected-valid.xlsm",
+      "manifest": "BRANCH-0019__manifest.json",
+      "artifact_sha256": "955d2789661f0535707b67c0e79cd98101da5c3ee954d826f33dbec95d6354e6",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0020",
+      "category_code": "m-dog-bones",
+      "artifact": "BRANCH-0020__food-treats__m-dog-bones__expected-valid.xlsm",
+      "manifest": "BRANCH-0020__manifest.json",
+      "artifact_sha256": "132f1641e479e2241c2a3bb949ff8b387991d439a26588e6d3b8f468ff5b4b93",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0021",
+      "category_code": "m-dog-bully-sticks",
+      "artifact": "BRANCH-0021__food-treats__m-dog-bully-sticks__expected-valid.xlsm",
+      "manifest": "BRANCH-0021__manifest.json",
+      "artifact_sha256": "eae596d558f842c5c0e49135c40c42a174f2313f60c08a1024b72365ae767ad3",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0022",
+      "category_code": "m-dog-dehydrated-food",
+      "artifact": "BRANCH-0022__food-treats__m-dog-dehydrated-food__expected-valid.xlsm",
+      "manifest": "BRANCH-0022__manifest.json",
+      "artifact_sha256": "d1a3e28e8a0025e3c21058350cd67f20b397fd49082c793b5dc315be223e756c",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0023",
+      "category_code": "m-dog-dehydrated-treats",
+      "artifact": "BRANCH-0023__food-treats__m-dog-dehydrated-treats__expected-valid.xlsm",
+      "manifest": "BRANCH-0023__manifest.json",
+      "artifact_sha256": "6fee26809eb0bd54d5ba6666fa5a9e6e29f5b802622a44e5b3fa2d4ba19b581e",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0024",
+      "category_code": "m-dog-dental-treats",
+      "artifact": "BRANCH-0024__food-treats__m-dog-dental-treats__expected-valid.xlsm",
+      "manifest": "BRANCH-0024__manifest.json",
+      "artifact_sha256": "a6503f5ea184e09b0f5dd16a9d986740e2d7067f35106b71bc5a5388144fe636",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0025",
+      "category_code": "m-dog-dry-food",
+      "artifact": "BRANCH-0025__food-treats__m-dog-dry-food__expected-valid.xlsm",
+      "manifest": "BRANCH-0025__manifest.json",
+      "artifact_sha256": "db9283bde864dccfa4be0a8fa425ccf6b2c8802979cc8ddce323505be5331340",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0026",
+      "category_code": "m-dog-food-toppings-dry",
+      "artifact": "BRANCH-0026__food-treats__m-dog-food-toppings-dry__expected-valid.xlsm",
+      "manifest": "BRANCH-0026__manifest.json",
+      "artifact_sha256": "9b2cb63ec095807fd7ea49b99b3b10d7a4ada1f406211d6eb9a52a154945dfa4",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0027",
+      "category_code": "m-dog-food-toppings-fd-dh",
+      "artifact": "BRANCH-0027__food-treats__m-dog-food-toppings-fd-dh__expected-valid.xlsm",
+      "manifest": "BRANCH-0027__manifest.json",
+      "artifact_sha256": "f3df188013394cfbdc050cd0430c67f270df9883060575b8043b55387dfaf2c3",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0028",
+      "category_code": "m-dog-food-toppings-wet",
+      "artifact": "BRANCH-0028__food-treats__m-dog-food-toppings-wet__expected-valid.xlsm",
+      "manifest": "BRANCH-0028__manifest.json",
+      "artifact_sha256": "8fa2720c6d472b4b29aa9e9dfee46ec111fe0a066a1e44ebf8556097469a8525",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0029",
+      "category_code": "m-dog-freeze-dried-food",
+      "artifact": "BRANCH-0029__food-treats__m-dog-freeze-dried-food__expected-valid.xlsm",
+      "manifest": "BRANCH-0029__manifest.json",
+      "artifact_sha256": "cda5b4c4febf6117659568ad8b4a2d5d2dc72c2d796ea13a536b04a9242744d2",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0030",
+      "category_code": "m-dog-freeze-dried-treats",
+      "artifact": "BRANCH-0030__food-treats__m-dog-freeze-dried-treats__expected-valid.xlsm",
+      "manifest": "BRANCH-0030__manifest.json",
+      "artifact_sha256": "99e364f6557669c95c5fc9bc506321d63ddbff669418ba4f24435672298fe56e",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0031",
+      "category_code": "m-fresh-dog-fresh",
+      "artifact": "BRANCH-0031__food-treats__m-fresh-dog-fresh__expected-valid.xlsm",
+      "manifest": "BRANCH-0031__manifest.json",
+      "artifact_sha256": "aabde10c3bb89c17cf16fece3af2754e9e708e513ca9032110cab7cd0344923c",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0032",
+      "category_code": "m-fresh-dog-frozen",
+      "artifact": "BRANCH-0032__food-treats__m-fresh-dog-frozen__expected-valid.xlsm",
+      "manifest": "BRANCH-0032__manifest.json",
+      "artifact_sha256": "5febfc9226d02336aabb7fa78533a1b95fb26a75edb747cb61c1f5cd475031fe",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0033",
+      "category_code": "m-dog-hard-chews",
+      "artifact": "BRANCH-0033__food-treats__m-dog-hard-chews__expected-valid.xlsm",
+      "manifest": "BRANCH-0033__manifest.json",
+      "artifact_sha256": "4730365b2d3176b37a4c2a99f0f491609af98c1e16a6efac8e6dde8f7595cab7",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0034",
+      "category_code": "m-dog-jerky-treats",
+      "artifact": "BRANCH-0034__food-treats__m-dog-jerky-treats__expected-valid.xlsm",
+      "manifest": "BRANCH-0034__manifest.json",
+      "artifact_sha256": "be359de09c5098934928b78df6b66ba17d23c3d51e541e04d7f49f6c4428c6ee",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0035",
+      "category_code": "m-dog-lickable-treats",
+      "artifact": "BRANCH-0035__food-treats__m-dog-lickable-treats__expected-valid.xlsm",
+      "manifest": "BRANCH-0035__manifest.json",
+      "artifact_sha256": "8e8a3c56bfd8ef939adc93e076267b30b37e08a841fd1538d57d9df06510ae98",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0036",
+      "category_code": "m-dog-natural-chews",
+      "artifact": "BRANCH-0036__food-treats__m-dog-natural-chews__expected-valid.xlsm",
+      "manifest": "BRANCH-0036__manifest.json",
+      "artifact_sha256": "bd0e6a63e6bfae4757b699d8e1cf5d54b7a4689ce877e965d81e428d19e19b08",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0037",
+      "category_code": "m-dog-rawhide",
+      "artifact": "BRANCH-0037__food-treats__m-dog-rawhide__expected-valid.xlsm",
+      "manifest": "BRANCH-0037__manifest.json",
+      "artifact_sha256": "0f55a35f13f8494a2d9f27f8243908113187589d9daae29809d10513a2c703dd",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0038",
+      "category_code": "m-dog-soft-chewy-treats",
+      "artifact": "BRANCH-0038__food-treats__m-dog-soft-chewy-treats__expected-valid.xlsm",
+      "manifest": "BRANCH-0038__manifest.json",
+      "artifact_sha256": "abefe496b2716cc564cdd0d8b1cb4bcbb0289f7e1505f727361ccf4da8d7df8a",
+      "vba_preserved": true
+    },
+    {
+      "branch_id": "BRANCH-0039",
+      "category_code": "m-dog-wet-food",
+      "artifact": "BRANCH-0039__food-treats__m-dog-wet-food__expected-valid.xlsm",
+      "manifest": "BRANCH-0039__manifest.json",
+      "artifact_sha256": "bb89e4147e52c4700fb75d3845ce8e5d245c1b5b97afda20f6988662e948517a",
+      "vba_preserved": true
+    }
+  ],
+  "count": 39
+}

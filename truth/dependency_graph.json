@@ -1,0 +1,661 @@
+{
+  "nodes": [
+    {
+      "id": "sheet:Select Sheet & Instructions",
+      "type": "sheet"
+    },
+    {
+      "id": "sheet:Food & Treats",
+      "type": "sheet"
+    },
+    {
+      "id": "field:CategoryCode",
+      "type": "field"
+    },
+    {
+      "id": "field:ProductType",
+      "type": "field"
+    },
+    {
+      "id": "macro:Change_CategoryPage",
+      "type": "macro"
+    },
+    {
+      "id": "macro:ValidationCheck",
+      "type": "macro"
+    },
+    {
+      "id": "table:tbl_validation_int",
+      "type": "rule_table"
+    },
+    {
+      "id": "named:rngSubCategory",
+      "type": "named_range"
+    },
+    {
+      "id": "field:Brand",
+      "type": "field",
+      "field_id": "FT-A"
+    },
+    {
+      "id": "field:ProductName",
+      "type": "field",
+      "field_id": "FT-B"
+    },
+    {
+      "id": "field:Size",
+      "type": "field",
+      "field_id": "FT-C"
+    },
+    {
+      "id": "field:Count",
+      "type": "field",
+      "field_id": "FT-D"
+    },
+    {
+      "id": "field:Sellable_UOM",
+      "type": "field",
+      "field_id": "FT-E"
+    },
+    {
+      "id": "optionset:SellableUOM",
+      "type": "option_set"
+    },
+    {
+      "id": "field:ManuNbr",
+      "type": "field",
+      "field_id": "FT-H"
+    },
+    {
+      "id": "field:UPC_Each",
+      "type": "field",
+      "field_id": "FT-I"
+    },
+    {
+      "id": "field:Add_ProdPage",
+      "type": "field",
+      "field_id": "FT-J"
+    },
+    {
+      "id": "field:Tran_Repl",
+      "type": "field",
+      "field_id": "FT-K"
+    },
+    {
+      "id": "field:ProductNum",
+      "type": "field",
+      "field_id": "FT-L"
+    },
+    {
+      "id": "field:SKU",
+      "type": "field",
+      "field_id": "FT-M"
+    },
+    {
+      "id": "field:LongDesc",
+      "type": "field",
+      "field_id": "FT-N"
+    },
+    {
+      "id": "field:KeyBenefit1",
+      "type": "field",
+      "field_id": "FT-O"
+    },
+    {
+      "id": "field:KeyBenefit2",
+      "type": "field",
+      "field_id": "FT-P"
+    },
+    {
+      "id": "field:KeyBenefit3",
+      "type": "field",
+      "field_id": "FT-Q"
+    },
+    {
+      "id": "field:KeyBenefit4",
+      "type": "field",
+      "field_id": "FT-R"
+    },
+    {
+      "id": "field:KeyBenefit5",
+      "type": "field",
+      "field_id": "FT-S"
+    },
+    {
+      "id": "field:PetType",
+      "type": "field",
+      "field_id": "FT-T"
+    },
+    {
+      "id": "optionset:PetType",
+      "type": "option_set"
+    },
+    {
+      "id": "field:BreedSize",
+      "type": "field",
+      "field_id": "FT-U"
+    },
+    {
+      "id": "optionset:BreedSize",
+      "type": "option_set"
+    },
+    {
+      "id": "field:LifeStage",
+      "type": "field",
+      "field_id": "FT-V"
+    },
+    {
+      "id": "optionset:Lifestage",
+      "type": "option_set"
+    },
+    {
+      "id": "field:MadeIn",
+      "type": "field",
+      "field_id": "FT-W"
+    },
+    {
+      "id": "field:SourcedFrom",
+      "type": "field",
+      "field_id": "FT-X"
+    },
+    {
+      "id": "field:FoodForm",
+      "type": "field",
+      "field_id": "FT-Y"
+    },
+    {
+      "id": "field:TreatType",
+      "type": "field",
+      "field_id": "FT-Z"
+    },
+    {
+      "id": "optionset:TreatType",
+      "type": "option_set"
+    },
+    {
+      "id": "field:Ingredients",
+      "type": "field",
+      "field_id": "FT-AA"
+    },
+    {
+      "id": "field:GuarAnly",
+      "type": "field",
+      "field_id": "FT-AB"
+    },
+    {
+      "id": "field:CaloricContent",
+      "type": "field",
+      "field_id": "FT-AC"
+    },
+    {
+      "id": "field:FeedingInstr",
+      "type": "field",
+      "field_id": "FT-AD"
+    },
+    {
+      "id": "field:TransitionIntru",
+      "type": "field",
+      "field_id": "FT-AE"
+    },
+    {
+      "id": "field:Flavor_General",
+      "type": "field",
+      "field_id": "FT-AF"
+    },
+    {
+      "id": "field:Flavor_Specific",
+      "type": "field",
+      "field_id": "FT-AG"
+    },
+    {
+      "id": "field:SpecialDiet",
+      "type": "field",
+      "field_id": "FT-AH"
+    },
+    {
+      "id": "field:HealthFeature",
+      "type": "field",
+      "field_id": "FT-AI"
+    },
+    {
+      "id": "field:Dental Features",
+      "type": "field",
+      "field_id": "FT-AJ"
+    },
+    {
+      "id": "field:FoodTexture",
+      "type": "field",
+      "field_id": "FT-AK"
+    },
+    {
+      "id": "optionset:FoodTexture",
+      "type": "option_set"
+    },
+    {
+      "id": "field:PackagingType",
+      "type": "field",
+      "field_id": "FT-AL"
+    },
+    {
+      "id": "optionset:PackagingType",
+      "type": "option_set"
+    },
+    {
+      "id": "field:PackageCnt",
+      "type": "field",
+      "field_id": "FT-AM"
+    },
+    {
+      "id": "field:TreatsPackageSize",
+      "type": "field",
+      "field_id": "FT-AN"
+    },
+    {
+      "id": "field:Occasion",
+      "type": "field",
+      "field_id": "FT-AO"
+    },
+    {
+      "id": "field:ShelfLife",
+      "type": "field",
+      "field_id": "FT-AP"
+    },
+    {
+      "id": "field:Cautions",
+      "type": "field",
+      "field_id": "FT-AQ"
+    },
+    {
+      "id": "field:VOHC",
+      "type": "field",
+      "field_id": "FT-AR"
+    },
+    {
+      "id": "field:CaliforniaList",
+      "type": "field",
+      "field_id": "FT-AS"
+    },
+    {
+      "id": "optionset:yesno",
+      "type": "option_set"
+    },
+    {
+      "id": "field:CaliforniaReg",
+      "type": "field",
+      "field_id": "FT-AT"
+    },
+    {
+      "id": "field:Question1",
+      "type": "field",
+      "field_id": "FT-AU"
+    },
+    {
+      "id": "field:Question2",
+      "type": "field",
+      "field_id": "FT-AV"
+    },
+    {
+      "id": "field:Question3",
+      "type": "field",
+      "field_id": "FT-AW"
+    },
+    {
+      "id": "field:Question4",
+      "type": "field",
+      "field_id": "FT-AX"
+    },
+    {
+      "id": "field:Question5",
+      "type": "field",
+      "field_id": "FT-AY"
+    },
+    {
+      "id": "field:Question6",
+      "type": "field",
+      "field_id": "FT-AZ"
+    },
+    {
+      "id": "field:Question7",
+      "type": "field",
+      "field_id": "FT-BA"
+    },
+    {
+      "id": "field:Question8",
+      "type": "field",
+      "field_id": "FT-BB"
+    },
+    {
+      "id": "field:PkgLength",
+      "type": "field",
+      "field_id": "FT-BC"
+    },
+    {
+      "id": "field:PkgWidth",
+      "type": "field",
+      "field_id": "FT-BD"
+    },
+    {
+      "id": "field:PkgHeight",
+      "type": "field",
+      "field_id": "FT-BE"
+    },
+    {
+      "id": "field:PkgWeight",
+      "type": "field",
+      "field_id": "FT-BF"
+    },
+    {
+      "id": "field:CaseQty",
+      "type": "field",
+      "field_id": "FT-BG"
+    },
+    {
+      "id": "field:MasterCaseQty",
+      "type": "field",
+      "field_id": "FT-BH"
+    },
+    {
+      "id": "field:LayerQty",
+      "type": "field",
+      "field_id": "FT-BI"
+    },
+    {
+      "id": "field:PalletQty",
+      "type": "field",
+      "field_id": "FT-BJ"
+    },
+    {
+      "id": "field:MOQ",
+      "type": "field",
+      "field_id": "FT-BK"
+    },
+    {
+      "id": "field:OrderMultiple",
+      "type": "field",
+      "field_id": "FT-BL"
+    },
+    {
+      "id": "field:PurchaseUOM",
+      "type": "field",
+      "field_id": "FT-BM"
+    },
+    {
+      "id": "optionset:PurchaseUOM",
+      "type": "option_set"
+    },
+    {
+      "id": "field:MSRP",
+      "type": "field",
+      "field_id": "FT-BN"
+    },
+    {
+      "id": "field:MAP",
+      "type": "field",
+      "field_id": "FT-BO"
+    },
+    {
+      "id": "field:Cost",
+      "type": "field",
+      "field_id": "FT-BP"
+    },
+    {
+      "id": "field:IMU",
+      "type": "field",
+      "field_id": "FT-BQ"
+    },
+    {
+      "id": "field:Sellable_Units",
+      "type": "field",
+      "field_id": "FT-BR"
+    },
+    {
+      "id": "field:ReadyToShip",
+      "type": "field",
+      "field_id": "FT-BS"
+    },
+    {
+      "id": "field:FirstShipDate",
+      "type": "field",
+      "field_id": "FT-BT"
+    },
+    {
+      "id": "field:VendorNumber",
+      "type": "field",
+      "field_id": "FT-BU"
+    },
+    {
+      "id": "field:ShortDesc",
+      "type": "field",
+      "field_id": "FT-BV"
+    },
+    {
+      "id": "field:OTB",
+      "type": "field",
+      "field_id": "FT-BW"
+    },
+    {
+      "id": "field:Dropship",
+      "type": "field",
+      "field_id": "FT-BX"
+    },
+    {
+      "id": "field:ContentSpec",
+      "type": "field",
+      "field_id": "FT-BY"
+    },
+    {
+      "id": "field:FreezerRequired",
+      "type": "field",
+      "field_id": "FT-BZ"
+    },
+    {
+      "id": "field:ReturnNot",
+      "type": "field",
+      "field_id": "FT-CA"
+    },
+    {
+      "id": "field:Proposition65",
+      "type": "field",
+      "field_id": "FT-CB"
+    },
+    {
+      "id": "field:SetupInit",
+      "type": "field",
+      "field_id": "FT-CC"
+    }
+  ],
+  "edges": [
+    {
+      "from": "named:rngSubCategory",
+      "to": "macro:Change_CategoryPage",
+      "relation": "change_triggers",
+      "evidence": [
+        "E0083"
+      ],
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "macro:Change_CategoryPage",
+      "to": "sheet:Food & Treats",
+      "relation": "unhides_and_activates_when_selected",
+      "evidence": [
+        "E0084"
+      ],
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "field:CategoryCode",
+      "to": "table:tbl_validation_int",
+      "relation": "selects_rule_subset",
+      "evidence": [
+        "E0081"
+      ],
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "macro:ValidationCheck",
+      "to": "table:tbl_validation_int",
+      "relation": "reads_rules",
+      "evidence": [
+        "E0085"
+      ],
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "field:ProductType",
+      "to": "field:Cautions",
+      "relation": "formula_vlookup",
+      "evidence": [
+        "E0086"
+      ],
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "field:CategoryCode",
+      "to": "field:FreezerRequired_derived",
+      "relation": "formula_vlookup_IF_THENs",
+      "evidence": [
+        "E0087"
+      ],
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "field:Sellable_UOM",
+      "to": "field:UPC_Case",
+      "relation": "requiredness_exception_when_Each",
+      "evidence": [
+        "E0088"
+      ],
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "field:CaliforniaList",
+      "to": "field:CaliforniaReg",
+      "relation": "requiredness_exception_when_no",
+      "evidence": [
+        "E0089"
+      ],
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:SellableUOM",
+      "to": "field:Sellable_UOM",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0010",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:PetType",
+      "to": "field:PetType",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0060",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:BreedSize",
+      "to": "field:BreedSize",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0019",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:Lifestage",
+      "to": "field:LifeStage",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0057",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:TreatType",
+      "to": "field:TreatType",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0009",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:FoodTexture",
+      "to": "field:FoodTexture",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0014",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:PackagingType",
+      "to": "field:PackagingType",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0016",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:yesno",
+      "to": "field:CaliforniaList",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0022",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:yesno",
+      "to": "field:Question1",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0042",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:yesno",
+      "to": "field:Question3",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0044",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:yesno",
+      "to": "field:Question4",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0045",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:yesno",
+      "to": "field:Question5",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0046",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:yesno",
+      "to": "field:Question6",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0047",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:yesno",
+      "to": "field:Question7",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0048",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:yesno",
+      "to": "field:Question8",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0051",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:PurchaseUOM",
+      "to": "field:PurchaseUOM",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0037",
+      "classification": "OBSERVED"
+    },
+    {
+      "from": "optionset:yesno",
+      "to": "field:ReadyToShip",
+      "relation": "constrains_allowed_values",
+      "evidence": "E0068",
+      "classification": "OBSERVED"
+    }
+  ],
+  "scope": "Food & Treats"
+}

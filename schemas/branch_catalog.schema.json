@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["sheet", "branch_count", "branches"],
+  "properties": {
+    "sheet": {"type": "string"},
+    "branch_count": {"type": "integer"},
+    "branches": {"type": "array"}
+  }
+}

@@ -1,0 +1,180 @@
+Food & Treats — Single Row Field & Dependency Map
+========================================================================
+Source SHA-256: ab8b66d31203b582650403cff87e052f0d1776dc024369301ea98af106831dd4
+Entry row template: 9 (examples rows 5-8 ignored)
+Category codes on this sheet: 39
+
+Orchestration
+-------------
+[Select Sheet & Instructions].rngSubCategory
+        | (Worksheet_Change)
+        v
+Change_CategoryPage() --> unhide/activate [Food & Treats]
+
+Validation spine
+----------------
+CategoryCode (col F)
+        |
+        +--> Validation_Internal.tbl_validation_int (All + code)
+        |         |
+        |         v
+        |    ValidationCheck() --> Validation Recap errors
+        |
+        +--> IF THENs freezer/return flags (cols BZ/CA formulas)
+ProductType (col G) --> Cautions VLOOKUP (col AQ)
+Sellable_UOM=Each --> skip required UPC_Case
+CaliforniaList=no --> skip required CaliforniaReg
+
+Sections / fields (one entry row)
+---------------------------------
+
+[Item Details]
+    A  Brand                   Brand [REQUIRED:All]
+    B  ProductName             Product Name [REQUIRED:All]
+    C  Size                    Size [CONDITIONAL by CategoryCode]
+    D  Count                   Count [CONDITIONAL by CategoryCode]
+    E  Sellable_UOM            Chewy Sellable Unit of Measure [REQUIRED:All]  dropdown:SellableUOM(2)
+    F  CategoryCode            Category Code [REQUIRED:All]
+    G  ProductType             Product Type [REQUIRED:All]
+
+[Identifying Information]
+    H  ManuNbr                 Manufacturer Number [REQUIRED:All]
+    I  UPC_Each                UPC [REQUIRED:All]
+
+[Transitions & Product Line Extensions]
+    J  Add_ProdPage            Should this item be added onto an existing product page? [REQUIRED:All]
+    K  Tran_Repl               Is this a transition or replacement item? [REQUIRED:All]
+
+[FOR CHEWY USE ONLY]
+    L  ProductNum              Product # [CHEWY ONLY]
+    M  SKU                     SKU [CHEWY ONLY]
+
+[Item Description & Key Benefits]
+    N  LongDesc                Long Description [REQUIRED:All]
+    O  KeyBenefit1             Key Benefit Bullet 1 [REQUIRED:All]
+    P  KeyBenefit2             Key Benefit Bullet 2 [REQUIRED:All]
+    Q  KeyBenefit3             Key Benefit Bullet 3 [REQUIRED:All]
+    R  KeyBenefit4             Key Benefit Bullet 4 [REQUIRED:All]
+    S  KeyBenefit5             Key Benefit Bullet 5 [REQUIRED:All]
+
+[Item Attribution]
+    T  PetType                 Pet Type [REQUIRED:All]  dropdown:PetType(6)
+    U  BreedSize               Breed Size [CONDITIONAL by CategoryCode]  dropdown:BreedSize(7)
+    V  LifeStage               Lifestage [CONDITIONAL by CategoryCode]  dropdown:Lifestage(8)
+    W  MadeIn                  Made In [REQUIRED:All]
+    X  SourcedFrom             Sourced From [REQUIRED:All]
+    Y  FoodForm                Food Form [CONDITIONAL by CategoryCode]
+    Z  TreatType               Treat Type [CONDITIONAL by CategoryCode]  dropdown:TreatType(2)
+   AA  Ingredients             Ingredients [CONDITIONAL by CategoryCode]
+   AB  GuarAnly                Guaranteed Analysis [CONDITIONAL by CategoryCode]
+   AC  CaloricContent          Caloric Content [CONDITIONAL by CategoryCode]
+   AD  FeedingInstr            Feeding Instructions [CONDITIONAL by CategoryCode]
+   AE  TransitionIntru         Transition Instructions [CONDITIONAL by CategoryCode]
+   AF  Flavor_General          Food Flavor (General) [CONDITIONAL by CategoryCode]
+   AG  Flavor_Specific         Food Flavor (Specific) [CONDITIONAL by CategoryCode]
+   AH  SpecialDiet             Special Diet [CONDITIONAL by CategoryCode]
+   AI  HealthFeature           Health Feature [CONDITIONAL by CategoryCode]
+   AJ  Dental Features         Dental Features [CONDITIONAL by CategoryCode]
+   AK  FoodTexture             Food Texture  (Wet Food Only) [CONDITIONAL by CategoryCode]  dropdown:FoodTexture(12)
+   AL  PackagingType           Packaging Type [CONDITIONAL by CategoryCode]  dropdown:PackagingType(6)
+   AM  PackageCnt              Package Count (canned food) [CONDITIONAL by CategoryCode]
+   AN  TreatsPackageSize       Treats Package Size [CONDITIONAL by CategoryCode]
+   AO  Occasion                Occasion [CONDITIONAL by CategoryCode]
+   AP  ShelfLife               Shelf Life [REQUIRED:All]
+   AQ  Cautions                Cautions [CONDITIONAL by CategoryCode]
+   AR  VOHC                    Veterinary Oral Health Counil Approved [CONDITIONAL by CategoryCode]
+   AS  CaliforniaList          Is product on California Pesticide List? [REQUIRED:All]  dropdown:yesno(2)
+   AT  CaliforniaReg           California Pesticide Registration Number [CONDITIONAL by CategoryCode]
+
+[Product Questions]
+   AU  Question1               Does the Item Description or product packaging state that this item is biodegradable, degradable, decomposable, compostable, or any statement that implies the item will breakdown? [REQUIRED:All]  dropdown:yesno(2)
+   AV  Question2               Does this product require a California Proposition 65 Warning? [REQUIRED:All]
+   AW  Question3               Is this product subject to federal EPA regulation? [REQUIRED:All]  dropdown:yesno(2)
+   AX  Question4               Is this product subject to state EPA regulation? [REQUIRED:All]  dropdown:yesno(2)
+   AY  Question5               Is this product restricted or prohibited from sale in any US state(s)? [REQUIRED:All]  dropdown:yesno(2)
+   AZ  Question6               Does the product packaging or Item Description contain a claim that the product is “organic” or “made with” any organic ingredients? [REQUIRED:All]  dropdown:yesno(2)
+   BA  Question7               Is this an ingestible or topical product that contains hemp? [REQUIRED:All]  dropdown:yesno(2)
+   BB  Question8               Does the product contain non-alkaline batteries? [REQUIRED:All]  dropdown:yesno(2)
+
+[Packaged Item Dimensions (of the individual unit as the item ships)]
+   BC  PkgLength               Package Length (inches) [REQUIRED:All]
+   BD  PkgWidth                Package Width (inches) [REQUIRED:All]
+   BE  PkgHeight               Package Height (inches) [REQUIRED:All]
+   BF  PkgWeight               Package Weight (pounds) [REQUIRED:All]
+
+[Shipping Configurations, Ordering & Pricing Information]
+   BG  CaseQty                 Case Quantity (SELLABLE UNITS) [REQUIRED:All]
+   BH  MasterCaseQty           Master Case Quantity  (SELLABLE UNITS) - CANNED FOOD [CONDITIONAL by CategoryCode]
+   BI  LayerQty                Layer Quantity (SELLABLE UNITS) [CONDITIONAL by CategoryCode]
+   BJ  PalletQty               Pallet Quantity (SELLABLE UNITS) [CONDITIONAL by CategoryCode]
+   BK  MOQ                     Minimum Order Quantity (per Purchase Unit of Measure) [REQUIRED:All]
+   BL  OrderMultiple           Order Multiple (per Purchase Unit of Measure) [REQUIRED:All]
+   BM  PurchaseUOM             Purchase Unit of Measure [REQUIRED:All]  dropdown:PurchaseUOM(3)
+   BN  MSRP                    MSRP [REQUIRED:All]
+   BO  MAP                     MAP [REQUIRED:All]
+   BP  Cost                    Cost  (per Purchase Unit of Measure) [REQUIRED:All]
+   BQ  IMU                     IMU% (Calculated Field) [CONDITIONAL by CategoryCode]
+   BR  Sellable_Units          Sellable Units per Purchase Order (Calculated Field) [CONDITIONAL by CategoryCode]
+   BS  ReadyToShip             Is this item ready to ship IMMEDIATELY? If not able to ship today, populate First Ship Date [REQUIRED:All]  dropdown:yesno(2)
+   BT  FirstShipDate           First Ship Date Please populate if this product is not able to ship today [REQUIRED:All]
+
+[CHEWY USE ONLY]
+   BU  VendorNumber            Vendor Number [CONDITIONAL by CategoryCode]
+   BV  ShortDesc               Short Description [CONDITIONAL by CategoryCode]
+   BW  OTB                     OneTimeBuy [CONDITIONAL by CategoryCode]
+   BX  Dropship                Dropship [CONDITIONAL by CategoryCode]
+   BY  ContentSpec             Content Specialist [CONDITIONAL by CategoryCode]
+   BZ  FreezerRequired         Freezer Required [CONDITIONAL by CategoryCode]
+   CA  ReturnNot               Return Not Desired [CONDITIONAL by CategoryCode]
+   CB  Proposition65           Proposition65 [CONDITIONAL by CategoryCode]
+   CC  SetupInit               Setup Initiated [CONDITIONAL by CategoryCode]
+
+Category Code branches (39)
+---------------------------
+  BRANCH-0001  m-cat-catnip-pet-grass           required_fields=65
+  BRANCH-0002  m-cat-crunchy-treats             required_fields=67
+  BRANCH-0003  m-cat-dehydrated-food            required_fields=68
+  BRANCH-0004  m-cat-dehydrated-treats          required_fields=66
+  BRANCH-0005  m-cat-dental-treats              required_fields=59
+  BRANCH-0006  m-cat-dry-food                   required_fields=70
+  BRANCH-0007  m-cat-food-toppings-dry          required_fields=63
+  BRANCH-0008  m-cat-food-toppings-fd-dh        required_fields=69
+  BRANCH-0009  m-cat-food-toppings-wet          required_fields=70
+  BRANCH-0010  m-cat-freeze-dried-food          required_fields=69
+  BRANCH-0011  m-cat-freeze-dried-treats        required_fields=72
+  BRANCH-0012  m-fresh-cat-fresh                required_fields=60
+  BRANCH-0013  m-fresh-cat-frozen               required_fields=67
+  BRANCH-0014  m-cat-jerky-treats               required_fields=66
+  BRANCH-0015  m-cat-lickable-treats            required_fields=70
+  BRANCH-0016  m-cat-soft-chewy-treats          required_fields=69
+  BRANCH-0017  m-cat-wet-food                   required_fields=71
+  BRANCH-0018  m-dog-antlers                    required_fields=66
+  BRANCH-0019  m-dog-biscuits-crunchy-treats    required_fields=71
+  BRANCH-0020  m-dog-bones                      required_fields=68
+  BRANCH-0021  m-dog-bully-sticks               required_fields=67
+  BRANCH-0022  m-dog-dehydrated-food            required_fields=71
+  BRANCH-0023  m-dog-dehydrated-treats          required_fields=71
+  BRANCH-0024  m-dog-dental-treats              required_fields=73
+  BRANCH-0025  m-dog-dry-food                   required_fields=72
+  BRANCH-0026  m-dog-food-toppings-dry          required_fields=72
+  BRANCH-0027  m-dog-food-toppings-fd-dh        required_fields=72
+  BRANCH-0028  m-dog-food-toppings-wet          required_fields=71
+  BRANCH-0029  m-dog-freeze-dried-food          required_fields=72
+  BRANCH-0030  m-dog-freeze-dried-treats        required_fields=71
+  BRANCH-0031  m-fresh-dog-fresh                required_fields=60
+  BRANCH-0032  m-fresh-dog-frozen               required_fields=71
+  BRANCH-0033  m-dog-hard-chews                 required_fields=69
+  BRANCH-0034  m-dog-jerky-treats               required_fields=72
+  BRANCH-0035  m-dog-lickable-treats            required_fields=70
+  BRANCH-0036  m-dog-natural-chews              required_fields=69
+  BRANCH-0037  m-dog-rawhide                    required_fields=68
+  BRANCH-0038  m-dog-soft-chewy-treats          required_fields=72
+  BRANCH-0039  m-dog-wet-food                   required_fields=71
+
+Equivalence classes (same required set; still separate samples)
+---------------------------------------------------------------
+  EQ-004: m-cat-dehydrated-treats, m-cat-jerky-treats
+  EQ-012: m-fresh-cat-fresh, m-fresh-dog-fresh
+  EQ-019: m-dog-bones, m-dog-rawhide
+  EQ-025: m-dog-food-toppings-dry, m-dog-food-toppings-fd-dh
+  EQ-030: m-dog-hard-chews, m-dog-natural-chews

@@ -1,0 +1,218 @@
+{
+  "option_sets": {
+    "SellableUOM": {
+      "option_set_id": "SellableUOM",
+      "values": [
+        "Each",
+        "Case"
+      ],
+      "evidence": [
+        "E0010"
+      ],
+      "classification": "OBSERVED"
+    },
+    "PetType": {
+      "option_set_id": "PetType",
+      "values": [
+        "dog",
+        "cat",
+        "small-pet",
+        "bird",
+        "fish",
+        "reptile"
+      ],
+      "evidence": [
+        "E0060"
+      ],
+      "classification": "OBSERVED"
+    },
+    "BreedSize": {
+      "option_set_id": "BreedSize",
+      "values": [
+        "allbreeds",
+        "x-small",
+        "small",
+        "medium",
+        "large",
+        "giant",
+        "n-a"
+      ],
+      "evidence": [
+        "E0019"
+      ],
+      "classification": "OBSERVED"
+    },
+    "Lifestage": {
+      "option_set_id": "Lifestage",
+      "values": [
+        "all-lifestages",
+        "adult",
+        "baby",
+        "nursing",
+        "senior",
+        "kitten",
+        "puppy",
+        "n-a"
+      ],
+      "evidence": [
+        "E0057"
+      ],
+      "classification": "OBSERVED"
+    },
+    "TreatType": {
+      "option_set_id": "TreatType",
+      "values": [
+        "lick",
+        "pill-masking"
+      ],
+      "evidence": [
+        "E0009"
+      ],
+      "classification": "OBSERVED"
+    },
+    "FoodTexture": {
+      "option_set_id": "FoodTexture",
+      "values": [
+        "aspic-gelee",
+        "bits-in-broth",
+        "chunks-in-gravy",
+        "flaked",
+        "grilled",
+        "ground",
+        "minced",
+        "mousse",
+        "pate",
+        "puree",
+        "shredded",
+        "sliced"
+      ],
+      "evidence": [
+        "E0014"
+      ],
+      "classification": "OBSERVED"
+    },
+    "PackagingType": {
+      "option_set_id": "PackagingType",
+      "values": [
+        "box",
+        "can",
+        "cup",
+        "pouch",
+        "roll",
+        "tray"
+      ],
+      "evidence": [
+        "E0016"
+      ],
+      "classification": "OBSERVED"
+    },
+    "yesno": {
+      "option_set_id": "yesno",
+      "values": [
+        "yes",
+        "no"
+      ],
+      "evidence": [
+        "E0068"
+      ],
+      "classification": "OBSERVED"
+    },
+    "PurchaseUOM": {
+      "option_set_id": "PurchaseUOM",
+      "values": [
+        "Each",
+        "Case",
+        "Master Case"
+      ],
+      "evidence": [
+        "E0037"
+      ],
+      "classification": "OBSERVED"
+    },
+    "FoodAndTreats_ProductTypes": {
+      "option_set_id": "FoodAndTreats_ProductTypes",
+      "values": [
+        "antler-treats",
+        "bones",
+        "bully-stick-treats",
+        "catnip",
+        "crunchy-treats",
+        "dehydrated-food",
+        "dehydrated-treats",
+        "dental-chew-treats",
+        "dry-food",
+        "food-topping",
+        "freeze-dried-food",
+        "freeze-dried-treats",
+        "fresh-food",
+        "frozen-food",
+        "hard-chew-treats",
+        "yak-chew",
+        "jerky-treats",
+        "lickable-treats",
+        "natural-chew-treats",
+        "pet-grass",
+        "rawhide-treats",
+        "soft-and-chewy-treats",
+        "wet-food",
+        "frozen-treats"
+      ],
+      "evidence": [
+        "E0080"
+      ],
+      "classification": "OBSERVED"
+    },
+    "FoodAndTreats_CategoryCodes": {
+      "option_set_id": "FoodAndTreats_CategoryCodes",
+      "values": [
+        "m-cat-catnip-pet-grass",
+        "m-cat-crunchy-treats",
+        "m-cat-dehydrated-food",
+        "m-cat-dehydrated-treats",
+        "m-cat-dental-treats",
+        "m-cat-dry-food",
+        "m-cat-food-toppings-dry",
+        "m-cat-food-toppings-fd-dh",
+        "m-cat-food-toppings-wet",
+        "m-cat-freeze-dried-food",
+        "m-cat-freeze-dried-treats",
+        "m-fresh-cat-fresh",
+        "m-fresh-cat-frozen",
+        "m-cat-jerky-treats",
+        "m-cat-lickable-treats",
+        "m-cat-soft-chewy-treats",
+        "m-cat-wet-food",
+        "m-dog-antlers",
+        "m-dog-biscuits-crunchy-treats",
+        "m-dog-bones",
+        "m-dog-bully-sticks",
+        "m-dog-dehydrated-food",
+        "m-dog-dehydrated-treats",
+        "m-dog-dental-treats",
+        "m-dog-dry-food",
+        "m-dog-food-toppings-dry",
+        "m-dog-food-toppings-fd-dh",
+        "m-dog-food-toppings-wet",
+        "m-dog-freeze-dried-food",
+        "m-dog-freeze-dried-treats",
+        "m-fresh-dog-fresh",
+        "m-fresh-dog-frozen",
+        "m-dog-hard-chews",
+        "m-dog-jerky-treats",
+        "m-dog-lickable-treats",
+        "m-dog-natural-chews",
+        "m-dog-rawhide",
+        "m-dog-soft-chewy-treats",
+        "m-dog-wet-food"
+      ],
+      "evidence": [
+        "E0079"
+      ],
+      "classification": "OBSERVED"
+    }
+  },
+  "evidence": [
+    "E0079",
+    "E0080"
+  ]
+}

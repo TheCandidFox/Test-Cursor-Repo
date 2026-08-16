@@ -1,0 +1,3181 @@
+{
+  "sheet": "Food & Treats",
+  "entry_row": 9,
+  "ignore_example_rows": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "field_count": 81,
+  "fields": [
+    {
+      "field_id": "FT-A",
+      "sheet": "Food & Treats",
+      "column": "A",
+      "column_index": 1,
+      "section": "Item Details",
+      "title": "Brand",
+      "field_key": "Brand",
+      "header_cells": {
+        "title": "A3",
+        "key": "A4"
+      },
+      "entry_cell_template": "A9",
+      "example_row5_value": "Example",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "A3 A5:A94",
+          "evidence": "E0031"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "A3 A5:A94",
+          "evidence": "E0031"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-B",
+      "sheet": "Food & Treats",
+      "column": "B",
+      "column_index": 2,
+      "section": "Item Details",
+      "title": "Product Name",
+      "field_key": "ProductName",
+      "header_cells": {
+        "title": "B3",
+        "key": "B4"
+      },
+      "entry_cell_template": "B9",
+      "example_row5_value": "Example Chicken & Brown Rice Recipe Grain-Free Dry Dog Food",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "B3 B5:B94",
+          "evidence": "E0032"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "B3 B5:B94",
+          "evidence": "E0032"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-C",
+      "sheet": "Food & Treats",
+      "column": "C",
+      "column_index": 3,
+      "section": "Item Details",
+      "title": "Size",
+      "field_key": "Size",
+      "header_cells": {
+        "title": "C3",
+        "key": "C4"
+      },
+      "entry_cell_template": "C9",
+      "example_row5_value": "5-lb bag",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "C3 C5:C94",
+          "evidence": "E0033"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "C3 C5:C94",
+          "evidence": "E0033"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-D",
+      "sheet": "Food & Treats",
+      "column": "D",
+      "column_index": 4,
+      "section": "Item Details",
+      "title": "Count",
+      "field_key": "Count",
+      "header_cells": {
+        "title": "D3",
+        "key": "D4"
+      },
+      "entry_cell_template": "D9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "D3",
+          "evidence": "E0024"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-E",
+      "sheet": "Food & Treats",
+      "column": "E",
+      "column_index": 5,
+      "section": "Item Details",
+      "title": "Chewy Sellable Unit of Measure",
+      "field_key": "Sellable_UOM",
+      "header_cells": {
+        "title": "E3",
+        "key": "E4"
+      },
+      "entry_cell_template": "E9",
+      "example_row5_value": "Each",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "list",
+          "formula1": "SellableUOM",
+          "sqref": "E3",
+          "evidence": "E0010"
+        },
+        {
+          "type": "list",
+          "formula1": "SellableUOM",
+          "sqref": "E3 E6:E94",
+          "evidence": "E0034"
+        },
+        {
+          "type": "list",
+          "formula1": "SellableUOM",
+          "sqref": "E3 E6:E94",
+          "evidence": "E0034"
+        },
+        {
+          "type": "list",
+          "formula1": "SellableUOM",
+          "sqref": "E5:E94",
+          "evidence": "E0062"
+        }
+      ],
+      "allowed_values": [
+        "Each",
+        "Case"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "SellableUOM",
+        "resolved_count": 2
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-F",
+      "sheet": "Food & Treats",
+      "column": "F",
+      "column_index": 6,
+      "section": "Item Details",
+      "title": "Category Code",
+      "field_key": "CategoryCode",
+      "header_cells": {
+        "title": "F3",
+        "key": "F4"
+      },
+      "entry_cell_template": "F9",
+      "example_row5_value": "m-dog-freeze-dried-food",
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-G",
+      "sheet": "Food & Treats",
+      "column": "G",
+      "column_index": 7,
+      "section": "Item Details",
+      "title": "Product Type",
+      "field_key": "ProductType",
+      "header_cells": {
+        "title": "G3",
+        "key": "G4"
+      },
+      "entry_cell_template": "G9",
+      "example_row5_value": "dry-food",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "G3",
+          "evidence": "E0059"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-H",
+      "sheet": "Food & Treats",
+      "column": "H",
+      "column_index": 8,
+      "section": "Identifying Information",
+      "title": "Manufacturer Number",
+      "field_key": "ManuNbr",
+      "header_cells": {
+        "title": "H3",
+        "key": "H4"
+      },
+      "entry_cell_template": "H9",
+      "example_row5_value": "1234",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "H3",
+          "evidence": "E0049"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-I",
+      "sheet": "Food & Treats",
+      "column": "I",
+      "column_index": 9,
+      "section": "Identifying Information",
+      "title": "UPC",
+      "field_key": "UPC_Each",
+      "header_cells": {
+        "title": "I3",
+        "key": "I4"
+      },
+      "entry_cell_template": "I9",
+      "example_row5_value": "12222222221",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "whole",
+          "formula1": "0",
+          "sqref": "I5:I94 BK5:BL94",
+          "evidence": "E0069"
+        },
+        {
+          "type": "textLength",
+          "formula1": "12",
+          "sqref": "I3",
+          "evidence": "E0072"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-J",
+      "sheet": "Food & Treats",
+      "column": "J",
+      "column_index": 10,
+      "section": "Transitions & Product Line Extensions",
+      "title": "Should this item be added onto an existing product page?",
+      "field_key": "Add_ProdPage",
+      "header_cells": {
+        "title": "J3",
+        "key": "J4"
+      },
+      "entry_cell_template": "J9",
+      "example_row5_value": "No",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "J3",
+          "evidence": "E0008"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-K",
+      "sheet": "Food & Treats",
+      "column": "K",
+      "column_index": 11,
+      "section": "Transitions & Product Line Extensions",
+      "title": "Is this a transition or replacement item?",
+      "field_key": "Tran_Repl",
+      "header_cells": {
+        "title": "K3",
+        "key": "K4"
+      },
+      "entry_cell_template": "K9",
+      "example_row5_value": "No",
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-L",
+      "sheet": "Food & Treats",
+      "column": "L",
+      "column_index": 12,
+      "section": "FOR CHEWY USE ONLY",
+      "title": "Product #",
+      "field_key": "ProductNum",
+      "header_cells": {
+        "title": "L3",
+        "key": "L4"
+      },
+      "entry_cell_template": "L9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": true,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "chewy_use_only_do_not_populate",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-M",
+      "sheet": "Food & Treats",
+      "column": "M",
+      "column_index": 13,
+      "section": "FOR CHEWY USE ONLY",
+      "title": "SKU",
+      "field_key": "SKU",
+      "header_cells": {
+        "title": "M3",
+        "key": "M4"
+      },
+      "entry_cell_template": "M9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": true,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "chewy_use_only_do_not_populate",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-N",
+      "sheet": "Food & Treats",
+      "column": "N",
+      "column_index": 14,
+      "section": "Item Description & Key Benefits",
+      "title": "Long Description",
+      "field_key": "LongDesc",
+      "header_cells": {
+        "title": "N3",
+        "key": "N4"
+      },
+      "entry_cell_template": "N9",
+      "example_row5_value": "Is full of nutritious ingredients that fuel your pet’s everyday adventures. The Salmon & Sweet Potato Recipe Grain-Free Dry Dog Food formula features real, deboned salmon with the protein and amino ac",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "N5:O94 Q5:S94",
+          "evidence": "E0061"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "N3",
+          "evidence": "E0071"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-O",
+      "sheet": "Food & Treats",
+      "column": "O",
+      "column_index": 15,
+      "section": "Item Description & Key Benefits",
+      "title": "Key Benefit Bullet 1",
+      "field_key": "KeyBenefit1",
+      "header_cells": {
+        "title": "O3",
+        "key": "O4"
+      },
+      "entry_cell_template": "O9",
+      "example_row5_value": "Grain-free dog food that’s also free of corn, wheat and soy to help food sensitive pets avoid fillers that might upset their stomach.",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "N5:O94 Q5:S94",
+          "evidence": "E0061"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "O3:S3",
+          "evidence": "E0070"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-P",
+      "sheet": "Food & Treats",
+      "column": "P",
+      "column_index": 16,
+      "section": "Item Description & Key Benefits",
+      "title": "Key Benefit Bullet 2",
+      "field_key": "KeyBenefit2",
+      "header_cells": {
+        "title": "P3",
+        "key": "P4"
+      },
+      "entry_cell_template": "P9",
+      "example_row5_value": "Nutritious fruits and vegetables like blueberries, carrots and dried kelp provide vitamins, minerals, antioxidants for immune system support, and phytonutrients.",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "O3:S3",
+          "evidence": "E0070"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-Q",
+      "sheet": "Food & Treats",
+      "column": "Q",
+      "column_index": 17,
+      "section": "Item Description & Key Benefits",
+      "title": "Key Benefit Bullet 3",
+      "field_key": "KeyBenefit3",
+      "header_cells": {
+        "title": "Q3",
+        "key": "Q4"
+      },
+      "entry_cell_template": "Q9",
+      "example_row5_value": "High-protein dog food with real, deboned salmon is not only delicious for your pup but full of amino acids that help maintain lean muscle mass.",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "N5:O94 Q5:S94",
+          "evidence": "E0061"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "O3:S3",
+          "evidence": "E0070"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-R",
+      "sheet": "Food & Treats",
+      "column": "R",
+      "column_index": 18,
+      "section": "Item Description & Key Benefits",
+      "title": "Key Benefit Bullet 4",
+      "field_key": "KeyBenefit4",
+      "header_cells": {
+        "title": "R3",
+        "key": "R4"
+      },
+      "entry_cell_template": "R9",
+      "example_row5_value": "Salmon oil and flaxseed provide omega-3 and 6 fatty acids, including long-chain DHA, which helps support your dog’s skin and coat health and brain and eye development.",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "N5:O94 Q5:S94",
+          "evidence": "E0061"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "O3:S3",
+          "evidence": "E0070"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-S",
+      "sheet": "Food & Treats",
+      "column": "S",
+      "column_index": 19,
+      "section": "Item Description & Key Benefits",
+      "title": "Key Benefit Bullet 5",
+      "field_key": "KeyBenefit5",
+      "header_cells": {
+        "title": "S3",
+        "key": "S4"
+      },
+      "entry_cell_template": "S9",
+      "example_row5_value": "Includes fiber-rich chickpeas and sweet potatoes for energy that lasts throughout every adventure.",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "N5:O94 Q5:S94",
+          "evidence": "E0061"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "O3:S3",
+          "evidence": "E0070"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-T",
+      "sheet": "Food & Treats",
+      "column": "T",
+      "column_index": 20,
+      "section": "Item Attribution",
+      "title": "Pet Type",
+      "field_key": "PetType",
+      "header_cells": {
+        "title": "T3",
+        "key": "T4"
+      },
+      "entry_cell_template": "T9",
+      "example_row5_value": "dog",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "list",
+          "formula1": "PetType",
+          "sqref": "T3",
+          "evidence": "E0060"
+        }
+      ],
+      "allowed_values": [
+        "dog",
+        "cat",
+        "small-pet",
+        "bird",
+        "fish",
+        "reptile"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "PetType",
+        "resolved_count": 6
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-U",
+      "sheet": "Food & Treats",
+      "column": "U",
+      "column_index": 21,
+      "section": "Item Attribution",
+      "title": "Breed Size",
+      "field_key": "BreedSize",
+      "header_cells": {
+        "title": "U3",
+        "key": "U4"
+      },
+      "entry_cell_template": "U9",
+      "example_row5_value": "allbreeds",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "list",
+          "formula1": "BreedSize",
+          "sqref": "U3",
+          "evidence": "E0019"
+        }
+      ],
+      "allowed_values": [
+        "allbreeds",
+        "x-small",
+        "small",
+        "medium",
+        "large",
+        "giant",
+        "n-a"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "BreedSize",
+        "resolved_count": 7
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-V",
+      "sheet": "Food & Treats",
+      "column": "V",
+      "column_index": 22,
+      "section": "Item Attribution",
+      "title": "Lifestage",
+      "field_key": "LifeStage",
+      "header_cells": {
+        "title": "V3",
+        "key": "V4"
+      },
+      "entry_cell_template": "V9",
+      "example_row5_value": "all-lifestages",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "list",
+          "formula1": "Lifestage",
+          "sqref": "V3",
+          "evidence": "E0057"
+        }
+      ],
+      "allowed_values": [
+        "all-lifestages",
+        "adult",
+        "baby",
+        "nursing",
+        "senior",
+        "kitten",
+        "puppy",
+        "n-a"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "Lifestage",
+        "resolved_count": 8
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-W",
+      "sheet": "Food & Treats",
+      "column": "W",
+      "column_index": 23,
+      "section": "Item Attribution",
+      "title": "Made In",
+      "field_key": "MadeIn",
+      "header_cells": {
+        "title": "W3",
+        "key": "W4"
+      },
+      "entry_cell_template": "W9",
+      "example_row5_value": "united-states",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "W3",
+          "evidence": "E0027"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-X",
+      "sheet": "Food & Treats",
+      "column": "X",
+      "column_index": 24,
+      "section": "Item Attribution",
+      "title": "Sourced From",
+      "field_key": "SourcedFrom",
+      "header_cells": {
+        "title": "X3",
+        "key": "X4"
+      },
+      "entry_cell_template": "X9",
+      "example_row5_value": "brazil",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "X3",
+          "evidence": "E0028"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-Y",
+      "sheet": "Food & Treats",
+      "column": "Y",
+      "column_index": 25,
+      "section": "Item Attribution",
+      "title": "Food Form",
+      "field_key": "FoodForm",
+      "header_cells": {
+        "title": "Y3",
+        "key": "Y4"
+      },
+      "entry_cell_template": "Y9",
+      "example_row5_value": "dry-food",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "Y3",
+          "evidence": "E0058"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-Z",
+      "sheet": "Food & Treats",
+      "column": "Z",
+      "column_index": 26,
+      "section": "Item Attribution",
+      "title": "Treat Type",
+      "field_key": "TreatType",
+      "header_cells": {
+        "title": "Z3",
+        "key": "Z4"
+      },
+      "entry_cell_template": "Z9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "list",
+          "formula1": "TreatType",
+          "sqref": "Z3",
+          "evidence": "E0009"
+        }
+      ],
+      "allowed_values": [
+        "lick",
+        "pill-masking"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "TreatType",
+        "resolved_count": 2
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AA",
+      "sheet": "Food & Treats",
+      "column": "AA",
+      "column_index": 27,
+      "section": "Item Attribution",
+      "title": "Ingredients",
+      "field_key": "Ingredients",
+      "header_cells": {
+        "title": "AA3",
+        "key": "AA4"
+      },
+      "entry_cell_template": "AA9",
+      "example_row5_value": "Deboned Salmon, Chicken Meal (a source of Glucosamine and Chondroitin Sulfate), Turkey Meal, Peas, Sweet Potatoes, Chickpeas, Pea Protein, Chicken Fat (Preserved with Mixed Tocopherols), Dried Plain B",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AA3",
+          "evidence": "E0050"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AA5:AA94",
+          "evidence": "E0063"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AB",
+      "sheet": "Food & Treats",
+      "column": "AB",
+      "column_index": 28,
+      "section": "Item Attribution",
+      "title": "Guaranteed Analysis",
+      "field_key": "GuarAnly",
+      "header_cells": {
+        "title": "AB3",
+        "key": "AB4"
+      },
+      "entry_cell_template": "AB9",
+      "example_row5_value": "|Guaranteed Analysis||\n|---|---:|\n|Crude Protein|32.0% min|\n|Crude Fat|14.0% min|\n|Crude Fiber|5.0% max|\n|Moisture|10.0% max|\n|Docosahexaenoic Acid (DHA)|0.05% min|\n|Calcium|1.2% min|\n|Phosphorus|1.0%",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AB3 AB5:AB94",
+          "evidence": "E0035"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AB3 AB5:AB94",
+          "evidence": "E0035"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AC",
+      "sheet": "Food & Treats",
+      "column": "AC",
+      "column_index": 29,
+      "section": "Item Attribution",
+      "title": "Caloric Content",
+      "field_key": "CaloricContent",
+      "header_cells": {
+        "title": "AC3",
+        "key": "AC4"
+      },
+      "entry_cell_template": "AC9",
+      "example_row5_value": "3,740 kcal/kg, 390 kcal/cup",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AC3",
+          "evidence": "E0052"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AC5:AC94",
+          "evidence": "E0064"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AD",
+      "sheet": "Food & Treats",
+      "column": "AD",
+      "column_index": 30,
+      "section": "Item Attribution",
+      "title": "Feeding Instructions",
+      "field_key": "FeedingInstr",
+      "header_cells": {
+        "title": "AD3",
+        "key": "AD4"
+      },
+      "entry_cell_template": "AD9",
+      "example_row5_value": "|Weight|Daily Feeding (Cup)|Calories (Day)|\n|---|---|\n|3 lbs|1/3|130|\n|6 lbs|2/3|260|\n|10 lbs|1|390|\n|15 lbs|1 1/3|520|\n|20 lbs|1 2/3|650|\n|30 lbs|2 1/4|878|\n|40 lbs|2 3/4|1,073|\n|50 lbs|3 1/4|1,268|\n",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AD3",
+          "evidence": "E0055"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AD5:AD94",
+          "evidence": "E0065"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AE",
+      "sheet": "Food & Treats",
+      "column": "AE",
+      "column_index": 31,
+      "section": "Item Attribution",
+      "title": "Transition Instructions",
+      "field_key": "TransitionIntru",
+      "header_cells": {
+        "title": "AE3",
+        "key": "AE4"
+      },
+      "entry_cell_template": "AE9",
+      "example_row5_value": "Gradually transition by adding a small amount of American Journey to your dog's current diet, gradually reducing the amount of the current diet and increasing the amount of American Journey for 7 - 10",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AE3 AE5:AE94",
+          "evidence": "E0015"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AE3 AE5:AE94",
+          "evidence": "E0015"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AF",
+      "sheet": "Food & Treats",
+      "column": "AF",
+      "column_index": 32,
+      "section": "Item Attribution",
+      "title": "Food Flavor (General)",
+      "field_key": "Flavor_General",
+      "header_cells": {
+        "title": "AF3",
+        "key": "AF4"
+      },
+      "entry_cell_template": "AF9",
+      "example_row5_value": "poultry",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AF3",
+          "evidence": "E0025"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AG",
+      "sheet": "Food & Treats",
+      "column": "AG",
+      "column_index": 33,
+      "section": "Item Attribution",
+      "title": "Food Flavor (Specific)",
+      "field_key": "Flavor_Specific",
+      "header_cells": {
+        "title": "AG3",
+        "key": "AG4"
+      },
+      "entry_cell_template": "AG9",
+      "example_row5_value": "chicken",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AG3",
+          "evidence": "E0026"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AH",
+      "sheet": "Food & Treats",
+      "column": "AH",
+      "column_index": 34,
+      "section": "Item Attribution",
+      "title": "Special Diet",
+      "field_key": "SpecialDiet",
+      "header_cells": {
+        "title": "AH3",
+        "key": "AH4"
+      },
+      "entry_cell_template": "AH9",
+      "example_row5_value": "grain-free",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AH3:AH4",
+          "evidence": "E0018"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AI",
+      "sheet": "Food & Treats",
+      "column": "AI",
+      "column_index": 35,
+      "section": "Item Attribution",
+      "title": "Health Feature",
+      "field_key": "HealthFeature",
+      "header_cells": {
+        "title": "AI3",
+        "key": "AI4"
+      },
+      "entry_cell_template": "AI9",
+      "example_row5_value": "n-a",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AI3:AI4 AJ4",
+          "evidence": "E0017"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AJ",
+      "sheet": "Food & Treats",
+      "column": "AJ",
+      "column_index": 36,
+      "section": "Item Attribution",
+      "title": "Dental Features",
+      "field_key": "Dental Features",
+      "header_cells": {
+        "title": "AJ3",
+        "key": "AJ4"
+      },
+      "entry_cell_template": "AJ9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AI3:AI4 AJ4",
+          "evidence": "E0017"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AK",
+      "sheet": "Food & Treats",
+      "column": "AK",
+      "column_index": 37,
+      "section": "Item Attribution",
+      "title": "Food Texture  (Wet Food Only)",
+      "field_key": "FoodTexture",
+      "header_cells": {
+        "title": "AK3",
+        "key": "AK4"
+      },
+      "entry_cell_template": "AK9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "list",
+          "formula1": "FoodTexture",
+          "sqref": "AK3",
+          "evidence": "E0014"
+        }
+      ],
+      "allowed_values": [
+        "aspic-gelee",
+        "bits-in-broth",
+        "chunks-in-gravy",
+        "flaked",
+        "grilled",
+        "ground",
+        "minced",
+        "mousse",
+        "pate",
+        "puree",
+        "shredded",
+        "sliced"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "FoodTexture",
+        "resolved_count": 12
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AL",
+      "sheet": "Food & Treats",
+      "column": "AL",
+      "column_index": 38,
+      "section": "Item Attribution",
+      "title": "Packaging Type",
+      "field_key": "PackagingType",
+      "header_cells": {
+        "title": "AL3",
+        "key": "AL4"
+      },
+      "entry_cell_template": "AL9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "list",
+          "formula1": "PackagingType",
+          "sqref": "AL3",
+          "evidence": "E0016"
+        }
+      ],
+      "allowed_values": [
+        "box",
+        "can",
+        "cup",
+        "pouch",
+        "roll",
+        "tray"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "PackagingType",
+        "resolved_count": 6
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AM",
+      "sheet": "Food & Treats",
+      "column": "AM",
+      "column_index": 39,
+      "section": "Item Attribution",
+      "title": "Package Count (canned food)",
+      "field_key": "PackageCnt",
+      "header_cells": {
+        "title": "AM3",
+        "key": "AM4"
+      },
+      "entry_cell_template": "AM9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AM3",
+          "evidence": "E0020"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AN",
+      "sheet": "Food & Treats",
+      "column": "AN",
+      "column_index": 40,
+      "section": "Item Attribution",
+      "title": "Treats Package Size",
+      "field_key": "TreatsPackageSize",
+      "header_cells": {
+        "title": "AN3",
+        "key": "AN4"
+      },
+      "entry_cell_template": "AN9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AO",
+      "sheet": "Food & Treats",
+      "column": "AO",
+      "column_index": 41,
+      "section": "Item Attribution",
+      "title": "Occasion",
+      "field_key": "Occasion",
+      "header_cells": {
+        "title": "AO3",
+        "key": "AO4"
+      },
+      "entry_cell_template": "AO9",
+      "example_row5_value": "n-a",
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AP",
+      "sheet": "Food & Treats",
+      "column": "AP",
+      "column_index": 42,
+      "section": "Item Attribution",
+      "title": "Shelf Life",
+      "field_key": "ShelfLife",
+      "header_cells": {
+        "title": "AP3",
+        "key": "AP4"
+      },
+      "entry_cell_template": "AP9",
+      "example_row5_value": "180",
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-AQ",
+      "sheet": "Food & Treats",
+      "column": "AQ",
+      "column_index": 43,
+      "section": "Item Attribution",
+      "title": "Cautions",
+      "field_key": "Cautions",
+      "header_cells": {
+        "title": "AQ3",
+        "key": "AQ4"
+      },
+      "entry_cell_template": "AQ9",
+      "example_row5_value": null,
+      "example_row5_formula": "=IFERROR(VLOOKUP($G5,'Product Type Values'!$BC:$BD,2,0),\"\")",
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AQ3 AQ5:AQ94",
+          "evidence": "E0036"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AQ3 AQ5:AQ94",
+          "evidence": "E0036"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AR",
+      "sheet": "Food & Treats",
+      "column": "AR",
+      "column_index": 44,
+      "section": "Item Attribution",
+      "title": "Veterinary Oral Health Counil Approved",
+      "field_key": "VOHC",
+      "header_cells": {
+        "title": "AR3",
+        "key": "AR4"
+      },
+      "entry_cell_template": "AR9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AS",
+      "sheet": "Food & Treats",
+      "column": "AS",
+      "column_index": 45,
+      "section": "Item Attribution",
+      "title": "Is product on California Pesticide List?",
+      "field_key": "CaliforniaList",
+      "header_cells": {
+        "title": "AS3",
+        "key": "AS4"
+      },
+      "entry_cell_template": "AS9",
+      "example_row5_value": "no",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "list",
+          "formula1": "yesno",
+          "sqref": "AS3",
+          "evidence": "E0022"
+        },
+        {
+          "type": "list",
+          "formula1": "yesno",
+          "sqref": "AS5:AS94 AU5:AU94 AW5:BB94 BS5:BS94",
+          "evidence": "E0068"
+        }
+      ],
+      "allowed_values": [
+        "yes",
+        "no"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "yesno",
+        "resolved_count": 2
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-AT",
+      "sheet": "Food & Treats",
+      "column": "AT",
+      "column_index": 46,
+      "section": "Item Attribution",
+      "title": "California Pesticide Registration Number",
+      "field_key": "CaliforniaReg",
+      "header_cells": {
+        "title": "AT3",
+        "key": "AT4"
+      },
+      "entry_cell_template": "AT9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AT3",
+          "evidence": "E0023"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-AU",
+      "sheet": "Food & Treats",
+      "column": "AU",
+      "column_index": 47,
+      "section": "Product Questions",
+      "title": "Does the Item Description or product packaging state that this item is biodegradable, degradable, decomposable, compostable, or any statement that implies the item will breakdown?",
+      "field_key": "Question1",
+      "header_cells": {
+        "title": "AU3",
+        "key": "AU4"
+      },
+      "entry_cell_template": "AU9",
+      "example_row5_value": "no",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AU3",
+          "evidence": "E0042"
+        },
+        {
+          "type": "list",
+          "formula1": "yesno",
+          "sqref": "AS5:AS94 AU5:AU94 AW5:BB94 BS5:BS94",
+          "evidence": "E0068"
+        }
+      ],
+      "allowed_values": [
+        "yes",
+        "no"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "yesno",
+        "resolved_count": 2
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-AV",
+      "sheet": "Food & Treats",
+      "column": "AV",
+      "column_index": 48,
+      "section": "Product Questions",
+      "title": "Does this product require a California Proposition 65 Warning?",
+      "field_key": "Question2",
+      "header_cells": {
+        "title": "AV3",
+        "key": "AV4"
+      },
+      "entry_cell_template": "AV9",
+      "example_row5_value": "No",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AV3",
+          "evidence": "E0043"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-AW",
+      "sheet": "Food & Treats",
+      "column": "AW",
+      "column_index": 49,
+      "section": "Product Questions",
+      "title": "Is this product subject to federal EPA regulation?",
+      "field_key": "Question3",
+      "header_cells": {
+        "title": "AW3",
+        "key": "AW4"
+      },
+      "entry_cell_template": "AW9",
+      "example_row5_value": "no",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AW3",
+          "evidence": "E0044"
+        },
+        {
+          "type": "list",
+          "formula1": "yesno",
+          "sqref": "AS5:AS94 AU5:AU94 AW5:BB94 BS5:BS94",
+          "evidence": "E0068"
+        }
+      ],
+      "allowed_values": [
+        "yes",
+        "no"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "yesno",
+        "resolved_count": 2
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-AX",
+      "sheet": "Food & Treats",
+      "column": "AX",
+      "column_index": 50,
+      "section": "Product Questions",
+      "title": "Is this product subject to state EPA regulation?",
+      "field_key": "Question4",
+      "header_cells": {
+        "title": "AX3",
+        "key": "AX4"
+      },
+      "entry_cell_template": "AX9",
+      "example_row5_value": "no",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AX3",
+          "evidence": "E0045"
+        },
+        {
+          "type": "list",
+          "formula1": "yesno",
+          "sqref": "AS5:AS94 AU5:AU94 AW5:BB94 BS5:BS94",
+          "evidence": "E0068"
+        }
+      ],
+      "allowed_values": [
+        "yes",
+        "no"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "yesno",
+        "resolved_count": 2
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-AY",
+      "sheet": "Food & Treats",
+      "column": "AY",
+      "column_index": 51,
+      "section": "Product Questions",
+      "title": "Is this product restricted or prohibited from sale in any US state(s)?",
+      "field_key": "Question5",
+      "header_cells": {
+        "title": "AY3",
+        "key": "AY4"
+      },
+      "entry_cell_template": "AY9",
+      "example_row5_value": "no",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AY3",
+          "evidence": "E0046"
+        },
+        {
+          "type": "list",
+          "formula1": "yesno",
+          "sqref": "AS5:AS94 AU5:AU94 AW5:BB94 BS5:BS94",
+          "evidence": "E0068"
+        }
+      ],
+      "allowed_values": [
+        "yes",
+        "no"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "yesno",
+        "resolved_count": 2
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-AZ",
+      "sheet": "Food & Treats",
+      "column": "AZ",
+      "column_index": 52,
+      "section": "Product Questions",
+      "title": "Does the product packaging or Item Description contain a claim that the product is “organic” or “made with” any organic ingredients?",
+      "field_key": "Question6",
+      "header_cells": {
+        "title": "AZ3",
+        "key": "AZ4"
+      },
+      "entry_cell_template": "AZ9",
+      "example_row5_value": "no",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "AZ3",
+          "evidence": "E0047"
+        },
+        {
+          "type": "list",
+          "formula1": "yesno",
+          "sqref": "AS5:AS94 AU5:AU94 AW5:BB94 BS5:BS94",
+          "evidence": "E0068"
+        }
+      ],
+      "allowed_values": [
+        "yes",
+        "no"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "yesno",
+        "resolved_count": 2
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BA",
+      "sheet": "Food & Treats",
+      "column": "BA",
+      "column_index": 53,
+      "section": "Product Questions",
+      "title": "Is this an ingestible or topical product that contains hemp?",
+      "field_key": "Question7",
+      "header_cells": {
+        "title": "BA3",
+        "key": "BA4"
+      },
+      "entry_cell_template": "BA9",
+      "example_row5_value": "no",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BA3",
+          "evidence": "E0048"
+        },
+        {
+          "type": "list",
+          "formula1": "yesno",
+          "sqref": "AS5:AS94 AU5:AU94 AW5:BB94 BS5:BS94",
+          "evidence": "E0068"
+        }
+      ],
+      "allowed_values": [
+        "yes",
+        "no"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "yesno",
+        "resolved_count": 2
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BB",
+      "sheet": "Food & Treats",
+      "column": "BB",
+      "column_index": 54,
+      "section": "Product Questions",
+      "title": "Does the product contain non-alkaline batteries?",
+      "field_key": "Question8",
+      "header_cells": {
+        "title": "BB3",
+        "key": "BB4"
+      },
+      "entry_cell_template": "BB9",
+      "example_row5_value": "no",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BB3",
+          "evidence": "E0051"
+        },
+        {
+          "type": "list",
+          "formula1": "yesno",
+          "sqref": "AS5:AS94 AU5:AU94 AW5:BB94 BS5:BS94",
+          "evidence": "E0068"
+        }
+      ],
+      "allowed_values": [
+        "yes",
+        "no"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "yesno",
+        "resolved_count": 2
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BC",
+      "sheet": "Food & Treats",
+      "column": "BC",
+      "column_index": 55,
+      "section": "Packaged Item Dimensions (of the individual unit as the item ships)",
+      "title": "Package Length (inches)",
+      "field_key": "PkgLength",
+      "header_cells": {
+        "title": "BC3",
+        "key": "BC4"
+      },
+      "entry_cell_template": "BC9",
+      "example_row5_value": "11",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "decimal",
+          "formula1": "0.01",
+          "sqref": "BC5:BF94 BD2:BF2",
+          "evidence": "E0007"
+        },
+        {
+          "type": "decimal",
+          "formula1": "0.01",
+          "sqref": "BC3:BF3",
+          "evidence": "E0021"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BD",
+      "sheet": "Food & Treats",
+      "column": "BD",
+      "column_index": 56,
+      "section": "Packaged Item Dimensions (of the individual unit as the item ships)",
+      "title": "Package Width (inches)",
+      "field_key": "PkgWidth",
+      "header_cells": {
+        "title": "BD3",
+        "key": "BD4"
+      },
+      "entry_cell_template": "BD9",
+      "example_row5_value": "8",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "decimal",
+          "formula1": "0.01",
+          "sqref": "BC5:BF94 BD2:BF2",
+          "evidence": "E0007"
+        },
+        {
+          "type": "decimal",
+          "formula1": "0.01",
+          "sqref": "BC5:BF94 BD2:BF2",
+          "evidence": "E0007"
+        },
+        {
+          "type": "decimal",
+          "formula1": "0.01",
+          "sqref": "BC3:BF3",
+          "evidence": "E0021"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BE",
+      "sheet": "Food & Treats",
+      "column": "BE",
+      "column_index": 57,
+      "section": "Packaged Item Dimensions (of the individual unit as the item ships)",
+      "title": "Package Height (inches)",
+      "field_key": "PkgHeight",
+      "header_cells": {
+        "title": "BE3",
+        "key": "BE4"
+      },
+      "entry_cell_template": "BE9",
+      "example_row5_value": "9",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "decimal",
+          "formula1": "0.01",
+          "sqref": "BC5:BF94 BD2:BF2",
+          "evidence": "E0007"
+        },
+        {
+          "type": "decimal",
+          "formula1": "0.01",
+          "sqref": "BC5:BF94 BD2:BF2",
+          "evidence": "E0007"
+        },
+        {
+          "type": "decimal",
+          "formula1": "0.01",
+          "sqref": "BC3:BF3",
+          "evidence": "E0021"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BF",
+      "sheet": "Food & Treats",
+      "column": "BF",
+      "column_index": 58,
+      "section": "Packaged Item Dimensions (of the individual unit as the item ships)",
+      "title": "Package Weight (pounds)",
+      "field_key": "PkgWeight",
+      "header_cells": {
+        "title": "BF3",
+        "key": "BF4"
+      },
+      "entry_cell_template": "BF9",
+      "example_row5_value": "5",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "decimal",
+          "formula1": "0.01",
+          "sqref": "BC5:BF94 BD2:BF2",
+          "evidence": "E0007"
+        },
+        {
+          "type": "decimal",
+          "formula1": "0.01",
+          "sqref": "BC5:BF94 BD2:BF2",
+          "evidence": "E0007"
+        },
+        {
+          "type": "decimal",
+          "formula1": "0.01",
+          "sqref": "BC3:BF3",
+          "evidence": "E0021"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BG",
+      "sheet": "Food & Treats",
+      "column": "BG",
+      "column_index": 59,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Case Quantity (SELLABLE UNITS)",
+      "field_key": "CaseQty",
+      "header_cells": {
+        "title": "BG3",
+        "key": "BG4"
+      },
+      "entry_cell_template": "BG9",
+      "example_row5_value": "4",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BG31:BG94",
+          "evidence": "E0013"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BG1:BG2",
+          "evidence": "E0056"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BG3",
+          "evidence": "E0073"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BH",
+      "sheet": "Food & Treats",
+      "column": "BH",
+      "column_index": 60,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Master Case Quantity  (SELLABLE UNITS) - CANNED FOOD",
+      "field_key": "MasterCaseQty",
+      "header_cells": {
+        "title": "BH3",
+        "key": "BH4"
+      },
+      "entry_cell_template": "BH9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BH3",
+          "evidence": "E0029"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BH27:BH94",
+          "evidence": "E0040"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BH5:BH26",
+          "evidence": "E0066"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-BI",
+      "sheet": "Food & Treats",
+      "column": "BI",
+      "column_index": 61,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Layer Quantity (SELLABLE UNITS)",
+      "field_key": "LayerQty",
+      "header_cells": {
+        "title": "BI3",
+        "key": "BI4"
+      },
+      "entry_cell_template": "BI9",
+      "example_row5_value": "16",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BI31:BI94",
+          "evidence": "E0030"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BI3",
+          "evidence": "E0075"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-BJ",
+      "sheet": "Food & Treats",
+      "column": "BJ",
+      "column_index": 62,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Pallet Quantity (SELLABLE UNITS)",
+      "field_key": "PalletQty",
+      "header_cells": {
+        "title": "BJ3",
+        "key": "BJ4"
+      },
+      "entry_cell_template": "BJ9",
+      "example_row5_value": "64",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BJ31:BJ94",
+          "evidence": "E0041"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BJ3",
+          "evidence": "E0074"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-BK",
+      "sheet": "Food & Treats",
+      "column": "BK",
+      "column_index": 63,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Minimum Order Quantity (per Purchase Unit of Measure)",
+      "field_key": "MOQ",
+      "header_cells": {
+        "title": "BK3",
+        "key": "BK4"
+      },
+      "entry_cell_template": "BK9",
+      "example_row5_value": "4",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BK3",
+          "evidence": "E0011"
+        },
+        {
+          "type": "whole",
+          "formula1": "0",
+          "sqref": "I5:I94 BK5:BL94",
+          "evidence": "E0069"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BL",
+      "sheet": "Food & Treats",
+      "column": "BL",
+      "column_index": 64,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Order Multiple (per Purchase Unit of Measure)",
+      "field_key": "OrderMultiple",
+      "header_cells": {
+        "title": "BL3",
+        "key": "BL4"
+      },
+      "entry_cell_template": "BL9",
+      "example_row5_value": "4",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BL3",
+          "evidence": "E0012"
+        },
+        {
+          "type": "whole",
+          "formula1": "0",
+          "sqref": "I5:I94 BK5:BL94",
+          "evidence": "E0069"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BM",
+      "sheet": "Food & Treats",
+      "column": "BM",
+      "column_index": 65,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Purchase Unit of Measure",
+      "field_key": "PurchaseUOM",
+      "header_cells": {
+        "title": "BM3",
+        "key": "BM4"
+      },
+      "entry_cell_template": "BM9",
+      "example_row5_value": "Each",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "list",
+          "formula1": "PurchaseUOM",
+          "sqref": "BM31:BM94",
+          "evidence": "E0037"
+        },
+        {
+          "type": "list",
+          "formula1": "PurchaseUOM",
+          "sqref": "BM5:BM30",
+          "evidence": "E0067"
+        },
+        {
+          "type": "list",
+          "formula1": "PurchaseUOM",
+          "sqref": "BM3",
+          "evidence": "E0077"
+        }
+      ],
+      "allowed_values": [
+        "Each",
+        "Case",
+        "Master Case"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "PurchaseUOM",
+        "resolved_count": 3
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BN",
+      "sheet": "Food & Treats",
+      "column": "BN",
+      "column_index": 66,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "MSRP",
+      "field_key": "MSRP",
+      "header_cells": {
+        "title": "BN3",
+        "key": "BN4"
+      },
+      "entry_cell_template": "BN9",
+      "example_row5_value": "20",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BN3",
+          "evidence": "E0053"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BO",
+      "sheet": "Food & Treats",
+      "column": "BO",
+      "column_index": 67,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "MAP",
+      "field_key": "MAP",
+      "header_cells": {
+        "title": "BO3",
+        "key": "BO4"
+      },
+      "entry_cell_template": "BO9",
+      "example_row5_value": "17.5",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BO3",
+          "evidence": "E0054"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BP",
+      "sheet": "Food & Treats",
+      "column": "BP",
+      "column_index": 68,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Cost  (per Purchase Unit of Measure)",
+      "field_key": "Cost",
+      "header_cells": {
+        "title": "BP3",
+        "key": "BP4"
+      },
+      "entry_cell_template": "BP9",
+      "example_row5_value": "14",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BP31:BP94",
+          "evidence": "E0038"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BP3",
+          "evidence": "E0076"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BQ",
+      "sheet": "Food & Treats",
+      "column": "BQ",
+      "column_index": 69,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "IMU% (Calculated Field)",
+      "field_key": "IMU",
+      "header_cells": {
+        "title": "BQ3",
+        "key": "BQ4"
+      },
+      "entry_cell_template": "BQ9",
+      "example_row5_value": "<openpyxl.worksheet.formula.ArrayFormula object at 0x7f5f1e681190>",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BQ3",
+          "evidence": "E0039"
+        },
+        {
+          "type": null,
+          "formula1": null,
+          "sqref": "BQ5:BQ94",
+          "evidence": "E0078"
+        }
+      ],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-BR",
+      "sheet": "Food & Treats",
+      "column": "BR",
+      "column_index": 70,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Sellable Units per Purchase Order (Calculated Field)",
+      "field_key": "Sellable_Units",
+      "header_cells": {
+        "title": "BR3",
+        "key": "BR4"
+      },
+      "entry_cell_template": "BR9",
+      "example_row5_value": null,
+      "example_row5_formula": "=IF(BM5=\"Each\",((BG5*BK5)/BG5),IF(BM5=\"Case\",(BG5*BK5),IF(BM5=\"Master Case\",(BH5*BK5),\"\")))",
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-BS",
+      "sheet": "Food & Treats",
+      "column": "BS",
+      "column_index": 71,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Is this item ready to ship IMMEDIATELY? If not able to ship today, populate First Ship Date",
+      "field_key": "ReadyToShip",
+      "header_cells": {
+        "title": "BS3",
+        "key": "BS4"
+      },
+      "entry_cell_template": "BS9",
+      "example_row5_value": "no",
+      "example_row5_formula": null,
+      "data_validations": [
+        {
+          "type": "list",
+          "formula1": "yesno",
+          "sqref": "AS5:AS94 AU5:AU94 AW5:BB94 BS5:BS94",
+          "evidence": "E0068"
+        }
+      ],
+      "allowed_values": [
+        "yes",
+        "no"
+      ],
+      "allowed_values_source": {
+        "kind": "named_range",
+        "name": "yesno",
+        "resolved_count": 2
+      },
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BT",
+      "sheet": "Food & Treats",
+      "column": "BT",
+      "column_index": 72,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "First Ship Date Please populate if this product is not able to ship today",
+      "field_key": "FirstShipDate",
+      "header_cells": {
+        "title": "BT3",
+        "key": "BT4"
+      },
+      "entry_cell_template": "BT9",
+      "example_row5_value": "2026-01-01 00:00:00",
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "required_when_All_rule",
+      "unresolved_questions": [],
+      "required_evidence": [
+        "E0081"
+      ]
+    },
+    {
+      "field_id": "FT-BU",
+      "sheet": "Food & Treats",
+      "column": "BU",
+      "column_index": 73,
+      "section": "CHEWY USE ONLY",
+      "title": "Vendor Number",
+      "field_key": "VendorNumber",
+      "header_cells": {
+        "title": "BU3",
+        "key": "BU4"
+      },
+      "entry_cell_template": "BU9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-BV",
+      "sheet": "Food & Treats",
+      "column": "BV",
+      "column_index": 74,
+      "section": "CHEWY USE ONLY",
+      "title": "Short Description",
+      "field_key": "ShortDesc",
+      "header_cells": {
+        "title": "BV3",
+        "key": "BV4"
+      },
+      "entry_cell_template": "BV9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-BW",
+      "sheet": "Food & Treats",
+      "column": "BW",
+      "column_index": 75,
+      "section": "CHEWY USE ONLY",
+      "title": "OneTimeBuy",
+      "field_key": "OTB",
+      "header_cells": {
+        "title": "BW3",
+        "key": "BW4"
+      },
+      "entry_cell_template": "BW9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-BX",
+      "sheet": "Food & Treats",
+      "column": "BX",
+      "column_index": 76,
+      "section": "CHEWY USE ONLY",
+      "title": "Dropship",
+      "field_key": "Dropship",
+      "header_cells": {
+        "title": "BX3",
+        "key": "BX4"
+      },
+      "entry_cell_template": "BX9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-BY",
+      "sheet": "Food & Treats",
+      "column": "BY",
+      "column_index": 77,
+      "section": "CHEWY USE ONLY",
+      "title": "Content Specialist",
+      "field_key": "ContentSpec",
+      "header_cells": {
+        "title": "BY3",
+        "key": "BY4"
+      },
+      "entry_cell_template": "BY9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-BZ",
+      "sheet": "Food & Treats",
+      "column": "BZ",
+      "column_index": 78,
+      "section": "CHEWY USE ONLY",
+      "title": "Freezer Required",
+      "field_key": "FreezerRequired",
+      "header_cells": {
+        "title": "BZ3",
+        "key": "BZ4"
+      },
+      "entry_cell_template": "BZ9",
+      "example_row5_value": null,
+      "example_row5_formula": "=IFERROR(VLOOKUP(F5,'IF THENs'!$D:$E,2,0),\"\")",
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-CA",
+      "sheet": "Food & Treats",
+      "column": "CA",
+      "column_index": 79,
+      "section": "CHEWY USE ONLY",
+      "title": "Return Not Desired",
+      "field_key": "ReturnNot",
+      "header_cells": {
+        "title": "CA3",
+        "key": "CA4"
+      },
+      "entry_cell_template": "CA9",
+      "example_row5_value": null,
+      "example_row5_formula": "=IFERROR(VLOOKUP(F5,'IF THENs'!$F:$G,2,0),\"\")",
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-CB",
+      "sheet": "Food & Treats",
+      "column": "CB",
+      "column_index": 80,
+      "section": "CHEWY USE ONLY",
+      "title": "Proposition65",
+      "field_key": "Proposition65",
+      "header_cells": {
+        "title": "CB3",
+        "key": "CB4"
+      },
+      "entry_cell_template": "CB9",
+      "example_row5_value": null,
+      "example_row5_formula": "=IFERROR(VLOOKUP(AV5,'IF THENs'!A:B,2,0),\"\")",
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    },
+    {
+      "field_id": "FT-CC",
+      "sheet": "Food & Treats",
+      "column": "CC",
+      "column_index": 81,
+      "section": "CHEWY USE ONLY",
+      "title": "Setup Initiated",
+      "field_key": "SetupInit",
+      "header_cells": {
+        "title": "CC3",
+        "key": "CC4"
+      },
+      "entry_cell_template": "CC9",
+      "example_row5_value": null,
+      "example_row5_formula": null,
+      "data_validations": [],
+      "allowed_values": null,
+      "allowed_values_source": null,
+      "chewy_use_only": false,
+      "classification": "OBSERVED",
+      "evidence": [
+        "E0006",
+        "E0001"
+      ],
+      "required_status": "conditional_or_optional_see_category_code",
+      "unresolved_questions": []
+    }
+  ],
+  "evidence": [
+    "E0006",
+    "E0001"
+  ],
+  "classification_note": "Titles/keys/validations OBSERVED; requiredness from Validation_Internal OBSERVED per Category Code"
+}

@@ -9,9 +9,11 @@ venv/
 *.tmp
 *.bak
 
-# Keep generated samples optional; large packages ignored by default
-generated/packages/*.zip
+# Bulky regenerated sample workbooks (package ZIP retains distributable copies)
+generated/samples/*.xlsm
 logs/*.log
+logs/*.run.txt
+__pycache__/
 
 # OS
 .DS_Store

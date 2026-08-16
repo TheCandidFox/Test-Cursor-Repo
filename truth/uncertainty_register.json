@@ -1,0 +1,32 @@
+{
+  "uncertainties": [
+    {
+      "id": "U0001",
+      "topic": "ProductType ↔ CategoryCode allowed pairs",
+      "status": "open",
+      "classification": "UNKNOWN",
+      "detail": "Header validations for CategoryCode/ProductType often type=None (extension). Static named ranges alone do not prove legal pairs."
+    },
+    {
+      "id": "U0002",
+      "topic": "Macro runtime ValidationCheck",
+      "status": "blocked_no_excel",
+      "classification": "OBSERVED",
+      "detail": "Cannot execute ValidationCheck on this Linux agent."
+    },
+    {
+      "id": "U0003",
+      "topic": "Chewy server-side acceptance",
+      "status": "open",
+      "classification": "HYPOTHESIS",
+      "detail": "No external results yet."
+    },
+    {
+      "id": "U0004",
+      "topic": "openpyxl save fidelity",
+      "status": "open",
+      "classification": "OBSERVED",
+      "detail": "Data validation extensions may be stripped on save; sample generator must preserve vbaProject.bin and minimize feature loss."
+    }
+  ]
+}
