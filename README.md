@@ -10,6 +10,11 @@ Experimental, auditable workflow for analyzing Chewy's macro-enabled Product Add
 - Visual map: `reports/visual_field_dependency_map.txt` (JSON twin alongside)
 - Samples package: `generated/packages/chewy_branch_samples_v01.zip`
 
+## Resume / next session
+
+Phases 0–5 are done on branch `cursor/chewy-workbook-mapping-fddf` (not `main`).  
+See **`reports/checkpoints/NEXT_SESSION.md`** for Chewy upload steps and the Phase 6 resume prompt.
+
 ## Quick commands
 
 ```bash
