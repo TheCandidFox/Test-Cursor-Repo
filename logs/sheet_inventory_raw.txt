@@ -1,0 +1,162 @@
+SHA256 ab8b66d31203b582650403cff87e052f0d1776dc024369301ea98af106831dd4
+SIZE 2193360
+SHEET_COUNT 41
+SHEET	Select Sheet & Instructions	state=visible	dim=A1:AP416	max=416x42
+SHEET	Validation_Internal	state=veryHidden	dim=A1:O2606	max=2606x15
+SHEET	Segment	state=veryHidden	dim=A1:J48	max=48x10
+SHEET	IF THENs	state=veryHidden	dim=A1:J5	max=5x10
+SHEET	CategoryCode	state=veryHidden	dim=A1:D420	max=420x4
+SHEET	CategoryCode2	state=veryHidden	dim=A1:AY330	max=330x51
+SHEET	Product Type Values	state=veryHidden	dim=A1:DE171	max=171x109
+SHEET	Validation Recap	state=visible	dim=A1:E1	max=1x5
+SHEET	Dropdowns	state=veryHidden	dim=A1:JU199	max=199x281
+SHEET	Pet Bird	state=veryHidden	dim=A1:CW102	max=102x101
+SHEET	Reptiles- Terrariums & Supplies	state=veryHidden	dim=A1:CR102	max=102x96
+SHEET	Small Pets-Food & Wellness	state=veryHidden	dim=A1:CA102	max=102x79
+SHEET	Small Pets- Habitats & Supplies	state=veryHidden	dim=A1:CI102	max=102x87
+SHEET	Beds, Crates & Crate Mats	state=veryHidden	dim=A1:CY102	max=102x103
+SHEET	Reptiles- Food & Wellness	state=veryHidden	dim=A1:BV102	max=102x74
+SHEET	Cleaning Supplies	state=veryHidden	dim=A1:BY102	max=102x77
+SHEET	Farm	state=veryHidden	dim=A1:CK102	max=102x89
+SHEET	Supplements, Dental, Calming	state=veryHidden	dim=A1:CL102	max=102x90
+SHEET	Flea & Tick	state=veryHidden	dim=A1:CL102	max=102x90
+SHEET	Home Goods	state=veryHidden	dim=A1:DG102	max=102x111
+SHEET	Pens, Gates, Doors, Steps	state=veryHidden	dim=A1:CR102	max=102x96
+SHEET	Grooming	state=veryHidden	dim=A1:BW102	max=102x75
+SHEET	Fish- Aquariums & Supplies	state=veryHidden	dim=A1:CN102	max=102x92
+SHEET	First Aid, Recovery, Test Kits	state=veryHidden	dim=A1:CI102	max=102x87
+SHEET	Litter & Waste Management	state=veryHidden	dim=A1:CH102	max=102x86
+SHEET	Apparel	state=veryHidden	dim=A1:CJ102	max=102x88
+SHEET	Wild Bird	state=veryHidden	dim=A1:CN102	max=102x92
+SHEET	Stable Supplies & Tack	state=veryHidden	dim=A1:CN102	max=102x92
+SHEET	Food & Treats	state=visible	dim=A1:CD102	max=102x82
+SHEET	Bowls & Feeders	state=veryHidden	dim=A1:CI93	max=93x87
+SHEET	Health & Wellness (Equine)	state=veryHidden	dim=A1:CA102	max=102x79
+SHEET	Prescription Food & Treats	state=veryHidden	dim=A1:CD102	max=102x82
+SHEET	Leashes, Collars, Harnesses	state=veryHidden	dim=A1:CT102	max=102x98
+SHEET	Fish- Food & Wellness	state=veryHidden	dim=A1:BX102	max=102x76
+SHEET	Food & Treats (Equine)	state=veryHidden	dim=A1:BV102	max=102x74
+SHEET	Chicken	state=veryHidden	dim=A1:BX102	max=102x76
+SHEET	Grooming (Equine)	state=veryHidden	dim=A1:BT102	max=102x72
+SHEET	Toys	state=veryHidden	dim=A1:CI102	max=102x87
+SHEET	Books & Calendars	state=veryHidden	dim=A1:BP102	max=102x68
+SHEET	Furniture	state=veryHidden	dim=A1:CL102	max=102x90
+SHEET	Kennels & Carriers	state=veryHidden	dim=A1:CI101	max=101x87
+
+=== Food & Treats detail ===
+state visible
+dimensions A1:CD102
+max_row 102 max_col 82
+merged_count 11
+data_validations 72
+
+--- grid sample rows 1-40 cols A-T ---
+R1: A=Item Details | H=Identifying Information | J=Transitions & Product Line Extensions | L=FOR CHEWY USE ONLY | N=Item Description & Key Benefits | T=Item Attribution
+R2: T=Add More
+R3: A=Brand | B=Product Name | C=Size | D=Count | E=Chewy Sellable Unit of Measure | F=Category Code | G=Product Type | H=Manufacturer Number | I=UPC | J=Should this item be added onto an existing product page?  | K=Is this a transition or replacement item? | L=Product # | M=SKU | N=Long Description | O=Key Benefit Bullet 1 | P=Key Benefit Bullet 2 | Q=Key Benefit Bullet 3 | R=Key Benefit Bullet 4 | S=Key Benefit Bullet 5 | T=Pet Type
+R4: A=Brand | B=ProductName | C=Size | D=Count | E=Sellable_UOM | F=CategoryCode | G=ProductType | H=ManuNbr | I=UPC_Each | J=Add_ProdPage | K=Tran_Repl | L=ProductNum | M=SKU | N=LongDesc | O=KeyBenefit1 | P=KeyBenefit2 | Q=KeyBenefit3 | R=KeyBenefit4 | S=KeyBenefit5 | T=PetType
+R5: A=Example | B=Example Chicken & Brown Rice Recipe Grain-Free Dry Dog Food | C=5-lb bag | E=Each | F=m-dog-freeze-dried-food | G=dry-food | H=1234 | I=12222222221 | J=No | K=No | N=Is full of nutritious ingredients that fuel your pet’s everyday adv... | O=Grain-free dog food that’s also free of corn, wheat and soy to help... | P=Nutritious fruits and vegetables like blueberries, carrots and drie... | Q=High-protein dog food with real, deboned salmon is not only delicio... | R=Salmon oil and flaxseed provide omega-3 and 6 fatty acids, includin... | S=Includes fiber-rich chickpeas and sweet potatoes for energy that la... | T=dog
+R6: A=Example | B=Example Chicken & Brown Rice Recipe Grain-Free Dry Dog Food | C=10-lb bag | E=Each | F=m-dog-freeze-dried-food | G=dry-food | H=1235 | I=1112223334415 | J=No | K=No | N=Is full of nutritious ingredients that fuel your pet’s everyday adv... | O=Grain-free dog food that’s also free of corn, wheat and soy to help... | P=Nutritious fruits and vegetables like blueberries, carrots and drie... | Q=High-protein dog food with real, deboned salmon is not only delicio... | R=Salmon oil and flaxseed provide omega-3 and 6 fatty acids, includin... | S=Includes fiber-rich chickpeas and sweet potatoes for energy that la... | T=dog
+R7: A=Example | B=Example Beef & Carrot Stew Recipe Grain-Free Canned Cat Food | C=6-oz can, case of 12 | E=Case | F=m-dog-freeze-dried-food | G=dry-food | H=9875 | I=111222333440 | J=No | K=No | N=Is full of nutritious ingredients that fuel your pet’s everyday adv... | O=Grain-free dog food that’s also free of corn, wheat and soy to help... | P=Nutritious fruits and vegetables like blueberries, carrots and drie... | Q=High-protein dog food with real, deboned salmon is not only delicio... | R=Salmon oil and flaxseed provide omega-3 and 6 fatty acids, includin... | S=Includes fiber-rich chickpeas and sweet potatoes for energy that la... | T=cat
+R8: A=Example | B=Example Chicken & Cheese Flavor Dog Treats | C=12-oz bag | E=Each | F=m-dog-freeze-dried-food | G=soft-and-chewy-treats | H=9854 | I=111222333445 | J=No | K=No | N=Is full of nutritious ingredients that fuel your pet’s everyday adv... | O=Grain-free dog food that’s also free of corn, wheat and soy to help... | P=Nutritious fruits and vegetables like blueberries, carrots and drie... | Q=High-protein dog food with real, deboned salmon is not only delicio... | R=Salmon oil and flaxseed provide omega-3 and 6 fatty acids, includin... | S=Includes fiber-rich chickpeas and sweet potatoes for energy that la... | T=dog
+
+--- interesting cells scan rows 1-120 cols A-H ---
+A3: 'Brand'
+B3: 'Product Name'
+F3: 'Category Code'
+A4: 'Brand'
+F4: 'CategoryCode'
+A5: 'Example'
+B5: 'Example Chicken & Brown Rice Recipe Grain-Free Dry Dog Food'
+A6: 'Example'
+B6: 'Example Chicken & Brown Rice Recipe Grain-Free Dry Dog Food'
+A7: 'Example'
+B7: 'Example Beef & Carrot Stew Recipe Grain-Free Canned Cat Food'
+A8: 'Example'
+B8: 'Example Chicken & Cheese Flavor Dog Treats'
+
+--- defined names count 90
+_xlpm.CaseQty -> #NAME?
+_xlpm.colCaseQty -> #NAME?
+_xlpm.colCost -> #NAME?
+_xlpm.colMAP -> #NAME?
+_xlpm.colMCaseQty -> #NAME?
+_xlpm.colMSRP -> #NAME?
+_xlpm.colPurchase -> #NAME?
+_xlpm.colSellable -> #NAME?
+_xlpm.CostV -> #NAME?
+_xlpm.CostVal -> #NAME?
+_xlpm.CQty -> #NAME?
+_xlpm.data -> #NAME?
+_xlpm.Eff -> #NAME?
+_xlpm.EffPrice -> #NAME?
+_xlpm.hdr -> #NAME?
+_xlpm.MAPv -> #NAME?
+_xlpm.MAPval -> #NAME?
+_xlpm.MCaseQty -> #NAME?
+_xlpm.MCQty -> #NAME?
+_xlpm.MSRP -> #NAME?
+_xlpm.MSRPval -> #NAME?
+_xlpm.Purchase -> #NAME?
+_xlpm.PurU -> #NAME?
+_xlpm.Sellable -> #NAME?
+_xlpm.SellU -> #NAME?
+ApparelStyle -> Dropdowns!$AA$2:$AA$3
+AquariumType -> Dropdowns!$AU$2:$AU$5
+BedType -> Dropdowns!$AK$2:$AK$8
+Bird -> Dropdowns!$U$2:$U$15
+Birds -> Segment!$E$2:$E$13
+BreedSize -> Dropdowns!$I$2:$I$10
+BrushType -> Dropdowns!$AJ$2:$AJ$12
+CarrierFeature -> Dropdowns!$AM$2:$AM$15
+ChewStyle -> Dropdowns!$AH$3:$AH$6
+Chicken___Farm -> Segment!$J$2:$J$13
+ClosureType -> Dropdowns!$AN$2:$AN$7
+CollarType -> Dropdowns!$AO$2:$AO$22
+Consumables -> Segment!$A$2:$A$10
+Consumables__Dog___Cat -> Segment!$A$2:$A$13
+CountryofOrigin -> Dropdowns!$J$2:$J$13
+Equine -> Segment!$D$2:$D$13
+Equine_Farm -> Segment!$D$2:$D$11
+Farm_and_Ranch -> Segment!$J$2:$J$10
+Farm_Ranch -> Segment!$J$2:$J$11
+Fish -> Dropdowns!$V$2:$V$11
+Food -> Dropdowns!$D$2:$D$9
+Food___Treats -> Segment!$A$4
+FoodFlavor -> Dropdowns!$P$2:$P$34
+FoodForm -> Dropdowns!$L$2:$L$38
+FoodFormSupplement -> Dropdowns!$M$2:$M$3
+... and 40 more
+
+--- data validations (first 30) ---
+type=decimal sqref=BC5:BF94 BD2:BF2 formula1=0.01
+type=None sqref=J3 formula1=None
+type=list sqref=Z3 formula1=TreatType
+type=list sqref=E3 formula1=SellableUOM
+type=None sqref=BK3 formula1=None
+type=None sqref=BL3 formula1=None
+type=None sqref=BG31:BG94 formula1=None
+type=list sqref=AK3 formula1=FoodTexture
+type=None sqref=AE3 AE5:AE94 formula1=None
+type=list sqref=AL3 formula1=PackagingType
+type=None sqref=AI3:AI4 AJ4 formula1=None
+type=None sqref=AH3:AH4 formula1=None
+type=list sqref=U3 formula1=BreedSize
+type=None sqref=AM3 formula1=None
+type=decimal sqref=BC3:BF3 formula1=0.01
+type=list sqref=AS3 formula1=yesno
+type=None sqref=AT3 formula1=None
+type=None sqref=D3 formula1=None
+type=None sqref=AF3 formula1=None
+type=None sqref=AG3 formula1=None
+type=None sqref=W3 formula1=None
+type=None sqref=X3 formula1=None
+type=None sqref=BH3 formula1=None
+type=None sqref=BI31:BI94 formula1=None
+type=None sqref=A3 A5:A94 formula1=None
+type=None sqref=B3 B5:B94 formula1=None
+type=None sqref=C3 C5:C94 formula1=None
+type=list sqref=E3 E6:E94 formula1=SellableUOM
+type=None sqref=AB3 AB5:AB94 formula1=None
+type=None sqref=AQ3 AQ5:AQ94 formula1=None
+...

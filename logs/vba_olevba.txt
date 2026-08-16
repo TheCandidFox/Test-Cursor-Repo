@@ -1,0 +1,1091 @@
+olevba 0.60.2 on Python 3.12.3 - http://decalage.info/python/oletools
+===============================================================================
+FILE: /workspace/inputs/source/Blank_Chewy_PAF.xlsm
+Type: OpenXML
+WARNING  For now, VBA stomping cannot be detected for files in memory
+-------------------------------------------------------------------------------
+VBA MACRO Sheet8.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet8'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Show_Instructions.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Show_Instructions'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+'Event code, Target variable contains the cell or range that has been changed
+Private Sub Worksheet_Change(ByVal Target As Range)
+ 
+'Interesect method returns a range object of a rectangular intersection of two or more cell ranges
+If Not Intersect(Target, Range("rngSubCategory")) Is Nothing Then
+    Change_CategoryPage
+End If
+
+End Sub
+-------------------------------------------------------------------------------
+VBA MACRO ThisWorkbook.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/ThisWorkbook'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+Private Sub Workbook_Open()
+'Declare Variables
+    Set wb = ActiveWorkbook
+    
+    Set ws3 = wb.Worksheets("Validation Recap")
+    Set tblVal_Ext = ws3.ListObjects("tbl_validation_ext")
+    
+'Clear out your existing Validation Recap records
+    With tblVal_Ext.DataBodyRange
+        If .Rows.Count > 1 Then .Offset(1, 0).Resize(.Rows.Count - 1, .Columns.Count).Rows.Delete
+        .Rows(1).ClearContents
+    End With
+End Sub
+
+Private Sub Workbook_SheetSelectionChange(ByVal ws As Object, ByVal Target As Range)
+
+'Dim lc, c As Integer
+Dim strVer As String
+
+Set ws = ActiveWorkbook.ActiveSheet
+
+'Set to "DEV" to prevent change events if desired
+    strVer = ""
+
+'Do not run anything for RX Pharmacy (handled separately)
+    If Left(ws.CodeName, 2) = "RX" Then Exit Sub
+    
+'If you are in DEV, just unprotect the sheet
+    If strVer = "DEV" Then
+        UnProtect_IndividualSheet
+        
+'Otherwise, see what changes need to be made
+    Else
+        'Column Change:  ADD MORE
+        If Target.Row = 2 Then
+            If Target.Text = "Add More" Then
+                Application.EnableEvents = False
+                UnProtect_IndividualSheet
+                    ColumnChange_Add
+                Protect_IndividualSheet
+                Application.EnableEvents = True
+            End If
+        End If
+            
+        'Column Change:  DELETE
+        If Target.Row = 2 Then
+            If Target.Text = "Delete" Then
+                Application.EnableEvents = False
+                UnProtect_IndividualSheet
+                    ColumnChange_Delete
+                Protect_IndividualSheet
+                Application.EnableEvents = True
+            End If
+        End If
+    End If
+
+End Sub
+-------------------------------------------------------------------------------
+VBA MACRO Sheet1.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet1'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet3.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet3'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet4.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet4'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet5.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet5'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet6.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet6'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet7.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet7'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet9.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet9'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet10.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet10'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet11.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet11'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet12.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet12'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet13.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet13'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet14.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet14'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO General.bas 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/General'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+Sub Change_CategoryPage()
+
+Dim Sh As Worksheet
+    
+'Hide all of your sheets except for the ones that matter
+    For Each Sh In Sheets
+        If Left(Sh.CodeName, 4) = "Show" Or Sh.Name = Range("rngSubCategory").Value Then
+            Sh.Visible = xlSheetVisible
+        Else
+            Sh.Visible = xlSheetVeryHidden
+        End If
+    Next Sh
+    
+'Activate your selected category
+    Worksheets(Range("rngSubCategory").Value).Activate
+    
+End Sub
+
+Sub LoadCategory(CategoryName As String)
+'KEEP 1
+    HideAllSheets (True)
+    worksheetexists = Evaluate("ISREF('" & CategoryName & "'!A1)")
+    If Not worksheetexists Then
+        MsgBox "Invalid Option"
+    End If
+    Worksheets(CategoryName).Visible = xlSheetVisible
+    Worksheets(CategoryName).Activate
+    updateCustomDocumentProperty "Category", CategoryName, msoPropertyTypeString
+End Sub
+
+Sub ProtectSheet(SheetName As String)
+    Worksheets(SheetName).Protect "woofwoof", True
+End Sub
+
+Sub HideAllSheets(Hide As Boolean)
+'KEEP 2
+Worksheets("Select Sheet & Instructions").Activate
+Dim Sh As Worksheet
+For Each Sh In Sheets
+    If Hide And Not StrComp(Sh.Name, "Select Sheet & Instructions", vbTextCompare) = 0 Then
+        Sh.Visible = xlSheetVeryHidden
+    Else
+        Sh.Visible = xlSheetVisible
+    End If
+Next Sh
+Worksheets("Select Sheet & Instructions").Visible = xlSheetVisible
+End Sub
+
+Sub UnHideAllSheets()
+HideAllSheets (False)
+End Sub
+
+Public Sub updateCustomDocumentProperty(strPropertyName As String, _
+    varValue As Variant, docType As Office.MsoDocProperties)
+'KEEP 3
+
+    On Error Resume Next
+    ActiveWorkbook.CustomDocumentProperties(strPropertyName).Value = varValue
+    If Err.Number > 0 Then
+        ActiveWorkbook.CustomDocumentProperties.Add _
+            Name:=strPropertyName, _
+            LinkToContent:=False, _
+            Type:=docType, _
+            Value:=varValue
+    End If
+End Sub
+
+Sub UpdateCategory(ByVal Target As Range)
+    If Target.Address = "$I$15" Then
+        updateCustomDocumentProperty "Category", Target.Value, msoPropertyTypeString
+    End If
+End Sub
+
+Sub Remove_CondFormatting()
+'Used to remove all conditional formatting from the workbook
+'Data validation formatting is handled within the Validation module so no longer needed conditionally
+
+Dim ws As Worksheet
+
+Application.ScreenUpdating = False
+    For Each ws In ThisWorkbook.Worksheets
+        ws.Cells.FormatConditions.Delete
+    Next ws
+Application.ScreenUpdating = True
+    
+End Sub
+
+
+
+-------------------------------------------------------------------------------
+VBA MACRO Sheet16.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet16'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet17.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet17'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet18.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet18'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet19.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet19'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet20.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet20'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet21.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet21'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet22.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet22'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet24.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet24'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet15.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet15'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet23.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet23'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet25.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet25'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet26.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet26'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet27.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet27'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet28.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet28'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet29.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet29'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Protection.bas 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Protection'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+Sub Protect_AllSheets()
+
+    Dim ws As Worksheet
+    
+    Application.ScreenUpdating = False
+        For Each ws In ThisWorkbook.Worksheets
+            If Left(ws.CodeName, 5) = "Sheet" Then
+                With ws
+                    'Unprotect Everything
+                        .Unprotect Password:="woofwoof"
+                        .Cells.Locked = False
+                    'Lock your Header Rows
+                        .Rows("1:4").Locked = True
+                    'Lock Your Formulas
+                        .Cells.SpecialCells(xlCellTypeFormulas).Locked = True
+                        .Cells.SpecialCells(xlCellTypeFormulas).FormulaHidden = True
+                    
+                    'Reprotect the Sheet
+                        .Protect _
+                            Password:="woofwoof", _
+                            AllowFormattingCells:=True
+                End With
+            End If
+        Next ws
+    Application.ScreenUpdating = True
+
+End Sub
+
+Sub Protect_IndividualSheet()
+
+    Dim ws As Worksheet
+    
+    Set ws = ThisWorkbook.ActiveSheet
+    
+    Application.ScreenUpdating = False
+        With ws
+            'Unprotect Everything
+                .Unprotect Password:="woofwoof"
+                .Cells.Locked = False
+            'Lock your Header Rows
+                .Rows("1:4").Locked = True
+            'Lock Your Formulas
+                .Cells.SpecialCells(xlCellTypeFormulas).Locked = True
+                .Cells.SpecialCells(xlCellTypeFormulas).FormulaHidden = True
+            
+            'Reprotect the Sheet
+                .Protect _
+                    Password:="woofwoof", _
+                    AllowFormattingCells:=True
+        End With
+    Application.ScreenUpdating = True
+
+End Sub
+
+Sub UnProtect_IndividualSheet()
+
+    Dim ws As Worksheet
+    
+    Set ws = ThisWorkbook.ActiveSheet
+    
+    Application.ScreenUpdating = False
+        With ws
+            'Unprotect Everything
+                .Unprotect Password:="woofwoof"
+                .Cells.Locked = False
+        End With
+    Application.ScreenUpdating = True
+
+End Sub
+
+Sub UnProtect_AllSheets()
+
+    Dim ws As Worksheet
+    
+    Application.ScreenUpdating = False
+        For Each ws In ThisWorkbook.Worksheets
+            If Left(ws.CodeName, 5) = "Sheet" Then
+                With ws
+                    'Unprotect Everything
+                        .Unprotect Password:="woofwoof"
+                        .Cells.Locked = False
+                End With
+            End If
+        Next ws
+    Application.ScreenUpdating = True
+
+End Sub
+
+
+-------------------------------------------------------------------------------
+VBA MACRO Sheet31.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet31'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet38.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet38'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet33.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet33'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet34.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet34'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet35.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet35'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet36.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet36'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet32.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet32'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet37.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet37'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet39.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet39'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Sheet40.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Sheet40'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO ColumnChange.bas 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/ColumnChange'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+Sub ColumnChange_Delete()
+
+'On Error GoTo SomethingHappened:
+
+Set Sh = ActiveWorkbook.ActiveSheet
+
+Sh.Unprotect Password:=pass
+
+Application.DisplayAlerts = False
+Application.ScreenUpdating = False
+Application.EnableEvents = False
+
+lc = Sh.Cells(4, Sh.Columns.Count).End(xlToLeft).Column
+lc = Sh.Rows(4).Find(What:="*", SearchDirection:=xlPrevious).Column
+
+lr = Sh.UsedRange.SpecialCells(xlCellTypeLastCell).Row
+
+r = ActiveCell.Row
+c = ActiveCell.Column
+
+Dim fCol As Long
+Dim tCol As Long
+
+'/Findrange of column to delete
+    fCol = c
+    tCol = c
+
+'Dim rng1v As Range
+Set rng1 = Range(Sh.Columns(fCol), Sh.Columns(tCol))
+'Set rng1v = Range(vd.Columns(fCol), vd.Columns(tCol))
+
+'/Check if section has any data
+lr = rng1.Find(What:="*", SearchDirection:=xlPrevious).Row
+
+'/Delete section
+rng1.Delete
+DoEvents
+Sh.Cells(5, fCol - 1).Select
+
+'/Add border to last column
+lc = Sh.Rows(4).Find(What:="*", SearchDirection:=xlPrevious).Column
+Set rng1 = Range(Sh.Cells(1, lc + 1), Sh.Cells(4, lc + 1))
+rng1.Borders(xlEdgeLeft).LineStyle = xlContinuous
+
+'sh.protect Password:=pass
+SomethingHappened:
+Application.EnableEvents = True
+
+End Sub
+
+
+Sub ColumnChange_Add()
+
+'On Error GoTo SomethingHappened:
+
+Set Sh = ActiveWorkbook.ActiveSheet
+
+Sh.Unprotect Password:=pass
+
+Application.DisplayAlerts = False
+Application.ScreenUpdating = False
+Application.EnableEvents = False
+
+lc = Sh.Cells(4, Sh.Columns.Count).End(xlToLeft).Column
+lc = Sh.Rows(4).Find(What:="*", SearchDirection:=xlPrevious).Column
+
+lr = Sh.UsedRange.SpecialCells(xlCellTypeLastCell).Row
+
+r = ActiveCell.Row
+c = ActiveCell.Column
+
+Dim fCol As Long
+Dim tCol As Long
+
+'/Findrange of the replicable section
+    fCol = c
+    tCol = c
+
+Dim tCol2 As Long
+
+'/Replicate section
+Range(Sh.Columns(fCol), Sh.Columns(tCol)).Copy
+DoEvents
+
+'/Insert at the end of already replicated attributes
+For col = lc + 1 To tCol Step -1
+    If Sh.Cells(4, col) = Sh.Cells(4, tCol) Then
+        Sh.Columns(col + 1).Insert Shift:=xlToRight
+        DoEvents
+        tCol2 = col + 1
+        Application.CutCopyMode = False
+          
+        Exit For
+    End If
+Next col
+
+'/Find maximum #
+Dim maxNr As Integer
+Dim p As Long
+Dim nr As Integer
+
+maxNr = 0
+
+'/Assign numbers
+p = tCol + 1
+maxNr = 2
+While Sh.Cells(4, p) = Sh.Cells(4, tCol)
+    
+    If Sh.Cells(4, p) = Sh.Cells(4, tCol) Then
+        
+        Sh.Cells(3, p) = Sh.Cells(3, tCol) & " #" & maxNr
+        
+        maxNr = maxNr + 1
+    End If
+    p = p + 1
+Wend
+
+'/Add dots and "Delete"
+'For col = tCol + 1 To tCol + (tCol - fCol + 1)
+For col = tCol2 To tCol2 + (tCol - fCol)
+    If Sh.Cells(2, col) = "" Then
+        Sh.Cells(2, col) = "."
+        vd.Cells(2, col) = "."
+    
+        Sh.Cells(2, col).Font.Name = "Calibri"
+        Sh.Cells(2, col).Font.Size = 1
+        
+        vd.Cells(2, col).Font.Name = "Calibri"
+        vd.Cells(2, col).Font.Size = 1
+    
+    End If
+
+    '/Remove bolding from headings as fields no longer required
+    Sh.Cells(3, col).Font.Bold = False
+    Sh.Cells(4, col).Font.Bold = False
+Next col
+
+Sh.Cells(2, tCol2 + (tCol - fCol)) = "Delete"
+''vd.Cells(3, tCol2 + (tCol - fCol)) = "Delete"
+
+Sh.Cells(5, tCol2).Select
+
+'/Clear column(s)
+Set rng1 = Range(Sh.Columns(tCol2), Sh.Columns(tCol2 + (tCol - fCol)))
+
+lr = rng1.Find(What:="*", SearchDirection:=xlPrevious).Row
+lr = Sh.UsedRange.SpecialCells(xlCellTypeLastCell).Row
+
+If lr < 5 Then
+    lr = 5
+End If
+With Range(Sh.Cells(5, tCol2), Sh.Cells(lr, tCol2 + (tCol - fCol)))
+    .ClearContents
+    .ClearComments
+End With
+
+'/Fix merged heading in row 2
+Sh.Cells(1, fCol).Select
+
+Dim mCol2 As Long
+Dim col3 As Long
+
+mCol2 = ActiveCell.MergeArea.Columns.Count
+col3 = ActiveCell.MergeArea.Column
+
+
+If Sh.Cells(1, tCol2).MergeCells = True Then
+    '/Everything is fine, nothing to do
+    Sh.Cells(2, tCol2).Borders(xlEdgeLeft).LineStyle = xlNone
+Else
+    
+    lc = Sh.Rows(4).Find(What:="*", SearchDirection:=xlPrevious).Column
+    
+    '/Special processing if in Nice To Have
+    If Sh.Cells(1, col3) = "Nice to Have" Then
+        Range(Sh.Cells(1, col3), Sh.Cells(1, lc)).MergeCells = False
+        Range(Sh.Cells(1, col3), Sh.Cells(1, lc)).MergeCells = True
+        
+        Range(vd.Cells(1, col3), vd.Cells(1, lc)).MergeCells = False
+        Range(vd.Cells(1, col3), vd.Cells(1, lc)).MergeCells = True
+        
+        '/Borders
+        Range(Sh.Cells(1, col3), Sh.Cells(1, lc)).Borders(xlEdgeLeft).LineStyle = xlContinuous
+        Range(Sh.Cells(1, col3), Sh.Cells(1, lc)).Borders(xlEdgeTop).LineStyle = xlContinuous
+        Range(Sh.Cells(1, col3), Sh.Cells(1, lc)).Borders(xlEdgeBottom).LineStyle = xlContinuous
+        Range(Sh.Cells(1, col3), Sh.Cells(1, lc)).Borders(xlEdgeRight).LineStyle = xlContinuous
+
+    Else
+        '/Not merged, all other cases, fix it
+        For c = tCol2 + (tCol - fCol) To lc
+            If Sh.Cells(1, c).MergeCells = True Then
+                tCol = c - 1
+                Exit For
+            End If
+        Next c
+        
+        Selection.MergeCells = False
+        
+        Range(Sh.Cells(1, col3), Sh.Cells(1, tCol)).MergeCells = True
+    End If
+
+End If
+
+Sh.Unprotect Password:=pass
+Sh.Cells.Locked = False
+Sh.Rows("1:4").Locked = True
+
+'sh.protect Password:=pass
+Sh.EnableSelection = xlNoRestrictions
+SomethingHappened:
+Application.EnableEvents = True
+End Sub
+
+-------------------------------------------------------------------------------
+VBA MACRO Show_Validation.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Show_Validation'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+-------------------------------------------------------------------------------
+VBA MACRO Validation.bas 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Validation'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+Sub ValidationCheck()
+
+Dim wb1 As Workbook
+Dim ws1, ws2, ws3 As Worksheet
+Dim col, lng_EndRow, lng_EndRow_val As Long
+Dim intError_Total, intError_Cell As Integer
+Dim r As Variant
+Dim kb, val As Range
+Dim strVal, strError As String
+Dim tblVal_Int As ListObject, tblRow_Int As ListRow
+Dim tblVal_Ext As ListObject, tblRow_Ext As ListRow
+Dim strCategoryCode As String
+Dim rngValidate, rngCategoryCode As Range
+
+Dim StartTime As Double
+Dim SecondsElapsed As Double
+
+Application.ScreenUpdating = False
+Application.Calculation = xlCalculationManual
+Application.EnableEvents = False
+Application.DisplayStatusBar = False
+
+Set wb = ActiveWorkbook
+    Set ws1 = wb.Worksheets(Range("rngSubCategory").Value)
+    Set ws2 = wb.Worksheets("Validation_Internal")
+        Set tblVal_Int = ws2.ListObjects("tbl_validation_int")
+    Set ws3 = wb.Worksheets("Validation Recap")
+        Set tblVal_Ext = ws3.ListObjects("tbl_validation_ext")
+
+'Currently, this is unavailable for RX Pharmacy so exit
+    If Left(ws1.CodeName, 2) = "RX" Then
+        MsgBox "The validation logic is not currently applicable to the RX-Pharmacy form.  We apologize for any inconvenience.", vbOKOnly, "Validation Check"
+        Exit Sub
+    Else
+        MsgBox "Please note, the validation logic may take up to a couple minutes to process depending on the number of items you are adding.  Thank you for your patience!", vbOKCancel, "Validation Check"
+    End If
+
+    StartTime = Timer
+
+'Error handling:  if something breaks, just skip to the end
+    On Error GoTo Exit_Validation
+
+'Declare some basic info
+ws1.Activate
+    lng_EndRow = ws1.Cells(ws1.Rows.Count, 1).End(xlUp).Row
+    intError_Total = 0
+    strVal = ""
+    
+ws2.Visible = xlSheetVisible
+
+'Clear out your existing Validation Recap records
+
+With tblVal_Ext.DataBodyRange
+    If .Rows.Count > 1 Then .Offset(1, 0).Resize(.Rows.Count - 1, .Columns.Count).Rows.Delete
+    .Rows(1).ClearContents
+End With
+
+'Define your range to check
+lc = ws1.Cells(4, ws1.Columns.Count).End(xlToLeft).Column
+Set rngValidate = ws1.Range(ws1.Cells(4, 1), ws1.Cells(4, lc))
+
+For Each cell In rngValidate.Cells
+    If ws1.Cells(4, cell.Column).Value = "CategoryCode" Then
+        Set rngCategoryCode = ws1.Range(ws1.Cells(4, cell.Column), ws1.Cells(4, cell.Column))
+        Exit For
+    End If
+Next cell
+
+'Loop through all of the fields in the form
+For Each val In rngValidate.Cells
+
+    'Declare some basic info
+    col = val.Column
+    
+    'Does this value need to be validated?
+    For Each tblRow_Int In tblVal_Int.ListRows
+        If tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Short Desc", LookAt:=xlWhole).Column) = val Then
+        
+            'Value was found, so now check for each row
+            For r = 5 To lng_EndRow
+    
+                'Find out what your Category Code is for this record
+                strCategoryCode = ws1.Cells(r, rngCategoryCode.Column).Value
+    
+                'Is this for a valid Category Code?
+                If tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Category Code", LookAt:=xlWhole).Column) = strCategoryCode Or _
+                    tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Category Code", LookAt:=xlWhole).Column) = "All" Then
+                    
+                    'Declare some basic info
+                    strVal = ws1.Cells(r, col).Value
+                    intError_Cell = 0
+                    
+                    'Check Required Status
+                    If tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Required Status", LookAt:=xlWhole).Column) = True Then
+                        If Len(strVal) = 0 Then
+                            'Ignore UPC Case if Sellable UOM is Each
+                            If ws1.Cells(r, rngValidate.Find("Sellable_UOM", LookAt:=xlWhole).Column).Value = "Each" And val = "UPC_Case" Then
+                                'Fine to Skip
+                            
+                            'Ignore California Pesticide Registration Number unless California List is Yes
+                            ElseIf ws1.Cells(r, rngValidate.Find("CaliforniaList", LookAt:=xlWhole).Column).Value = "no" And val = "CaliforniaReg" Then
+                                'Fine to Skip
+                            
+                            'Fully required:  Flag
+                            Else
+                                ws1.Cells(r, col).Interior.ColorIndex = 6
+                                intError_Total = intError_Total + 1
+                                intError_Cell = intError_Cell + 1
+                                
+                                lng_EndRow_val = tblVal_Ext.DataBodyRange.Rows.Count + 1
+                                    With ws3
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Field", LookAt:=xlWhole).Column).Value = val
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Cell Address", LookAt:=xlWhole).Column).Value = ws1.Cells(r, col).Address
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Error Message", LookAt:=xlWhole).Column).Value = "Required Field:  Missing"
+                                    End With
+                            End If
+                        End If
+                    End If
+                    
+                    'Check Required Value
+                    If tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Restricted Value", LookAt:=xlWhole).Column) = True Then
+                        If ws1.Cells(r, col).Validation.Value = False Then
+                                ws1.Cells(r, col).Interior.ColorIndex = 6
+                                intError_Total = intError_Total + 1
+                                intError_Cell = intError_Cell + 1
+                                
+                                lng_EndRow_val = tblVal_Ext.DataBodyRange.Rows.Count + 1
+                                    With ws3
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Field", LookAt:=xlWhole).Column).Value = val
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Cell Address", LookAt:=xlWhole).Column).Value = ws1.Cells(r, col).Address
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Error Message", LookAt:=xlWhole).Column).Value = "Restricted Value:  Input Not Acceptable"
+                                    End With
+                        End If
+                    End If
+                    
+                    'Check Capitalization
+                    If tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Capitalization", LookAt:=xlWhole).Column) = True Then
+                        If Left(strVal, 1) <> UCase(Left(strVal, 1)) Then
+                                ws1.Cells(r, col).Interior.ColorIndex = 6
+                                intError_Total = intError_Total + 1
+                                intError_Cell = intError_Cell + 1
+                                
+                                lng_EndRow_val = tblVal_Ext.DataBodyRange.Rows.Count + 1
+                                    With ws3
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Field", LookAt:=xlWhole).Column).Value = val
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Cell Address", LookAt:=xlWhole).Column).Value = ws1.Cells(r, col).Address
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Error Message", LookAt:=xlWhole).Column).Value = "Grammar:  Missing Capitalization"
+                                    End With
+                        End If
+                    End If
+                    
+                    'Check Punctualization
+                    If tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Punctualization", LookAt:=xlWhole).Column) = True Then
+                        If Right(strVal, 1) <> "." And Right(strVal, 1) <> "!" Then
+                                ws1.Cells(r, col).Interior.ColorIndex = 6
+                                intError_Total = intError_Total + 1
+                                intError_Cell = intError_Cell + 1
+                                
+                                lng_EndRow_val = tblVal_Ext.DataBodyRange.Rows.Count + 1
+                                    With ws3
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Field", LookAt:=xlWhole).Column).Value = val
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Cell Address", LookAt:=xlWhole).Column).Value = ws1.Cells(r, col).Address
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Error Message", LookAt:=xlWhole).Column).Value = "Grammar:  Missing Punctualization"
+                                    End With
+                        End If
+                    End If
+                    
+                    'Check Character Limits
+                    '''Minimum
+                    If tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Character Length - Min", LookAt:=xlWhole).Column) <> "" Then
+                        If Len(strVal) < tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Character Length - Min", LookAt:=xlWhole).Column) Then
+                                ws1.Cells(r, col).Interior.ColorIndex = 6
+                                intError_Total = intError_Total + 1
+                                intError_Cell = intError_Cell + 1
+                                
+                                lng_EndRow_val = tblVal_Ext.DataBodyRange.Rows.Count + 1
+                                    With ws3
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Field", LookAt:=xlWhole).Column).Value = val
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Cell Address", LookAt:=xlWhole).Column).Value = ws1.Cells(r, col).Address
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Error Message", LookAt:=xlWhole).Column).Value = "Character Length:  Minimum Not Met (" & tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Character Length - Min", LookAt:=xlWhole).Column) & ")"
+                                    End With
+                        End If
+                    End If
+                    
+                    '''Maximum
+                    If tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Character Length - Max", LookAt:=xlWhole).Column) <> "" Then
+                        If Len(strVal) > tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Character Length - Max", LookAt:=xlWhole).Column) Then
+                                ws1.Cells(r, col).Interior.ColorIndex = 6
+                                intError_Total = intError_Total + 1
+                                intError_Cell = intError_Cell + 1
+                                
+                                lng_EndRow_val = tblVal_Ext.DataBodyRange.Rows.Count + 1
+                                    With ws3
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Field", LookAt:=xlWhole).Column).Value = val
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Cell Address", LookAt:=xlWhole).Column).Value = ws1.Cells(r, col).Address
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Error Message", LookAt:=xlWhole).Column).Value = "Character Length:  Maximum Exceeded (" & tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Character Length - Max", LookAt:=xlWhole).Column) & ")"
+                                    End With
+                        End If
+                    End If
+                    
+                    'Avoid Duplicates
+                    If tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Avoid Duplicates", LookAt:=xlWhole).Column) = True Then
+                        For dupeRow = 5 To lng_EndRow
+                            If ws1.Cells(dupeRow, col).Value = strVal And dupeRow <> r Then
+                                ws1.Cells(r, col).Interior.ColorIndex = 6
+                                intError_Total = intError_Total + 1
+                                intError_Cell = intError_Cell + 1
+                                
+                                lng_EndRow_val = tblVal_Ext.DataBodyRange.Rows.Count + 1
+                                    With ws3
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Field", LookAt:=xlWhole).Column).Value = val
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Cell Address", LookAt:=xlWhole).Column).Value = ws1.Cells(r, col).Address
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Error Message", LookAt:=xlWhole).Column).Value = "Duplicate:  Duplicate Value Found"
+                                    End With
+                                'Exit For
+                            End If
+                        Next dupeRow
+                    End If
+                    
+                    'Dimensions (Length, Height, Width, Weight)
+                    If tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Max Dimensions", LookAt:=xlWhole).Column) <> "" Then
+                        If strVal > tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Max Dimensions", LookAt:=xlWhole).Column) Then
+                                ws1.Cells(r, col).Interior.ColorIndex = 6
+                                intError_Total = intError_Total + 1
+                                intError_Cell = intError_Cell + 1
+                                
+                                lng_EndRow_val = tblVal_Ext.DataBodyRange.Rows.Count + 1
+                                    With ws3
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Field", LookAt:=xlWhole).Column).Value = val
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Cell Address", LookAt:=xlWhole).Column).Value = ws1.Cells(r, col).Address
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Error Message", LookAt:=xlWhole).Column).Value = "Dimensions:  Input Exceeds Max Recommended Value"
+                                    End With
+                        End If
+                    End If
+                    
+                    'Case Metric Validation
+                    If tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Case Validation", LookAt:=xlWhole).Column) = True Then
+                        If ws1.Cells(r, rngValidate.Find("PurchaseUOM", LookAt:=xlWhole).Column) = "Case" Then
+                            '''Case Qty = MOQ
+                            If ws1.Cells(r, rngValidate.Find("CaseQty", LookAt:=xlWhole).Column).Value = ws1.Cells(r, rngValidate.Find("MOQ", LookAt:=xlWhole).Column).Value Then
+                                ws1.Cells(r, rngValidate.Find("CaseQty", LookAt:=xlWhole).Column).Interior.ColorIndex = 6
+                                ws1.Cells(r, rngValidate.Find("MOQ", LookAt:=xlWhole).Column).Interior.ColorIndex = 6
+                                intError_Total = intError_Total + 1
+                                
+                                lng_EndRow_val = tblVal_Ext.DataBodyRange.Rows.Count + 1
+                                    With ws3
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Field", LookAt:=xlWhole).Column).Value = val
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Cell Address", LookAt:=xlWhole).Column).Value = ws1.Cells(r, col).Address
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Error Message", LookAt:=xlWhole).Column).Value = "Case Validation:  Case Qty should not equal Minimum Order Qty"
+                                    End With
+                            End If
+                            
+                            '''Case Qty = Order Multiple
+                            If ws1.Cells(r, rngValidate.Find("CaseQty", LookAt:=xlWhole).Column).Value = ws1.Cells(r, rngValidate.Find("OrderMultiple", LookAt:=xlWhole).Column).Value Then
+                                ws1.Cells(r, rngValidate.Find("CaseQty", LookAt:=xlWhole).Column).Interior.ColorIndex = 6
+                                ws1.Cells(r, rngValidate.Find("OrderMultiple", LookAt:=xlWhole).Column).Interior.ColorIndex = 6
+                                intError_Total = intError_Total + 1
+                                
+                                lng_EndRow_val = tblVal_Ext.DataBodyRange.Rows.Count + 1
+                                    With ws3
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Field", LookAt:=xlWhole).Column).Value = val
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Cell Address", LookAt:=xlWhole).Column).Value = ws1.Cells(r, col).Address
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Error Message", LookAt:=xlWhole).Column).Value = "Case Validation:  Case Qty should not equal Order Multiple"
+                                    End With
+                            End If
+                            
+                            '''Layer Qty = Order Multiple
+                            If ws1.Cells(r, rngValidate.Find("LayerQty", LookAt:=xlWhole).Column).Value = ws1.Cells(r, rngValidate.Find("OrderMultiple", LookAt:=xlWhole).Column).Value Then
+                                ws1.Cells(r, rngValidate.Find("LayerQty", LookAt:=xlWhole).Column).Interior.ColorIndex = 6
+                                ws1.Cells(r, rngValidate.Find("OrderMultiple", LookAt:=xlWhole).Column).Interior.ColorIndex = 6
+                                intError_Total = intError_Total + 1
+                                
+                                lng_EndRow_val = tblVal_Ext.DataBodyRange.Rows.Count + 1
+                                    With ws3
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Field", LookAt:=xlWhole).Column).Value = val
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Cell Address", LookAt:=xlWhole).Column).Value = ws1.Cells(r, col).Address
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Error Message", LookAt:=xlWhole).Column).Value = "Case Validation:  Layer Qty should not equal Order Multiple"
+                                    End With
+                            End If
+                            
+                            '''Layer Qty = MOQ
+                            If ws1.Cells(r, rngValidate.Find("PurchaseUOM", LookAt:=xlWhole).Column) = "Case" Or ws1.Cells(r, rngValidate.Find("PurchaseUOM", LookAt:=xlWhole).Column) = "Master Case" Then
+                                If ws1.Cells(r, rngValidate.Find("LayerQty", LookAt:=xlWhole).Column).Value = ws1.Cells(r, rngValidate.Find("MOQ", LookAt:=xlWhole).Column).Value Then
+                                    ws1.Cells(r, rngValidate.Find("LayerQty", LookAt:=xlWhole).Column).Interior.ColorIndex = 6
+                                    ws1.Cells(r, rngValidate.Find("MOQ", LookAt:=xlWhole).Column).Interior.ColorIndex = 6
+                                    intError_Total = intError_Total + 1
+                                    
+                                    lng_EndRow_val = tblVal_Ext.DataBodyRange.Rows.Count + 1
+                                        With ws3
+                                            .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Field", LookAt:=xlWhole).Column).Value = val
+                                            .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Cell Address", LookAt:=xlWhole).Column).Value = ws1.Cells(r, col).Address
+                                            .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Error Message", LookAt:=xlWhole).Column).Value = "Case Validation:  Layer Qty should not equal Minimum Order Qty"
+                                        End With
+                                End If
+                            End If
+                        End If
+                    End If
+                    
+                    'Max Dimensions
+                    If tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Max Dimensions", LookAt:=xlWhole).Column) <> "" Then
+                        If strVal > tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("Max Dimensions", LookAt:=xlWhole).Column) Then
+                                ws1.Cells(r, col).Interior.ColorIndex = 6
+                                intError_Total = intError_Total + 1
+                                intError_Cell = intError_Cell + 1
+                                
+                                lng_EndRow_val = tblVal_Ext.DataBodyRange.Rows.Count + 1
+                                    With ws3
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Field", LookAt:=xlWhole).Column).Value = val
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Cell Address", LookAt:=xlWhole).Column).Value = ws1.Cells(r, col).Address
+                                        .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Error Message", LookAt:=xlWhole).Column).Value = "Dimensions:  Input Exceeds Max Recommended Value"
+                                    End With
+                        End If
+                    End If
+                    
+                    'UPC Check Digit
+                    If tblRow_Int.Range(tblVal_Int.HeaderRowRange.Cells.Find("UPC Check Digit", LookAt:=xlWhole).Column) = True Then
+                        intCheckDigit = 0
+                        
+                        'Identify whether you need a length adjustment or not (for when there are leading zeros)
+                        intLenAdjUPC = 0
+                            If Len(strVal) < 12 Then
+                                intLenAdjUPC = 12 - Len(strVal)
+                                
+                                For adj = 1 To intLenAdjUPC
+                                    strVal = "0" & strVal
+                                Next adj
+                            End If
+                        intLenUPC = Len(strVal) - 1
+
+                        'For each digit in your UPC
+                        For char = 1 To intLenUPC
+                        
+                            'Set your multiplier
+                            If char Mod 2 = 0 Then
+                                intMultiplier = 1
+                            Else
+                                intMultiplier = 3
+                            End If
+                           
+                            'Get your Check Digit Score
+                            intCheckDigit = intCheckDigit + (Right(Left(strVal, char), 1) * intMultiplier)
+                            
+                        Next char
+                        
+                        'Find out what your Check Digit should be
+                        intCheckRound = Int(intCheckDigit / 10) * 10 + 10
+                            If intCheckRound - intCheckDigit = 10 Then
+                                intCheckOutcome = 0
+                            Else
+                                intCheckOutcome = intCheckRound - intCheckDigit
+                            End If
+                        
+                        'What to do if they don't match
+                        If Int(Right(strVal, 1)) <> intCheckOutcome Then
+                            ws1.Cells(r, col).Interior.ColorIndex = 6
+                            intError_Total = intError_Total + 1
+                            intError_Cell = intError_Cell + 1
+
+                            lng_EndRow_val = tblVal_Ext.DataBodyRange.Rows.Count + 1
+                                With ws3
+                                    .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Field", LookAt:=xlWhole).Column).Value = val
+                                    .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Cell Address", LookAt:=xlWhole).Column).Value = ws1.Cells(r, col).Address
+                                    .Cells(lng_EndRow_val + 1, tblVal_Ext.HeaderRowRange.Cells.Find("Error Message", LookAt:=xlWhole).Column).Value = "UPC Check Digit: Expected " & intCheckOutcome
+                                End With
+                        End If
+                    End If
+                    
+                    'No Error Fount
+                    If intError_Cell = 0 Then ws1.Cells(r, col).Interior.ColorIndex = xlNone
+                    
+                    ''''Jump to next VAL:  if that field/category combo was found, it can't be found again so don't need to scan the rest of the table
+                    '''GoTo NextVal
+                    
+                End If
+            Next r
+        
+        End If
+        
+    Next tblRow_Int
+    
+NextVal:
+Next val
+
+Debug.Print "Ran in " & Round(Timer - StartTime, 2) & " seconds"
+
+Exit_Validation:
+ws2.Visible = xlSheetVeryHidden
+
+Application.ScreenUpdating = True
+Application.Calculation = xlCalculationAutomatic
+Application.EnableEvents = True
+Application.DisplayStatusBar = True
+
+
+If intError_Total = 0 Then
+    MsgBox "CONGRATS!  No Validation Errors Found!!!", vbOKOnly, "Validation Check"
+Else
+    MsgBox "Total Validation Errors Found:  " & intError_Total & vbCrLf & vbCrLf & "Please review the highlighted cells to resolve.  For a detailed breakout, reference the Validation Recap tab.", vbOKOnly, "Validation Check"
+End If
+
+End Sub
+
+
+
+-------------------------------------------------------------------------------
+VBA MACRO Ref_Validation.cls 
+in file: xl/vbaProject.bin - OLE stream: 'VBA/Ref_Validation'
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+(empty macro)
+

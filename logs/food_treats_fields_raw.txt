@@ -1,0 +1,736 @@
+{
+  "field_count": 81,
+  "fields": [
+    {
+      "col": "A",
+      "col_idx": 1,
+      "section": "Item Details",
+      "title": "Brand",
+      "field_key": "Brand",
+      "example_r5": "Example"
+    },
+    {
+      "col": "B",
+      "col_idx": 2,
+      "section": "Item Details",
+      "title": "Product Name",
+      "field_key": "ProductName",
+      "example_r5": "Example Chicken & Brown Rice Recipe Grain-Free Dry Dog Food"
+    },
+    {
+      "col": "C",
+      "col_idx": 3,
+      "section": "Item Details",
+      "title": "Size",
+      "field_key": "Size",
+      "example_r5": "5-lb bag"
+    },
+    {
+      "col": "D",
+      "col_idx": 4,
+      "section": "Item Details",
+      "title": "Count",
+      "field_key": "Count",
+      "example_r5": null
+    },
+    {
+      "col": "E",
+      "col_idx": 5,
+      "section": "Item Details",
+      "title": "Chewy Sellable Unit of Measure",
+      "field_key": "Sellable_UOM",
+      "example_r5": "Each"
+    },
+    {
+      "col": "F",
+      "col_idx": 6,
+      "section": "Item Details",
+      "title": "Category Code",
+      "field_key": "CategoryCode",
+      "example_r5": "m-dog-freeze-dried-food"
+    },
+    {
+      "col": "G",
+      "col_idx": 7,
+      "section": "Item Details",
+      "title": "Product Type",
+      "field_key": "ProductType",
+      "example_r5": "dry-food"
+    },
+    {
+      "col": "H",
+      "col_idx": 8,
+      "section": "Identifying Information",
+      "title": "Manufacturer Number",
+      "field_key": "ManuNbr",
+      "example_r5": "1234"
+    },
+    {
+      "col": "I",
+      "col_idx": 9,
+      "section": "Identifying Information",
+      "title": "UPC",
+      "field_key": "UPC_Each",
+      "example_r5": "12222222221"
+    },
+    {
+      "col": "J",
+      "col_idx": 10,
+      "section": "Transitions & Product Line Extensions",
+      "title": "Should this item be added onto an existing product page?",
+      "field_key": "Add_ProdPage",
+      "example_r5": "No"
+    },
+    {
+      "col": "K",
+      "col_idx": 11,
+      "section": "Transitions & Product Line Extensions",
+      "title": "Is this a transition or replacement item?",
+      "field_key": "Tran_Repl",
+      "example_r5": "No"
+    },
+    {
+      "col": "L",
+      "col_idx": 12,
+      "section": "FOR CHEWY USE ONLY",
+      "title": "Product #",
+      "field_key": "ProductNum",
+      "example_r5": null
+    },
+    {
+      "col": "M",
+      "col_idx": 13,
+      "section": "FOR CHEWY USE ONLY",
+      "title": "SKU",
+      "field_key": "SKU",
+      "example_r5": null
+    },
+    {
+      "col": "N",
+      "col_idx": 14,
+      "section": "Item Description & Key Benefits",
+      "title": "Long Description",
+      "field_key": "LongDesc",
+      "example_r5": "Is full of nutritious ingredients that fuel your pet\u2019s everyday adventures. The "
+    },
+    {
+      "col": "O",
+      "col_idx": 15,
+      "section": "Item Description & Key Benefits",
+      "title": "Key Benefit Bullet 1",
+      "field_key": "KeyBenefit1",
+      "example_r5": "Grain-free dog food that\u2019s also free of corn, wheat and soy to help food sensiti"
+    },
+    {
+      "col": "P",
+      "col_idx": 16,
+      "section": "Item Description & Key Benefits",
+      "title": "Key Benefit Bullet 2",
+      "field_key": "KeyBenefit2",
+      "example_r5": "Nutritious fruits and vegetables like blueberries, carrots and dried kelp provid"
+    },
+    {
+      "col": "Q",
+      "col_idx": 17,
+      "section": "Item Description & Key Benefits",
+      "title": "Key Benefit Bullet 3",
+      "field_key": "KeyBenefit3",
+      "example_r5": "High-protein dog food with real, deboned salmon is not only delicious for your p"
+    },
+    {
+      "col": "R",
+      "col_idx": 18,
+      "section": "Item Description & Key Benefits",
+      "title": "Key Benefit Bullet 4",
+      "field_key": "KeyBenefit4",
+      "example_r5": "Salmon oil and flaxseed provide omega-3 and 6 fatty acids, including long-chain "
+    },
+    {
+      "col": "S",
+      "col_idx": 19,
+      "section": "Item Description & Key Benefits",
+      "title": "Key Benefit Bullet 5",
+      "field_key": "KeyBenefit5",
+      "example_r5": "Includes fiber-rich chickpeas and sweet potatoes for energy that lasts throughou"
+    },
+    {
+      "col": "T",
+      "col_idx": 20,
+      "section": "Item Attribution",
+      "title": "Pet Type",
+      "field_key": "PetType",
+      "example_r5": "dog"
+    },
+    {
+      "col": "U",
+      "col_idx": 21,
+      "section": "Item Attribution",
+      "title": "Breed Size",
+      "field_key": "BreedSize",
+      "example_r5": "allbreeds"
+    },
+    {
+      "col": "V",
+      "col_idx": 22,
+      "section": "Item Attribution",
+      "title": "Lifestage",
+      "field_key": "LifeStage",
+      "example_r5": "all-lifestages"
+    },
+    {
+      "col": "W",
+      "col_idx": 23,
+      "section": "Item Attribution",
+      "title": "Made In",
+      "field_key": "MadeIn",
+      "example_r5": "united-states"
+    },
+    {
+      "col": "X",
+      "col_idx": 24,
+      "section": "Item Attribution",
+      "title": "Sourced From",
+      "field_key": "SourcedFrom",
+      "example_r5": "brazil"
+    },
+    {
+      "col": "Y",
+      "col_idx": 25,
+      "section": "Item Attribution",
+      "title": "Food Form",
+      "field_key": "FoodForm",
+      "example_r5": "dry-food"
+    },
+    {
+      "col": "Z",
+      "col_idx": 26,
+      "section": "Item Attribution",
+      "title": "Treat Type",
+      "field_key": "TreatType",
+      "example_r5": null
+    },
+    {
+      "col": "AA",
+      "col_idx": 27,
+      "section": "Item Attribution",
+      "title": "Ingredients",
+      "field_key": "Ingredients",
+      "example_r5": "Deboned Salmon, Chicken Meal (a source of Glucosamine and Chondroitin Sulfate), "
+    },
+    {
+      "col": "AB",
+      "col_idx": 28,
+      "section": "Item Attribution",
+      "title": "Guaranteed Analysis",
+      "field_key": "GuarAnly",
+      "example_r5": "|Guaranteed Analysis||\n|---|---:|\n|Crude Protein|32.0% min|\n|Crude Fat|14.0% min"
+    },
+    {
+      "col": "AC",
+      "col_idx": 29,
+      "section": "Item Attribution",
+      "title": "Caloric Content",
+      "field_key": "CaloricContent",
+      "example_r5": "3,740 kcal/kg, 390 kcal/cup"
+    },
+    {
+      "col": "AD",
+      "col_idx": 30,
+      "section": "Item Attribution",
+      "title": "Feeding Instructions",
+      "field_key": "FeedingInstr",
+      "example_r5": "|Weight|Daily Feeding (Cup)|Calories (Day)|\n|---|---|\n|3 lbs|1/3|130|\n|6 lbs|2/3"
+    },
+    {
+      "col": "AE",
+      "col_idx": 31,
+      "section": "Item Attribution",
+      "title": "Transition Instructions",
+      "field_key": "TransitionIntru",
+      "example_r5": "Gradually transition by adding a small amount of American Journey to your dog's "
+    },
+    {
+      "col": "AF",
+      "col_idx": 32,
+      "section": "Item Attribution",
+      "title": "Food Flavor (General)",
+      "field_key": "Flavor_General",
+      "example_r5": "poultry"
+    },
+    {
+      "col": "AG",
+      "col_idx": 33,
+      "section": "Item Attribution",
+      "title": "Food Flavor (Specific)",
+      "field_key": "Flavor_Specific",
+      "example_r5": "chicken"
+    },
+    {
+      "col": "AH",
+      "col_idx": 34,
+      "section": "Item Attribution",
+      "title": "Special Diet",
+      "field_key": "SpecialDiet",
+      "example_r5": "grain-free"
+    },
+    {
+      "col": "AI",
+      "col_idx": 35,
+      "section": "Item Attribution",
+      "title": "Health Feature",
+      "field_key": "HealthFeature",
+      "example_r5": "n-a"
+    },
+    {
+      "col": "AJ",
+      "col_idx": 36,
+      "section": "Item Attribution",
+      "title": "Dental Features",
+      "field_key": "Dental Features",
+      "example_r5": null
+    },
+    {
+      "col": "AK",
+      "col_idx": 37,
+      "section": "Item Attribution",
+      "title": "Food Texture  (Wet Food Only)",
+      "field_key": "FoodTexture",
+      "example_r5": null
+    },
+    {
+      "col": "AL",
+      "col_idx": 38,
+      "section": "Item Attribution",
+      "title": "Packaging Type",
+      "field_key": "PackagingType",
+      "example_r5": null
+    },
+    {
+      "col": "AM",
+      "col_idx": 39,
+      "section": "Item Attribution",
+      "title": "Package Count (canned food)",
+      "field_key": "PackageCnt",
+      "example_r5": null
+    },
+    {
+      "col": "AN",
+      "col_idx": 40,
+      "section": "Item Attribution",
+      "title": "Treats Package Size",
+      "field_key": "TreatsPackageSize",
+      "example_r5": null
+    },
+    {
+      "col": "AO",
+      "col_idx": 41,
+      "section": "Item Attribution",
+      "title": "Occasion",
+      "field_key": "Occasion",
+      "example_r5": "n-a"
+    },
+    {
+      "col": "AP",
+      "col_idx": 42,
+      "section": "Item Attribution",
+      "title": "Shelf Life",
+      "field_key": "ShelfLife",
+      "example_r5": "180"
+    },
+    {
+      "col": "AQ",
+      "col_idx": 43,
+      "section": "Item Attribution",
+      "title": "Cautions",
+      "field_key": "Cautions",
+      "example_r5": "=IFERROR(VLOOKUP($G5,'Product Type Values'!$BC:$BD,2,0),\"\")"
+    },
+    {
+      "col": "AR",
+      "col_idx": 44,
+      "section": "Item Attribution",
+      "title": "Veterinary Oral Health Counil Approved",
+      "field_key": "VOHC",
+      "example_r5": null
+    },
+    {
+      "col": "AS",
+      "col_idx": 45,
+      "section": "Item Attribution",
+      "title": "Is product on California Pesticide List?",
+      "field_key": "CaliforniaList",
+      "example_r5": "no"
+    },
+    {
+      "col": "AT",
+      "col_idx": 46,
+      "section": "Item Attribution",
+      "title": "California Pesticide Registration Number",
+      "field_key": "CaliforniaReg",
+      "example_r5": null
+    },
+    {
+      "col": "AU",
+      "col_idx": 47,
+      "section": "Product Questions",
+      "title": "Does the Item Description or product packaging state that this item is biodegradable, degradable, decomposable, compostable, or any statement that implies the item will breakdown?",
+      "field_key": "Question1",
+      "example_r5": "no"
+    },
+    {
+      "col": "AV",
+      "col_idx": 48,
+      "section": "Product Questions",
+      "title": "Does this product require a California Proposition 65 Warning?",
+      "field_key": "Question2",
+      "example_r5": "No"
+    },
+    {
+      "col": "AW",
+      "col_idx": 49,
+      "section": "Product Questions",
+      "title": "Is this product subject to federal EPA regulation?",
+      "field_key": "Question3",
+      "example_r5": "no"
+    },
+    {
+      "col": "AX",
+      "col_idx": 50,
+      "section": "Product Questions",
+      "title": "Is this product subject to state EPA regulation?",
+      "field_key": "Question4",
+      "example_r5": "no"
+    },
+    {
+      "col": "AY",
+      "col_idx": 51,
+      "section": "Product Questions",
+      "title": "Is this product restricted or prohibited from sale in any US state(s)?",
+      "field_key": "Question5",
+      "example_r5": "no"
+    },
+    {
+      "col": "AZ",
+      "col_idx": 52,
+      "section": "Product Questions",
+      "title": "Does the product packaging or Item Description contain a claim that the product is \u201corganic\u201d or \u201cmade with\u201d any organic ingredients?",
+      "field_key": "Question6",
+      "example_r5": "no"
+    },
+    {
+      "col": "BA",
+      "col_idx": 53,
+      "section": "Product Questions",
+      "title": "Is this an ingestible or topical product that contains hemp?",
+      "field_key": "Question7",
+      "example_r5": "no"
+    },
+    {
+      "col": "BB",
+      "col_idx": 54,
+      "section": "Product Questions",
+      "title": "Does the product contain non-alkaline batteries?",
+      "field_key": "Question8",
+      "example_r5": "no"
+    },
+    {
+      "col": "BC",
+      "col_idx": 55,
+      "section": "Packaged Item Dimensions (of the individual unit as the item ships)",
+      "title": "Package Length (inches)",
+      "field_key": "PkgLength",
+      "example_r5": "11"
+    },
+    {
+      "col": "BD",
+      "col_idx": 56,
+      "section": "Packaged Item Dimensions (of the individual unit as the item ships)",
+      "title": "Package Width (inches)",
+      "field_key": "PkgWidth",
+      "example_r5": "8"
+    },
+    {
+      "col": "BE",
+      "col_idx": 57,
+      "section": "Packaged Item Dimensions (of the individual unit as the item ships)",
+      "title": "Package Height (inches)",
+      "field_key": "PkgHeight",
+      "example_r5": "9"
+    },
+    {
+      "col": "BF",
+      "col_idx": 58,
+      "section": "Packaged Item Dimensions (of the individual unit as the item ships)",
+      "title": "Package Weight (pounds)",
+      "field_key": "PkgWeight",
+      "example_r5": "5"
+    },
+    {
+      "col": "BG",
+      "col_idx": 59,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Case Quantity (SELLABLE UNITS)",
+      "field_key": "CaseQty",
+      "example_r5": "4"
+    },
+    {
+      "col": "BH",
+      "col_idx": 60,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Master Case Quantity  (SELLABLE UNITS) - CANNED FOOD",
+      "field_key": "MasterCaseQty",
+      "example_r5": null
+    },
+    {
+      "col": "BI",
+      "col_idx": 61,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Layer Quantity (SELLABLE UNITS)",
+      "field_key": "LayerQty",
+      "example_r5": "16"
+    },
+    {
+      "col": "BJ",
+      "col_idx": 62,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Pallet Quantity (SELLABLE UNITS)",
+      "field_key": "PalletQty",
+      "example_r5": "64"
+    },
+    {
+      "col": "BK",
+      "col_idx": 63,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Minimum Order Quantity (per Purchase Unit of Measure)",
+      "field_key": "MOQ",
+      "example_r5": "4"
+    },
+    {
+      "col": "BL",
+      "col_idx": 64,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Order Multiple (per Purchase Unit of Measure)",
+      "field_key": "OrderMultiple",
+      "example_r5": "4"
+    },
+    {
+      "col": "BM",
+      "col_idx": 65,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Purchase Unit of Measure",
+      "field_key": "PurchaseUOM",
+      "example_r5": "Each"
+    },
+    {
+      "col": "BN",
+      "col_idx": 66,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "MSRP",
+      "field_key": "MSRP",
+      "example_r5": "20"
+    },
+    {
+      "col": "BO",
+      "col_idx": 67,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "MAP",
+      "field_key": "MAP",
+      "example_r5": "17.5"
+    },
+    {
+      "col": "BP",
+      "col_idx": 68,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Cost  (per Purchase Unit of Measure)",
+      "field_key": "Cost",
+      "example_r5": "14"
+    },
+    {
+      "col": "BQ",
+      "col_idx": 69,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "IMU% (Calculated Field)",
+      "field_key": "IMU",
+      "example_r5": "<openpyxl.worksheet.formula.ArrayFormula object at 0x7f80b53bac60>"
+    },
+    {
+      "col": "BR",
+      "col_idx": 70,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Sellable Units per Purchase Order (Calculated Field)",
+      "field_key": "Sellable_Units",
+      "example_r5": "=IF(BM5=\"Each\",((BG5*BK5)/BG5),IF(BM5=\"Case\",(BG5*BK5),IF(BM5=\"Master Case\",(BH5"
+    },
+    {
+      "col": "BS",
+      "col_idx": 71,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "Is this item ready to ship IMMEDIATELY? If not able to ship today, populate First Ship Date",
+      "field_key": "ReadyToShip",
+      "example_r5": "no"
+    },
+    {
+      "col": "BT",
+      "col_idx": 72,
+      "section": "Shipping Configurations, Ordering & Pricing Information",
+      "title": "First Ship Date Please populate if this product is not able to ship today",
+      "field_key": "FirstShipDate",
+      "example_r5": "2026-01-01 00:00:00"
+    },
+    {
+      "col": "BU",
+      "col_idx": 73,
+      "section": "CHEWY USE ONLY",
+      "title": "Vendor Number",
+      "field_key": "VendorNumber",
+      "example_r5": null
+    },
+    {
+      "col": "BV",
+      "col_idx": 74,
+      "section": "CHEWY USE ONLY",
+      "title": "Short Description",
+      "field_key": "ShortDesc",
+      "example_r5": null
+    },
+    {
+      "col": "BW",
+      "col_idx": 75,
+      "section": "CHEWY USE ONLY",
+      "title": "OneTimeBuy",
+      "field_key": "OTB",
+      "example_r5": null
+    },
+    {
+      "col": "BX",
+      "col_idx": 76,
+      "section": "CHEWY USE ONLY",
+      "title": "Dropship",
+      "field_key": "Dropship",
+      "example_r5": null
+    },
+    {
+      "col": "BY",
+      "col_idx": 77,
+      "section": "CHEWY USE ONLY",
+      "title": "Content Specialist",
+      "field_key": "ContentSpec",
+      "example_r5": null
+    },
+    {
+      "col": "BZ",
+      "col_idx": 78,
+      "section": "CHEWY USE ONLY",
+      "title": "Freezer Required",
+      "field_key": "FreezerRequired",
+      "example_r5": "=IFERROR(VLOOKUP(F5,'IF THENs'!$D:$E,2,0),\"\")"
+    },
+    {
+      "col": "CA",
+      "col_idx": 79,
+      "section": "CHEWY USE ONLY",
+      "title": "Return Not Desired",
+      "field_key": "ReturnNot",
+      "example_r5": "=IFERROR(VLOOKUP(F5,'IF THENs'!$F:$G,2,0),\"\")"
+    },
+    {
+      "col": "CB",
+      "col_idx": 80,
+      "section": "CHEWY USE ONLY",
+      "title": "Proposition65",
+      "field_key": "Proposition65",
+      "example_r5": "=IFERROR(VLOOKUP(AV5,'IF THENs'!A:B,2,0),\"\")"
+    },
+    {
+      "col": "CC",
+      "col_idx": 81,
+      "section": "CHEWY USE ONLY",
+      "title": "Setup Initiated",
+      "field_key": "SetupInit",
+      "example_r5": null
+    }
+  ]
+}
+
+=== ALL VALIDATIONS ===
+{"type": "decimal", "operator": "greaterThanOrEqual", "allow_blank": true, "sqref": "BC5:BF94 BD2:BF2", "formula1": "0.01", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Packaged Item Dimensions", "prompt": "Provide dimensions of the item as it will be shipped to the Chewy customer when packaged. If an item can be folded, or ships unassembled, provide the overall dimensions of the item when folded/unassembled. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "J3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": "Please provide URL link to the Chewy webpage."}
+{"type": "list", "operator": null, "allow_blank": true, "sqref": "Z3", "formula1": "TreatType", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Treat Type", "prompt": "For treats only, please choose treat type if it applies to the item._x000a_"}
+{"type": "list", "operator": null, "allow_blank": true, "sqref": "E3", "formula1": "SellableUOM", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Chewy Sellable Unit of Measure", "prompt": "Select \u2018Each\u2019 if the customer will purchase this item as a single unit, and \u2018Case\u2019 if the customer will purchase the item as a box that contains multiple sellable units (i.e. a 24-count case of wet food cans)"}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BK3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Minimum Order Quantity", "prompt": "Provide the MINIMUM number of units, per SKU, that Chewy must order into each warehouse with every PO, per purchase unit of measure."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BL3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Order Multiple", "prompt": "Provide an order multiple, if different than Minimum Order Qty (MOQ). Order multiple is the number of units that Chewy must order after MOQ is hit.  example: an order multiple of 6 means that Chewy must order 6 units or 12 units or 18 units etc."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BG31:BG94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Case Quantity", "prompt": "If the customer purchases this item as a single unit, list the number of units that ship in each case. If the customer purchases this item as a case (ex: canned wet food), populate this cell with a case qty of '1' as the case itself is the sellable unit. "}
+{"type": "list", "operator": null, "allow_blank": true, "sqref": "AK3", "formula1": "FoodTexture", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Food Texture", "prompt": "For wet food only, please choose the food texture that most applies for each item._x000a_"}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AE3 AE5:AE94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Transition Instructions", "prompt": "This is required information - please provide Transition Instructions exactly as it appears on product packaging. If there are multiple Transition Instructions, like in a variety pack, please provide each item's information."}
+{"type": "list", "operator": null, "allow_blank": true, "sqref": "AL3", "formula1": "PackagingType", "formula2": null, "showErrorMessage": false, "errorTitle": null, "error": null, "promptTitle": "Packaging Type", "prompt": "For wet food only, please choose the packaging type that most applies for each item._x000a_"}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AI3:AI4 AJ4", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Health Feature", "prompt": "These terms are used by Chewy Customers to filter search results. Please choose up to 3 Health Features that apply to each product. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AH3:AH4", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Special Diet", "prompt": "These terms are used by Chewy Customers to filter search results. Please choose Special Diet attributes that apply for each product. If selecting \"organic\", products must be USDA certified organic. "}
+{"type": "list", "operator": null, "allow_blank": true, "sqref": "U3", "formula1": "BreedSize", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Breed Size", "prompt": "Please choose the Breed Size (for dogs) that applies for each product as it is marketed and displayed on the packaging._x000a_"}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AM3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Package Quantity", "prompt": "For all product types with the exception of dry food, please populate package quantity as it is a required attribute. "}
+{"type": "decimal", "operator": "greaterThanOrEqual", "allow_blank": true, "sqref": "BC3:BF3", "formula1": "0.01", "formula2": null, "showErrorMessage": false, "errorTitle": null, "error": null, "promptTitle": "Packaged Item Dimensions", "prompt": "Provide dimensions of the item as it will be shipped to the Chewy customer when packaged. If an item can be folded, or ships unassembled, provide the overall dimensions of the item when folded/unassembled. "}
+{"type": "list", "operator": null, "allow_blank": true, "sqref": "AS3", "formula1": "yesno", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "California Pesticide Registratio", "prompt": "The state of California requires manufacturers to register items they deem \"pesticides\" - please tell us if this product is registered as a pesticide: https://www.cdpr.ca.gov/docs/label/prodnam.htm "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AT3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "CA Pesticide Registration", "prompt": "The state of California requires manufacturers to register items they deem \"pesticides\" - please tell us if this product is registered as a pesticide and provide the registration number. https://www.cdpr.ca.gov/docs/label/prodnam.htm "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "D3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Count", "prompt": "Provide the Count of the item if applicable. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AF3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": "Please select the applicable general food flavor value. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AG3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": "Choose food flavors that apply to each item. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "W3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Made In", "prompt": "Choose the country that applies to where this product was made. If selecting \"United States\", final assembly/processing, all significant processing that goes into the product, and all components/ingredients must be made and sourced from the US. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "X3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Sourced From", "prompt": "Choose the country that applies to where this product was sourced from. If multiple countries apply, choose 'various'. If selecting \"United States\", all components/ingredients must be made in and sourced from the US. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BH3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Master Case Quantity", "prompt": "CANNED FOOD - If more than one case of canned food is packaged in a larger box, known as a Master Case, include the number of cases that ship in that larger box in the Master Case column, and populate the adjacent Case Quantity cell with a value of '1'."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BI31:BI94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Layer Quantity - Sellable Units", "prompt": "Provide the number of sellable units that ship on each layer of the pallet. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "A3 A5:A94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Brand", "prompt": "Enter the name of the brand as it should be displayed online to customers. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "B3 B5:B94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Product Name", "prompt": "Provide a brief description of the product as it appears on packaging, or how customers should see the item displayed online."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "C3 C5:C94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Size", "prompt": "Provide the size of the product."}
+{"type": "list", "operator": null, "allow_blank": true, "sqref": "E3 E6:E94", "formula1": "SellableUOM", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Chewy Sellable Unit of Measure", "prompt": "How will Chewy be selling these items? By the Each, by the Case etc. If the items are canned food, then Chewy will always sell by the case. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AB3 AB5:AB94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Guaranteed Analysis", "prompt": "This is required information - please provide Guaranteed Analysis exactly as it appears on product packaging. If there are multiple guaranteed analysis, like in a variety pack, please provide each item's information."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AQ3 AQ5:AQ94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Cautions", "prompt": "Provide any cautions, if applicable. "}
+{"type": "list", "operator": null, "allow_blank": true, "sqref": "BM31:BM94", "formula1": "PurchaseUOM", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Purchase Unit of Measure", "prompt": "Advise how Chewy should place orders, either by the EACH, CASE or MASTER CASE (if cases ship in master cases)."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BP31:BP94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Cost per PUOM", "prompt": "Provide costs relative to how Chewy should place orders. If by the Master Case, provide costs for the Master Case. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BQ3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "IMU%", "prompt": "Calculated Initial Markup / Gross Margin %"}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BH27:BH94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Master Case Quantity", "prompt": "If multiple cases ship in a box (master case), include the number of cases that ship in that larger box in the Master Case column. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BJ31:BJ94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Pallet Quantity - Sellable Units", "prompt": "Provide the number of sellable units that ship on each pallet. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AU3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": "If you select Yes, you will be required to provide third party certification that confirms product compostability and conditions of compostability. Biodegradable claims are not permitted for items containing any plastic."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AV3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": "A Prop 65 warning is required if this product includes chemicals known to the state of CA to cause cancer, birth defects, or reproductive harm."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AW3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": "If the product is exempt under FIFRA 25(b), select Yes. You will be asked about exemption details at later step in the onboarding process. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AX3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": "If the product is subject to state EPA regulations, select Yes. You will be asked to provide additional details at a later step in the onboarding process. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AY3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": "If there is any reason that a product should not be offered for sale or shipped into any state, please answer Yes. You will be asked to identify the impacted state(s) at later step in the onboarding process."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AZ3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": "If the word \u201corganic\u201d is ONLY used in the ingredient list, you may select No. All other uses of \u201corganic\u201d please select Yes. If you select Yes, you will be required to provide document verifying organic certification."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BA3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": "If you select Yes, you will be required to answer additional questions at a later step in the onboarding process and possibly provide additional documentation. No CBD or THC products are permitted, please remove those SKUs from this assortment. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "H3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Manufacturer Number", "prompt": "Provide the unique item manufacturer or vendor number. If your item does not have one, please populate UPC in this field. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AA3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Ingredients", "prompt": "REQUIRED: Ensure each of the Ingredients entries are in proper case, comma delimited, end in a period. Provide Ingredients exactly as it appears on product packaging. If there are multiple sets of ingredients, please provide each item's ingredients."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BB3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": "REQUIRED: Please select the applicable dropdown value. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AC3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Caloric Content", "prompt": "Format should be in X kcal/kg or X cal/lb or X cal/can.  If there are multiple caloric content, like in a variety pack, please provide each item's information."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BN3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": "Manufacturer Suggested Retail Price_x000a__x000a_Please ensure entries are numeric with two decimal places (example: 10.35)"}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BO3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": "Minimum Advertised Price _x000a__x000a_Provide this if the product has an applicable MAP Policy. Please ensure entries are numeric with two decimal places (example: 10.35)"}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AD3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Feeding Instructions", "prompt": "REQUIRED: Please provide Feeding Instructions exactly as it appears on product packaging. If there are multiple Feeding Instructions, like in a variety pack, please provide each item's information."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BG1:BG2", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Case Qty - Eaches", "prompt": "Provide the number of EACHES that ship in each CASE if Chewy is selling the product to the customer as an Each. "}
+{"type": "list", "operator": null, "allow_blank": true, "sqref": "V3", "formula1": "Lifestage", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Lifestage", "prompt": "Please choose the Lifestage that applies for each product as it is marketed and displayed on the packaging. If a product applies to all lifestages, please populate the cell with the value \"adult\". _x000a_"}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "Y3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Food Form ", "prompt": "Please select the food form that applies to the item. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "G3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Product Type", "prompt": "REQUIRED: Please select the applicable dropdown value. "}
+{"type": "list", "operator": null, "allow_blank": true, "sqref": "T3", "formula1": "PetType", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Pet Type", "prompt": "Please choose the pet type(s) that this product applies to. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "N5:O94 Q5:S94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Long Description & Key Benefits", "prompt": "Please provide as much detail as possible, as this information will be used as guidelines for the information displayed to Chewy Customers. "}
+{"type": "list", "operator": null, "allow_blank": true, "sqref": "E5:E94", "formula1": "SellableUOM", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": null}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AA5:AA94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Ingredients", "prompt": "This is required information - please provide Ingredients exactly as it appears on product packaging. If there are multiple ingredients, like in a variety pack, please provide each item's ingredients."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AC5:AC94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Caloric Content", "prompt": "This is required information - please provide Caloric Content Analysis exactly as it appears on product packaging. If there are multiple caloric content, like in a variety pack, please provide each item's information."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "AD5:AD94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": "This is required information - please provide Feeding Instructions exactly as it appears on product packaging. If there are multiple Feeding Instructions, like in a variety pack, please provide each item's information."}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BH5:BH26", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Master Case Quantity", "prompt": null}
+{"type": "list", "operator": null, "allow_blank": true, "sqref": "BM5:BM30", "formula1": "PurchaseUOM", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": null}
+{"type": "list", "operator": null, "allow_blank": true, "sqref": "AS5:AS94 AU5:AU94 AW5:BB94 BS5:BS94", "formula1": "yesno", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": null}
+{"type": "whole", "operator": "greaterThanOrEqual", "allow_blank": true, "sqref": "I5:I94 BK5:BL94", "formula1": "0", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": null, "prompt": null}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "O3:S3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Key Benefit", "prompt": "Entries for the same item must not be duplicates or contain N/As. (5) are required per product. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "N3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Long Description", "prompt": "Entries must be 200 characters minimum. _x000a__x000a_Provide as much detail as possible as your entry will inspire the information displayed to Chewy customers. _x000a__x000a_Consider: Who/what is this product for? When/where/why/how will this product be used? "}
+{"type": "textLength", "operator": "greaterThan", "allow_blank": true, "sqref": "I3", "formula1": "12", "formula2": null, "showErrorMessage": false, "errorTitle": "UPC Length", "error": "UPC must not be less than 12 digits ", "promptTitle": "UPC", "prompt": "Please enter the UPC that is present on the sellable unit that the customer will purchase. UPC must be unique and must have no less than 12 digits. Please format as text to maintain any leading zeroes. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BG3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Case Quantity", "prompt": "If customers buy this as a single unit, list the number of units that ship in every box. If customers buy this as a case, populate this cell with a qty of '1'. Please ensure values for Case, Layer & Pallet Quantity are multiples of each other. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BJ3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Pallet Quantity", "prompt": "Provide the number of sellable units that ship on each pallet. Ensure that Case, Layer & Pallet Quantities are multiples of each other. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BI3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Layer Quantity", "prompt": "Provide the number of sellable units that ship on each layer of the pallet. Ensure that Case, Layer & Pallet Quantities are multiples of each other. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BP3", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Cost per PUOM", "prompt": "Provide costs relative to how Chewy should place orders. "}
+{"type": "list", "operator": null, "allow_blank": true, "sqref": "BM3", "formula1": "PurchaseUOM", "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "Purchase Unit of Measure", "prompt": "Specify how Chewy should purchase the item- by the single unit (Each) or by the box (Case). This impacts other fields (Minimum Order Qty, Order Multiple, Cost), as the inputs for those fields must reflect the choice made for Purchase Unit of Measure. "}
+{"type": null, "operator": null, "allow_blank": true, "sqref": "BQ5:BQ94", "formula1": null, "formula2": null, "showErrorMessage": true, "errorTitle": null, "error": null, "promptTitle": "IMU% (Calculated Field)", "prompt": "Calculated Initial Markup / Gross Margin %"}
+
+=== ROW2 ===
+T 'Add More'
+U 'Add More'
+Y 'Add More'
+AF 'Add More'
+AG 'Add More'
+AH 'Add More'
+AI 'Add More'

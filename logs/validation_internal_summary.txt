@@ -1,0 +1,77 @@
+tables ['tbl_validation_int']
+ref A1:O2606
+displayName tbl_validation_int
+HEADERS ['Long Desc', 'Short Desc', 'Category Code', 'Column1', 'Required Status', 'Restricted Value', 'Capitalization', 'Punctualization', 'Character Length - Min', 'Character Length - Max', 'Field Limits - Min', 'Avoid Duplicates', 'Max Dimensions', 'Case Validation', 'UPC Check Digit']
+ROW_COUNT 2605
+UNIQUE_CATEGORY_CODES_IN_VALIDATION 339
+TOP codes by rule count:
+    61  All
+    27  m-dog-dental-treats
+    27  m-dog-dry-food
+    27  m-dog-soft-chewy-treats
+    26  m-dog-food-toppings-dry
+    26  m-dog-food-toppings-fd-dh
+    26  m-dog-freeze-dried-food
+    26  m-dog-wet-food
+    25  m-dog-biscuits-crunchy-treats
+    25  m-dog-dehydrated-food
+    25  m-dog-food-toppings-wet
+    25  m-dog-jerky-treats
+    25  m-fresh-dog-frozen
+    24  m-dog-dehydrated-treats
+    24  m-dog-freeze-dried-treats
+    24  m-dog-prescription-dry-food
+    24  m-dog-prescription-wet-food
+    24  m-cat-wet-food
+    24  m-cat-freeze-dried-treats
+    24  m-cat-dry-food
+    23  m-dog-lickable-treats
+    23  m-cat-food-toppings-wet
+    23  m-cat-lickable-treats
+    22  m-dog-prescription-biscuits
+    22  m-dog-prescription-dental-hard
+    22  m-cat-food-toppings-fd-dh
+    21  m-dog-hard-chews
+    21  m-dog-natural-chews
+    21  m-cat-soft-chewy-treats
+    21  m-cat-freeze-dried-food
+
+HEURISTIC_FOOD_TREATS_CODES 33
+  Dog/Food/Dry Food -> m-dog-dry-food rules=27
+  Dog/Food/Wet Food -> m-dog-wet-food rules=26
+  Dog/Food/Freeze Dried Food -> m-dog-freeze-dried-food rules=26
+  Dog/Food/Dehydrated Food -> m-dog-dehydrated-food rules=25
+  Dog/Food/Dry Food Toppings -> m-dog-food-toppings-dry rules=26
+  Dog/Food/Wet Food Toppings -> m-dog-food-toppings-wet rules=25
+  Dog/Treats/Biscuits & Crunchy Treats -> m-dog-biscuits-crunchy-treats rules=25
+  Dog/Treats/Soft & Chewy Treats -> m-dog-soft-chewy-treats rules=27
+  Dog/Treats/Dental & Hard Chews -> m-dog-dental-hard-chews rules=0
+  Dog/Treats/Bully Sticks -> m-dog-bully-sticks rules=19
+  Dog/Treats/Antlers -> m-dog-antlers rules=18
+  Dog/Treats/Natural Bones -> m-dog-natural-bones rules=0
+  Dog/Treats/Natural Chews -> m-dog-natural-chews rules=21
+  Dog/Treats/Rawhide -> m-dog-rawhide rules=20
+  Dog/Treats/Jerky Treats -> m-dog-jerky-treats rules=25
+  Dog/Treats/Freeze Dried Treats -> m-dog-freeze-dried-treats rules=24
+  Dog/Treats/Dehydrated Treats -> m-dog-dehydrated-treats rules=24
+  Dog/Treats/Lickable Treats -> m-dog-lickable-treats rules=23
+  Dog/Flea & Tick/Spot Treatments -> m-dog-spot-treatments rules=1
+  Dog/Flea & Tick/Oral Treatments -> m-dog-oral-treatments rules=6
+  Cat/Food/Dry Food -> m-cat-dry-food rules=24
+  Cat/Food/Wet Food -> m-cat-wet-food rules=24
+  Cat/Food/Freeze Dried Food -> m-cat-freeze-dried-food rules=21
+  Cat/Food/Dehydrated Food -> m-cat-dehydrated-food rules=20
+  Cat/Food/Dry Food Toppings -> m-cat-food-toppings-dry rules=12
+  Cat/Food/Wet Food Toppings -> m-cat-food-toppings-wet rules=23
+  Cat/Treats/Crunchy Treats -> m-cat-crunchy-treats rules=19
+  Cat/Treats/Soft & Chewy Treats -> m-cat-soft-chewy-treats rules=21
+  Cat/Treats/Jerky Treats -> m-cat-jerky-treats rules=18
+  Cat/Treats/Freeze Dried Treats -> m-cat-freeze-dried-treats rules=24
+  Cat/Treats/Dehydrated Treats -> m-cat-dehydrated-treats rules=18
+  Cat/Treats/Lickable Treats -> m-cat-lickable-treats rules=23
+  Cat/Flea & Tick/Spot Treatments -> m-cat-spot-treatments rules=1
+
+ALL_RULES 61
+
+=== Required fields for m-dog-dry-food (+ All) ===
+['25B_Exempt', 'Add_ProdPage', 'Brand', 'BreedSize', 'CaliforniaList', 'CaloricContent', 'CaseQty', 'CategoryCode', 'ContainPyrethrins', 'Cost', 'FirstShipDate', 'Flavor_General', 'Flavor_Specific', 'FoodForm', 'GuarAnly', 'HPUS', 'Health Feature', 'Herbal', 'Ingredients', 'KeyBenefit1', 'KeyBenefit2', 'KeyBenefit3', 'KeyBenefit4', 'KeyBenefit5', 'LifeStage', 'LongDesc', 'MAP', 'MOQ', 'MSRP', 'MadeIn', 'ManuNbr', 'OM', 'OrderMultiple', 'Packaging Type', 'PetType', 'PkgHeight', 'PkgLength', 'PkgWeight', 'PkgWidth', 'Product Weight Pounds', 'ProductName', 'ProductType', 'ProductWeight', 'PurchaseUOM', 'Question1', 'Question10', 'Question11', 'Question13', 'Question14', 'Question15', 'Question16', 'Question17', 'Question18', 'Question19', 'Question2', 'Question3', 'Question4', 'Question5', 'Question6', 'Question7', 'Question8', 'Question9', 'ReadyToShip', 'RecyclingLimitation', 'SDS', 'Sellable_UOM', 'ShelfLife', 'SourcedFrom', 'SpecialDiet', 'Tran_Repl', 'UPC_Each', 'VetAuthorization']

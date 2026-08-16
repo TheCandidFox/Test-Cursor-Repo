@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local analysis scratch (never overwrite source)
+.work/
+*.tmp
+*.bak
+
+# Keep generated samples optional; large packages ignored by default
+generated/packages/*.zip
+logs/*.log
+
+# OS
+.DS_Store
+Thumbs.db

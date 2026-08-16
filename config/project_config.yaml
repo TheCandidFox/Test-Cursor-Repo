@@ -1,0 +1,42 @@
+# Phase 0 project configuration — derived facts + user confirmations
+# Classification keys noted inline where applicable.
+
+source_workbook: "inputs/source/Blank_Chewy_PAF.xlsm"
+source_sha256: "ab8b66d31203b582650403cff87e052f0d1776dc024369301ea98af106831dd4"
+source_bytes: 2193360
+source_label: "PRODUCT ADDITION FORM v10.1"
+
+# USER_CONFIRMED 2026-08-16
+intended_product_entry_sheet: "Food & Treats"
+product_or_category_for_first_test: "Food & Treats — single product-entry row map across all Category Codes on this sheet"
+ignore_example_rows: [5, 6, 7, 8]
+data_entry_row_first_blank: 9
+
+# USER_CONFIRMED: macros may be executed if beneficial
+macro_execution_allowed: true
+# OBSERVED: no desktop Excel / LibreOffice on this Linux agent
+excel_desktop_available_on_test_machine: false
+# Therefore runtime macro execution is BLOCKED in this environment despite permission
+macro_execution_technically_possible: false
+
+chewy_uploads_are_manual: true
+# USER_CONFIRMED
+source_workbook_allowed_in_git: true
+
+# Branch naming: cloud environment requires cursor/*-fddf (USER_CONFIRMED override of contract name)
+analysis_branch: "cursor/chewy-workbook-mapping-fddf"
+contract_alias_branch: "experiment/chewy-workbook-mapping"
+
+orchestrator_sheet: "Select Sheet & Instructions"
+validation_support_sheet: "Validation_Internal"
+category_code_list_sheet: "CategoryCode2"
+category_code_list_column: "I"  # header: Food & Treats
+dropdowns_sheet: "Dropdowns"
+product_type_values_sheet: "Product Type Values"
+
+toolchain:
+  python: "3.12.3"
+  openpyxl: "3.1.5"
+  oletools: "0.60.2"
+  static_vba_extraction: true
+  openpyxl_data_validation_extension_warning: true

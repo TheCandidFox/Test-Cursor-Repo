@@ -1,0 +1,7 @@
+os=Linux 6.12.94+ x86_64
+python=Python 3.12.3
+openpyxl=3.1.5
+oletools=
+excel_desktop=
+olevba=/home/ubuntu/.local/bin/olevba
+platform=Linux-6.12.94+-x86_64-with-glibc2.39

@@ -1,0 +1,8 @@
+source_workbook: "inputs/source/Blank_Chewy_PAF.xlsm"
+source_sha256: "CALCULATE"
+intended_product_entry_sheet: "Food & Treats"
+product_or_category_for_first_test: "Food & Treats — single product row map"
+macro_execution_allowed: false
+excel_desktop_available_on_test_machine: false
+chewy_uploads_are_manual: true
+source_workbook_allowed_in_git: true
