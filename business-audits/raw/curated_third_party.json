@@ -1,0 +1,70 @@
+{
+  "Duprees Trees, Llc": {
+    "sources": [
+      "BBB profile: foundingDate 10/01/2015; BBB file opened 10/28/2022; LLC; owner Robert W. Tackett-Dupre; ~4 employees",
+      "OpenGov/SBA: COVID EIDL advance Apr 2020 ($4,000) and PPP-related activity 2021 \u2014 confirms operating through pandemic",
+      "Website longevity claim aligns with 2015"
+    ],
+    "entity_start": "2015-10-01",
+    "entity_start_source": "BBB foundingDate",
+    "growth_read": "Multi-year operator with formal LLC, BBB presence, and federal relief filings \u2014 serious ongoing business, not a pop-up.",
+    "links": [
+      "https://www.bbb.org/us/nm/tijeras/profile/tree-service/duprees-trees-llc-0806-99176063",
+      "https://opengovus.com/sba-eidl-advance/3302161368"
+    ]
+  },
+  "Robert's Tree Service LLC": {
+    "sources": [
+      "Company site claims serving Greater Albuquerque since 2007",
+      "Public directories repeat 2007 operating claim; formal LLC naming present",
+      "1,002 Google reviews + CallRail + WordPress \u2014 high maturity / spending power"
+    ],
+    "entity_start": "2007 (operating claim); verify NM SOS LLC formation date separately",
+    "entity_start_source": "Company website",
+    "growth_read": "Long-tenured market leader. Likely receptive to ops/ads optimization, not a starter site pitch.",
+    "links": [
+      "https://abqtreeservices.com/"
+    ]
+  },
+  "Legacy Tree Company": {
+    "sources": [
+      "BBB: Business Started / foundingDate 02/10/2021; LLC; accredited",
+      "LinkedIn company page: founded 2019; ~5\u201310 employees, growing",
+      "910 Google reviews in ~5\u20137 years \u2014 aggressive review/growth machine; CallRail present"
+    ],
+    "entity_start": "2019\u20132021 (LinkedIn 2019 / BBB 2021-02-10)",
+    "entity_start_source": "BBB + LinkedIn",
+    "growth_read": "Young legal entity but hyper-growth reputation. High willingness to spend on marketing systems; sell premium attribution/CRM/ads, not free trials.",
+    "links": [
+      "https://www.bbb.org/us/nm/albuquerque/profile/tree-pruning-service/legacy-tree-company-0806-99171720",
+      "https://www.linkedin.com/company/legacy-tree-company"
+    ]
+  },
+  "American Tree Services": {
+    "sources": [
+      "Website about page: founded 2015 by brothers Bil & Daniel Talavera (ISA arborists)",
+      "BBB / SAM: Talavera Investments, LLC \u2014 Business Started / Incorporated 05/25/2022; BBB file opened 06/27/2023; Accredited since 05/15/2025",
+      "Legal entity younger than brand story \u2014 common re-incorporation / DBA pattern; still a scaled operator (316 reviews, Wix, CallRail)"
+    ],
+    "entity_start": "Brand claim 2015; LLC filing 2022-05-25",
+    "entity_start_source": "Company site + BBB/SAM",
+    "growth_read": "Serious growth spender (CallRail). Pitch managed ads + CRM integration; acknowledge brand longevity vs LLC date carefully.",
+    "links": [
+      "https://www.bbb.org/us/nm/albuquerque/profile/tree-service/american-tree-services-0806-99180271",
+      "https://opengovus.com/sam-entity/ZAQSENRS5BR3",
+      "https://www.americantreeservicesnm.com/about-us"
+    ]
+  },
+  "Red Shovel Landscape": {
+    "sources": [
+      "1,791 reviews; WordPress; CallRail; ServiceTitan; GA4 + Google Ads + Meta Pixel \u2014 most sophisticated stack in the scrape",
+      "Cloudflare + Google Workspace MX \u2014 professional IT baseline"
+    ],
+    "entity_start": "Unknown from this pass \u2014 verify NM SOS; review volume implies long market presence",
+    "entity_start_source": "Inferred",
+    "growth_read": "Enterprise-like local operator. Sell reporting layer, creative, and optimization \u2014 not basic websites. Highest spending power in set.",
+    "links": [
+      "https://redshovel.com/"
+    ]
+  }
+}

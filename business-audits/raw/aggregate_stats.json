@@ -1,0 +1,88 @@
+{
+  "total_listings": 373,
+  "with_website": 196,
+  "without_website": 177,
+  "builders": {
+    "No Website": 177,
+    "WordPress": 35,
+    "Custom / HTML": 35,
+    "Unknown / Unreachable": 31,
+    "Facebook Page": 24,
+    "Wix": 20,
+    "GoDaddy Website Builder": 17,
+    "Squarespace": 16,
+    "Weebly": 5,
+    "Google Sites": 5,
+    "Thryv": 2,
+    "UENI": 2,
+    "Joomla": 2,
+    "Shopify": 1,
+    "Drupal": 1
+  },
+  "analytics": {
+    "Google Analytics 4": 29,
+    "Universal Analytics (legacy)": 12,
+    "Google Tag Manager": 9,
+    "Google Ads / Remarketing": 6,
+    "Meta Pixel (Facebook)": 5,
+    "Microsoft Clarity": 1,
+    "Segment": 1
+  },
+  "call_tracking": {
+    "CallRail": 7
+  },
+  "chat": {
+    "Jobber Chat / Client Hub": 2
+  },
+  "booking_crm": {
+    "Jobber": 2,
+    "ServiceTitan": 1,
+    "Acuity Scheduling": 1
+  },
+  "hosting": {
+    "Cloudflare": 64,
+    "GoDaddy DNS": 35,
+    "Wix Hosting": 17,
+    "AWS / CloudFront": 17,
+    "Fastly": 15,
+    "Google Cloud / Firebase": 14,
+    "Squarespace Hosting": 5,
+    "Bluehost": 4,
+    "Netlify": 3,
+    "SiteGround": 2,
+    "AWS / Route53 DNS": 2,
+    "Sucuri": 1,
+    "DreamHost": 1,
+    "Vercel": 1,
+    "WP Engine": 1,
+    "Akamai": 1
+  },
+  "stages": {
+    "Established Operator": 121,
+    "Emerging Local": 100,
+    "Nascent / Opportunistic": 65,
+    "Growth-Oriented": 63,
+    "Scaled / Market Leader": 24
+  },
+  "missing_components": {
+    "Owned website": 177,
+    "Analytics": 177,
+    "Call tracking": 177,
+    "CRM/booking": 177,
+    "Structured data / AEO": 177,
+    "Review automation": 177,
+    "Messaging / chat / text-to-lead": 158,
+    "Field-service CRM / online booking": 156,
+    "Call tracking / attribution": 153,
+    "Analytics (GA4/GTM)": 109,
+    "LocalBusiness / FAQ schema (SEO+AEO)": 52,
+    "Reachable / performant website": 36,
+    "HTTPS": 28,
+    "Mobile viewport / responsive meta": 24
+  },
+  "cost_reachable_count": 160,
+  "cost_low_avg": 17.08125,
+  "cost_high_avg": 62.86875,
+  "cost_low_median": 13,
+  "cost_high_median": 47
+}
